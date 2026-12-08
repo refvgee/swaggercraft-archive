@@ -1,0 +1,28 @@
+[
+ {
+  "username": "rocketeer55",
+  "role": "server moderator / Evolve member",
+  "summary": "15-year-old from California who joined Mar 2012, became a Server Mod by June (mod application p4654 citing running his own Bukkit server with NoCheat experience), and spent his forum life adjudicating hacker reports ('Banned', 'Both banned', 'Already banned' are recurring posts). Genuinely thoughtful about governance - proposed a formal punishment system and new-player guides - and one of the few people to tell Mash_Tactics to his face that he was 'kinda a dick to newish players' (p7212), which Mash accepted.",
+  "personality": "Measured, level-headed, mildly sarcastic ('Step 1). Realize the whole thing was sarcasm...' p6031). Patient with new players, impatient with sloppy evidence and ad-hoc modding. Devout Christian but low-key about it (p6280, p8027). Ran the #BLAMESKELLY running gag with skelly.",
+  "positions": "Wanted a clean full wipe - even offered to donate for one (p7393); donations are gifts not purchases, pushing back on Mash's 'people paid real money' defense (p7925, p5936); wanted faction cap raised to 20 and per-player power rebalanced (p5161); built detailed rational defenses of contested hacks (unpush misconception p5706, video-lag caveats p5001/p5732, sprint-toggle timing p6026/p7383); advocated a written punishment table (p6324-p6354); wanted new-player guides, either [Guide] players or a walkthrough area (p6286); nerf unarmed (2-hit kills drive new players away, p6131/p6134).",
+  "faction": "Evolve",
+  "real_life": ["Age 15 (mod app p4654)", "USA, California, Pacific timezone (p4654)", "Runs his own small Minecraft server (p4654, p6180 'you can always just put up a little bukkit server and connect with localhost')", "Watched the 2012 Olympics on his tablet (p6288)", "Christian, friends with atheist Linden (p8027)", "Posts at 7am local ('7 AM Gettin' up in the morning' p7587)", "Gave niner256 his .minecraft folder, joked about keyloggers (p6279)"],
+  "reputation": "Widely respected as the most diligent hacker-report mod; Virtualpixels praised evidence culture and skelly called him 'Rocket' fondly. Clashed politely with 8_B_A_L_L (common-sense duel p3900), defended Linden repeatedly (p7784, p8027), went head-to-head with Mash on policy but kept goodwill (p7212 exchange). Blood/boats feud participants mocked him ('rocketqueer' p6790 context).",
+  "notable_quote": {"text": "Mash, I'm sorry, but you're kinda a dick to newish players. Of course they aren't going to know everything about factions or the server.", "post_id": 7212},
+  "activity": "2012-04-29 to 2012-09-09; Report Hacker (36), General (42), SwaggerCraft General (32); mod since ~June 2012",
+  "confidence": "high"
+ },
+ {
+  "username": "Zootable",
+  "role": "player / market trader / perennial mod applicant",
+  "summary": "Polite 13-year-old from Ulverstone, Tasmania who applied for moderator no fewer than six times between March and May 2012 (p2272, p2329, p2658, p3338, p3339, p3399, p3620...) without getting the job, and pivoted into being the forum's hardest-working merchant - selling TNT, obsidian, a Bane V/Looting III/Knockback II sword and a Punch II bow (36 Market posts). A fixture of the 'Spit or Swallow' game until his last post Oct 18 2012.",
+  "personality": "Genial, thick-skinned and endlessly gamey. Abysmal spelling he owned up to ('i just stuff my spelling up alot because i type really quick' p3621). Takes mocks without retaliation ('Y i did it right that time' p3051 after being laughed at). Eager-to-please tone in every mod application.",
+  "positions": "Defended the $5 /spawn price as fair and donation-based (p3034); against monthly subscriptions ($60/mo is absurd, p2983); pro server rules against lag-causing lava/cobble mountains (p3401); believed Laser 'prevents as much lag as possible' and donors got away with hacks ('he wont get banned for being a donor' p3580) - mildly anti-donor-privilege while being a [SWAG] donor himself.",
+  "faction": "small factions (mentions being in factions twice; lost one to a sethome-raid scam, p2969)",
+  "real_life": ["Age 13 (says 14 once in a June-timed application - birthday in between, p2658)", "Lives in Ulverstone, Tasmania (profile location), Australian EST timezone (p3620)", "School schedule dictates play: 'as soon as i get back from school' ~5h weekdays (p2272)", "Played Minecraft ~2 years by March 2012, on SwaggerCraft since ~Dec 2011/1.7", "Has Skype and email for mod-contact claims (p3399, p3622 'if u have skype post ur skype name')", "Weekends 'all day' - suggests no job, full-time student"],
+  "reputation": "Likeable background character; gently ribbed by 8_B_A_L_L ('Do they have English class in Tasmania?' - answered earnestly, p3621), pogdoo and kyle8800. Trusted enough to broker TNT trades with naruto85 (p3400). No recorded feuds - arguably the friendliest poster in the archive.",
+  "notable_quote": {"text": "Swallow /  / LaserLag", "post_id": 3307},
+  "activity": "2012-03-21 to 2012-10-18; Market (36), General (28), SwaggerCraft General (19), Report Hacker (17)",
+  "confidence": "high"
+ }
+]

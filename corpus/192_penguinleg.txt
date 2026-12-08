@@ -1,0 +1,12 @@
+USERNAME: penguinleg
+aliases: ["penguinleg"]
+join_date: 2012-05-11 | location: None | member_count_at_last_scrape: 9
+posts: 2 in 2 topics | started 0 topics | first: 2012-06-08T17:16:00 | last: 2012-10-08T21:15:00
+forums: General(1), Other Games(1)
+============================================================
+
+== topic 748 'July 1' in General ==
+[p4606|t748|2012-06-08T17:16:00] well thats not nice
+
+== topic 1714 'League Of Legends' in Other Games ==
+[p8822|t1714|2012-10-08T21:15:00] Malphite is where its at

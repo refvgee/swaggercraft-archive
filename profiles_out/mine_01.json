@@ -1,0 +1,28 @@
+[
+ {
+  "username": "Linden",
+  "role": "player (Evolve member) / enchant shopkeeper / ban-cadet",
+  "summary": "Core Evolve member and self-made enchanting shopkeeper ('Market of Linden', p6448) who joined Feb 2012 but only became forum-active in April 2012. Frequently accused of hacking (t608 'Ban Linden11b', t654, t1213) which he fought with video evidence and long counter-posts; was banned around 2012-08-12 with a ban he implies escalated past the stated 3 days (p6634), yet kept posting into October. One of the most talkative defenders of the Evolve faction line-up.",
+  "personality": "Combative but oddly good-natured: answers nearly every hack report with numbered technical rebuttals (p3275-p3277, p5338), loves running gags (#BlameSkelly, #Kobe2012 - p7138, p7558), posts ALL-CAPS counter-arguments, and mixes genuine warmth for factionmates ('Evolve is a big happy family', p6683) with vicious personal jabs at enemies (boatsandhoesss, qpthebossqp).",
+  "positions": "Wanted a full map wipe but keeping mcMMO levels, and donation costs rebalanced down (p7413, p7425, p7472-p7479); voted FOR TNT-through-obsidian and rallied donor votes for it (p7367); argued ender pearls stayed disabled because sky-bases would be 'fucked' (p6436); proposed /f-home spawn warzone pvp with detailed counter-strategies (p7094-p7441); wanted axe cap replaced by armor-damage cap ~5-10 (p8152); resented donator privilege yet relied on it: 'If you have a donator rank, they also believe you because they think you're different' (p6510).",
+  "faction": "Evolve",
+  "real_life": ["Birthday is August 17 - celebrated it publicly (p6943)", "Had internet outages mid-PvP (p7491)", "Posts at 7am and late night repeatedly, timezone unclear (p7558, p8086)", "Claims he had spare free time to rebalance server donations: 'I has time' (p7473)", "References a girl/relationship drama in the 'Mah Leaving' saga (p6774)", "Claims to be an 'insane drawer' contested by Biionic (p7557)"],
+  "reputation": "Polarizing. Allies: skelly, rocketeer55, Mash (who gave him 3-day ban he argues became longer, p6634), Pandabear, Mortomax, EMG (whom he affectionately defends, p8272). Enemies: boatsandhoesss - he dredged up boats' DDOS allegations (p6688), qpthebossqp ('don't trust this guy, he's evil' p6574), naruto85-style reporters. His hacking record is genuinely ambiguous in the archive: he admits early xray ('when I first started Evolve I had no idea what a hacked client was... I was called' p5598) but denies combat hacks.",
+  "notable_quote": {"text": "Blame yourself for being hated, #Blameskelly!", "post_id": 6477},
+  "activity": "2012-04-23 to 2012-10-06; SwaggerCraft General (59), General (30), Report Hacker (18); shop in Market",
+  "confidence": "high"
+ },
+ {
+  "username": "MISTERbobPLOODY",
+  "role": "player / faction leader (Recursion) / forum shitposter",
+  "summary": "Loud, joke-first player who rose to faction leadership and became one of the last active posters (final post Oct 19 2012, the forum's last message). Started as a market trader and self-promoter, escalated into running the Recursion faction's war propaganda (declared war on 11 factions in one post, p8837/p8920) and dominating late-summer threads with absurd one-liners.",
+  "personality": "Chaos-energy joker: replies to serious threads with bait ('Uhh... 150k... im a poor man :S', 'i have 240k im poor' back-and-forth, p9111-p9127), coins insults ('Pain and Agony' as a faction motto), unbothered by conflict, posts 'fak u' to moderators (p9011-p9013 to Mash), and openly loves the drama ('This war was my fault and I dont care', p9003).",
+  "positions": "Anti-grief-rules whiner ('too many rules, not enough pvp' era, p8937); pro-war and pro-chaos: mocked every other faction's recruitment posts and turned the /f-desc donor controversy into a running joke (p9123 'f desc?'); wants fewer restrictions and more raiding; argued 'the only thing we miss' from earlier eras was anarchy (p8937); openly skeptical of server staff decisions but rarely serious about them.",
+  "faction": "Recursion (leader/owner per his recruiting posts, p8645-p8837)",
+  "real_life": ["Claims to be 'poor' in server money (240k) as a flex/joke (p9115)", "Age not stated in the visible corpus; tone suggests mid-teens", "Mentions school schedule around Aug-Sep 2012 US school start (inferred, unconfirmed)"],
+  "reputation": "Liked as a comic relief figure; feuds mostly with Evolve/Mooshroom camps over wars and with ShaunDepro-era moderation ('fak u' p9011). Other faction leaders (Aus10IsANoob, hawkkiller) engaged him constantly in the 1.3-era war threads. Textus called him out for grammar ('your' vs 'you're') and he replied in kind.",
+  "notable_quote": {"text": "Pain and Agony :D", "post_id": 8825},
+  "activity": "2012-02-04 to 2012-10-19 (final post on the whole forum); heavy in SwaggerCraft General, Faction Recruiting, Market",
+  "confidence": "high"
+ }
+]

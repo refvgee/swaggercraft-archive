@@ -1,0 +1,12 @@
+USERNAME: Sethtwn
+aliases: ["Sethtwn"]
+join_date: 2012-09-06 | location: None | member_count_at_last_scrape: 3
+posts: 2 in 2 topics | started 2 topics | first: 2012-09-09T18:04:00 | last: 2012-09-14T12:22:00
+forums: Feedback(1), Report Hacker(1)
+============================================================
+
+== topic 1522 'Lag Lately' in Feedback ==
+[p8149|t1522|2012-09-09T18:04:00] Recently I have been experiencing a unusual amount of lag. I was just curious if this is just me or is this some kind of server issues! Hoping to find out so if its on my end hopefully I can try to fix the problem.
+
+== topic 1532 'Time to clean this place up Hawkkiller FF' in Report Hacker ==
+[p8224|t1532|2012-09-14T12:22:00] Recorded a quick vid of Hawkkiller FF. I plan on doing my swaggercraft duties and starting to record a lot more hackers beware.\nhttps://www.youtube.com/watch?v=BNSQS1P7KX0

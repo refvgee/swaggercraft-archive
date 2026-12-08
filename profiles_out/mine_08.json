@@ -1,0 +1,41 @@
+[
+ {
+  "username": "EMG_81",
+  "role": "player / resident hack-reporter",
+  "summary": "A Chilean player (living abroad - 'try living on a different continent for 4 years' p8269) who spent May-September 2012 as the forum's most persistent hacker-reporter: filed/watched the shadowizard43, Mishel2, hawkkiller and qpthebossqp reports with video timestamps (p3015, p3393), and doubled as an abrasive market regular selling TNT at 12 diamonds a stack (p4144). Loudly opinionated about the server's decline - blamed Fire_unknown's twitter drama for outages, theorized NikeCleats was DDoSing the server out of spite (p3887), and delivered the deadpan 'botnet detected' (p7169) during the biggest outage of August 2012.",
+  "personality": "Short-fused, sarcastic, thick-skinned-in-name-only: answered 8_B_A_L_L's trolling-in-Spanish with escalating fury and broken English ('dude stop trolling D:' p3992), picked fights with just about everyone in the 'Hackers be banned!' megathread, and self-identified as a 'pot whore' who was insulted to be left off The List (p7812). Posts in bursts of tiny lines ('Spit / Chocolate cake').",
+  "positions": "Hawkkiller 'MUST BE BANNED' (vclip into his base, p3393); against donor immunity for cheaters ('laser is so scared to punish them... because they are donors and laser could lose money' p5672); agreed with fixing spawn-hopping and wanted more cobwebs (p3563); pro-decline narrative: the server 'getting worse' threads found him in eager agreement, especially about DDoS ruining PvP (p7129).",
+  "faction": "Evolve-adjacent (defended its base against raid plans; called Evolve 'the best faction' p7770)",
+  "real_life": ["From Chile; lived on a different continent from the rest of the crew for ~4 years (p8269)", "Plays with 300-400 ms lag and apologized for it (p3039)", "Got an unbreaking III efficiency III silk touch pick 'with 25 lvls' - prided himself on the enchant (p4192)", "Plays League of Legends (answers 'Gragas' p5750)"],
+  "reputation": "The loud accuser: trusted enough that his vclip testimonies were cited back at others, but also trolled hard himself (8_B_A_L_L mocked his Spanish in-quote, 'yo commentario' p3958). Feuds: hawkkiller (hack accusations), pandabear135 (flame exchange over the hacker videos p3249), qpthebossqp circle.",
+  "notable_quote": {"text": "botnet detected", "post_id": 7169},
+  "activity": "2012-04-17 to 2012-09-20; General (15), SwaggerCraft General (15), Report Hacker (11), Market (7)",
+  "confidence": "high"
+ },
+ {
+  "username": "ShepherdBook",
+  "role": "former moderator (resigned), donor-tier builder/grinder, self-described professional programmer",
+  "summary": "One of the eldest voices of the early forum: a professional programmer and ex-mod who resigned in February 2012 for time reasons ('I am working 17-18 hours a day' p1022). Became the archive's most colorful documentarian - started the 'Funny cheaters' and 'Unfunny Annoying Bastards' galleries (p1082, p1116), evidence-benching spammers and xray users with imgur/youtube links and mock-transcripts ('HAY GUYS, I'M XRAYING IS THAT OK?!' p1083). Ran TNT giveaways ('love putting TNT into the hands of people who will use it for the betterment of the server - read as Will go own some bluebie noobs' p1010), planned 8x8 mob-spawner farms netting 10-12 TNT stacks/day, drafted map-reset policy suggestions, co-drafted logo entries in the graphic-design thread, and made a cameo in July's Evolve-base drama as the sober engineer explaining malicious-code risk (p5685).",
+  "personality": "Formal, dry, gentlemanly - typing with double spaces and 'folks', weaponizing politeness ('Now now, its not like you have any solid evidence (like, say, a hosting bill)... The admin's sure do troll hard in the forums. The nerve.' p1047). Keeps receipts: 'I keep a copy of every conversation I have with a user' (p972).",
+  "positions": "Wanted map resets to level the playing field while respecting donors' effort (early t13 policy drafts p89); reversed his own position when evidence changed his mind ('I do believe I have changed my mind... +2 powerboost would make raiding too hard' p1339); argued donor perks were earnable by grinders, so not pay-to-win (p2008); against auto-pipes plugins as too easy (p1349); wanted structured ban-appeal fees (p980); corrected people to read Laser's answers before re-asking (p415).",
+  "faction": "solo industrialist (spawner/grinder projects)",
+  "real_life": ["Professional programmer and self-described modder ('the two are not related' p5685)", "Worked 17-18 hours/day - the stated reason he resigned his mod position (p1022)", "Holds conversations in saved transcripts - legalistic IRL habit (p972)", "Known in-server for 'Shep's Mod Pack' and running contests with free licenses (p2425)"],
+  "reputation": "Respected elder statesman; mods quoted his nether-is-unbounded field report (p1109) and players lined up for his TNT giveaways. His cheat galleries are the gentlest flame in the archive - mockery with receipts. Left quietly after July 2012.",
+  "notable_quote": {"text": "The admin's sure do troll hard in the forums.  The nerve.", "post_id": 1047},
+  "activity": "2012-01-30 to 2012-07-20; Report Hacker (24), General (13), Official (8)",
+  "confidence": "high"
+ },
+ {
+  "username": "~Princess Cadance",
+  "role": "player (original account name ~OrangeBox)",
+  "summary": "An Alaskan brony in her senior year of high school who blazed through the first two weeks of the forum (Jan 29 - Feb 4 2012, 56 posts) and vanished. Was the star defendant of the legendary 'Ponies' war (t12) - fought Mash_Tactics over whether My Little Pony deserves its hate ('Quoted for truth' escalation chain p341-p350), demanded a [Brony] chat title ('But I deserve it' p40), brought Skyrim builds (level 32 Khajiit, all-legendary) and Pokemon EV-training ethics to Other Games, and in the 'Lives' thread revealed the full bio: planning a Bachelor's in Computer Systems Engineering, defends narwhals against 'everypony's misconceptions', and hunted a black bear and a moose in consecutive weekends (p708).",
+  "personality": "Bouncy, meme-fluent, unbothered by flame: posts image chains, 'C-C-C-Combo Breaker', lols at admins, and treats Rule 30 as folklore ('As the resident female of this server, I resent that!' p338). Corrects jokaly's grammar while taking the '12 year olds on the internet' insult without flinching.",
+  "positions": "Wrote an early reasoned defense of ponies-vs-Mash's anti-pony audit (p194-p195); wanted map-reset compensation by rank ('everybody over a certain rank gets to keep a certain amount of chunks' p48); 'Editing EV's is for losers, if you didnt put the work in for it, you don't deserve it' (p405) - hardcore fair-play ethics applied to Pokemon too; wanted distinct forum icons for popular threads (p595).",
+  "faction": "Shock-adjacent (participated in Shock recruiting threads)",
+  "real_life": ["Lives in Alaska (profile location; also 'hunting' references)", "Senior year of high school, headed for a BS in Computer Systems Engineering (p708)", "Hunted a black bear and then a moose over consecutive weekends last year (p708)", "Plays Skyrim (Khajiit mage), Pokemon (shiny Charizard, ~100 eggs hatched), basketball"],
+  "reputation": "Good-natured flame-proof troll - Mash's infamous 'five different kinds of cancer' diagnosis of the Ponies thread (p720) landed on everyone in it equally; jokaly and ShaunDepro sparred with her constantly and affectionately. Left no goodbye; her account was later renamed to ~Princess Cadance.",
+  "notable_quote": {"text": "Senior year in High School, planning on getting my Bachelors in Computer Systems Engineering over the next 4 years. /  / I also dislike narwhals because of everyponies misconceptions about them", "post_id": 708},
+  "activity": "2012-01-29 to 2012-02-04 (burst of 56 posts in 6 days, then gone); General (26), Other Games (13)",
+  "confidence": "high"
+ }
+]

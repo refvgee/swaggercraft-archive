@@ -1,0 +1,16 @@
+USERNAME: lolo485
+aliases: ["lolo485"]
+join_date: 2012-02-11 | location: None | member_count_at_last_scrape: 4
+posts: 4 in 2 topics | started 1 topics | first: 2012-02-11T22:36:00 | last: 2012-02-14T18:19:00
+forums: Feedback(4)
+============================================================
+
+== topic 118 'Nether Suggestions' in Feedback ==
+[p1106|t118|2012-02-11T22:36:00] It is very hard to create places in the Nether without having it griefed within a few days. Its quite challenging to get from one point in the nether to another, what with the lava, ghasts, zombies, blazes, fire, zombie pigs... look its not going to work just to make a base 1000 blocks from spawn. We need to make it so people to claim within the Nether, otherwise theres not much point in building there. The only real purpose is for people to get rack, or Glowstone.
+[p1150|t118|2012-02-12T07:20:00] Like I said, its a pain in the ass to travel in the Nether. And if everyone just went 10,000 blocks from spawn, not so sure that would be good for the server. It'd just be a better idea to let people claim land.
+
+== topic 128 'My Suggestions Towards Server Plugins' in Feedback ==
+[p1247|t128|2012-02-13T01:41:00] The uptodate one could also be useful.
+
+== topic 118 'Nether Suggestions' in Feedback ==
+[p1328|t118|2012-02-14T18:19:00] bump

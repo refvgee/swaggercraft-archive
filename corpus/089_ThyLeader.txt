@@ -1,0 +1,26 @@
+USERNAME: ThyLeader
+aliases: ["ThyLeader"]
+join_date: 2012-02-28 | location: None | member_count_at_last_scrape: 9
+posts: 8 in 6 topics | started 4 topics | first: 2012-02-28T19:07:00 | last: 2012-05-19T17:56:00
+forums: Report Hacker(7), Creations(1)
+============================================================
+
+== topic 225 'Getknifed and JohnJohn' in Report Hacker ==
+[p1799|t225|2012-02-28T19:07:00] They hacked through a door and were able to kill me and potatoes. Watch for yourself.\n\nhttps://youtu.be/Kj1ktpXzDKk\n\n(Video will be done processing soon. Hopefully\nEdit: Done processing.
+
+== topic 230 'Downwards Hack - (lootho)' in Report Hacker ==
+[p1827|t230|2012-02-29T19:39:00] Where does this show my hacking in? It is all black. Plus i tpa'd in.
+
+== topic 238 'Shifty4D and Shifty5D Walking on water' in Report Hacker ==
+[p1850|t238|2012-03-02T00:57:00] This is the second time I have encountered Shifty4D. He flew on water the first time, but the second, i got on vid.\nSee for yourself:\n\nhttps://youtu.be/fy_R7w8U3_8
+
+== topic 275 'Buttons No More!' in Creations ==
+[p2053|t275|2012-03-12T19:16:00] I just discovered this XOR gate that is nice for doors in faction bases. Check it out
+
+== topic 310 'We got some v-clippers here!' in Report Hacker ==
+[p2255|t310|2012-03-20T16:50:00] Fruity_Fresh v clipped upwards. You can tell he just didnt log in because it didnt say it in chat lol.\n\nhttps://www.youtube.com/watch?v=IXwuZoT5qRs
+[p2257|t310|2012-03-20T17:13:00] I dont know where the hell he came from could have been the top.
+[p2300|t310|2012-03-21T20:31:00] ShaunDepro wrote:	Wasn't lag at all. TPing and reconnecting creates invulnerability, did any of these happen in this time?		I had just f home'd right before i was recording the 2nd encounter.
+
+== topic 654 'Linden hacking' in Report Hacker ==
+[p3819|t654|2012-05-19T17:56:00] If you look when rocket puts on his armor, he is still crouching. He has something turned on in spout where I would assume he could do a lot more.

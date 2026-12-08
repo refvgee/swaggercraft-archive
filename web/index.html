@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SwaggerCraft archive</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23262b33'/><text x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='20' fill='%23cfe3d7'>S</text></svg>">
+<style>
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f5f4ef;color:#222;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:10px 16px 40px}
+nav{background:#262b33;color:#eee;padding:8px 0}
+nav .wrap{padding-top:4px;padding-bottom:4px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+nav a{color:#cfe3d7;text-decoration:none;font-size:14px}
+nav a:hover{color:#fff;text-decoration:underline}
+nav a.active{color:#fff;font-weight:600}
+nav .brand{color:#fff;font-weight:700;font-family:Georgia,serif;margin-right:8px}
+h1{font-family:Georgia,serif;font-size:26px;margin:18px 0 6px}
+h2{font-family:Georgia,serif;font-size:20px;margin:18px 0 6px}
+h3{font-size:15px;margin:14px 0 4px;color:#333}
+.card{background:#fff;border:1px solid #d8d6cc;border-radius:6px;padding:12px 16px;
+margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:5px 8px;border-bottom:1px solid #e8e6de;font-size:14px;vertical-align:top;text-align:left}
+th{background:#f0efe7}
+tr:hover td{background:#fbfaf3}
+.tbl-wrap{overflow-x:auto}
+input,select{font:inherit;padding:4px 6px;border:1px solid #b5b2a8;border-radius:3px;background:#fff}
+.btn{background:#3c5a4c;border:1px solid #2c4a3c;color:#fff;cursor:pointer;padding:5px 14px;
+display:inline-block;text-decoration:none;font-size:14px;border-radius:3px;line-height:1.3}
+.btn:hover{background:#2c4a3c}
+.modes{margin:6px 0;font-size:13px;color:#555}
+.small{font-size:12px;color:#666}
+.mono{font-family:Consolas,monospace;font-size:12px}
+mark{background:#ffe9a0;padding:0 1px}
+.post{border-bottom:1px solid #ddd8c8;padding:12px 4px}
+.post.hl{background:#fff6d9;border-left:4px solid #b8860b;padding-left:10px}
+.postmeta{font-size:12px;color:#555;margin-bottom:6px}
+.postmeta a{color:#1a5276}
+.body{line-height:1.5;overflow-wrap:break-word}
+.body img{max-width:100%;height:auto}
+.body [class*=quote],.body [class*=code]{border-left:3px solid #99a;background:#f4f5f7;
+padding:6px 10px;margin:6px 0;font-size:13px;max-width:100%;overflow:auto}
+.pill{display:inline-block;background:#e8e6da;border-radius:10px;padding:1px 9px;
+font-size:12px;color:#444;margin:0 4px 4px 0}
+a{color:#155a86}
+a.user{text-decoration:none;border-bottom:1px dotted #777;color:#155a86;font-weight:600}
+a.user:hover{color:#0a3a5c;border-bottom-style:solid}
+.snip{font-size:13px;color:#333;overflow-wrap:break-word}
+.pager{margin:12px 0;font-size:13px}
+.pager a{margin-right:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+@media(max-width:800px){.grid2{grid-template-columns:1fr}.bigsearch input[type=text]{width:100%;box-sizing:border-box;margin-bottom:6px}}
+.kv td:first-child{color:#666;width:200px;font-size:13px}
+.tag{display:inline-block;margin:2px 5px 2px 0;background:#eef1e8;border-radius:3px;
+padding:1px 7px;font-size:12px;color:#345;text-decoration:none}
+.tag:hover{background:#dde5d4}
+blockquote.q{border-left:3px solid #b8860b;background:#fbf7e8;margin:8px 0;padding:8px 12px;
+font-style:italic}
+.bigsearch input[type=text]{width:68%;padding:8px 10px}
+.barlbl{font-size:10px;fill:#555}
+.chart-svg{max-width:100%;height:auto;background:#fff;border:1px solid #ddd;display:block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
+.note{background:#fdf6d8;border:1px solid #e4d894;border-radius:4px;padding:8px 12px;font-size:13px;margin:8px 0}
+.loading{padding:28px 16px;text-align:center;color:#666;font-size:14px}
+footer{margin-top:30px;font-size:12px;color:#777;border-top:1px solid #ddd7c8;padding-top:10px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#/">SwaggerCraft archive</a>
+    <a data-nav="/" href="#/">Home</a>
+    <a data-nav="/search" href="#/search">Search</a>
+    <a data-nav="/forums" href="#/forums">Forums</a>
+    <a data-nav="/users" href="#/users">Users</a>
+    <a data-nav="/browse" href="#/browse">Timeline</a>
+    <a data-nav="/stats" href="#/stats">Stats</a>
+    <a data-nav="/random" href="#/random">Random</a>
+    <a data-nav="/about" href="#/about">About</a>
+  </div>
+</nav>
+<div class="wrap">
+  <main id="app"><div class="loading">Loading SwaggerCraft archive&hellip;</div></main>
+  <footer id="foot">Static, read-only mirror of swaggercraft.forumotion.com (the SwaggerCraft Minecraft server forum; last post 2012-10-19).</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

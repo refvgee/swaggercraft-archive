@@ -1,0 +1,136 @@
+USERNAME: ShepherdBook
+aliases: ["ShepherdBook"]
+join_date: 2012-01-30 | location: None | member_count_at_last_scrape: 113
+posts: 56 in 27 topics | started 3 topics | first: 2012-01-30T01:10:00 | last: 2012-07-20T16:00:00
+forums: Report Hacker(24), General(13), Official(8), SwaggerCraft General(4), Feedback(3), Seeking a Faction(3), Creations(1)
+============================================================
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p89|t13|2012-01-30T01:10:00] Honestly, I think you are being overly kind by having a virtual chest for random-things.  I like to think of a map refresh as being a chance to level the playing field a bit.  Everyone starts over without too much of an advantage.\n\nI would go so far as to say:\n- For donors:  They have access to a virtual chest and can store up to the amount they received in a donation.  IE - they received 300 diamond blocks and 300 tnt?  They can store that much in the chest.  Anything besides what they received in a donation cannot be stored.\n- For non donors - nothing.\n\nThere is something, certainly, to be said about knowing that everyone else is starting at the same level you are. I know, for example, that some factions could start a new map with so many resources that it would be almost ludicrous.\n\nWould suggest keeping the mcmmo stats people have earned but items? Burn them.
+
+== topic 15 'Winter X Games' in General ==
+[p91|t15|2012-01-30T01:13:00] I wouldn't say I've been missing it, Bob.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p94|t13|2012-01-30T01:28:00] Any plans on the users pocketbook?  (IE /balance)?
+
+== topic 33 'Goodbye <3' in General ==
+[p210|t33|2012-02-01T01:51:00] 10dog102 wrote:	I'd like to say Goodbye to everyone even though most hated me. I had alot of really fun times on the server. Just to clear a few things up NikeCleats uses Nodus hack client to glitch down into buildings i will admit to using it once to get into Shocks underground chest room. This client also offers personalized beginning commands so you most likely will not catch him with the standard "-" or "." look for something out of the ordinary such as a *, &^ or some of those. So remember if they glitched down into your base it is in fact a hack not a "glitch" or "bug." Feel free to ask me about any other clients as i was an avid hacker before my second ban from Swaggercraft. Lastly i would like to say on the night of January 31th my account was hacked and banned which at any other time of the year would devastate me. However I was planning on attempting to raid Shock with a large group of people then quitting the server.\nP.S. Shaun you got raided.\nPost all Hate Mail Below\nVVVVVVVVVVVVVV\nQFT
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p415|t13|2012-02-03T10:02:00] Laser covers this question in this thread.\n\nWould be a good idea to read it - lots of good info.
+
+== topic 12 'Ponies' in General ==
+[p728|t12|2012-02-05T00:14:00] God these are just so cute...
+
+== topic 7 'I LIKE PRETTY COLOURS' in General ==
+[p788|t7|2012-02-05T01:41:00] Colors are grand...
+
+== topic 90 'My English Paper' in General ==
+[p957|t90|2012-02-07T07:52:00] Good Try.
+
+== topic 95 'Hackers' in Report Hacker ==
+[p972|t95|2012-02-07T14:44:00] Tiimothy - I would strongly caution you against putting words in my mouth as I keep a copy of every conversation I have with a user.  I most certainly did not accuse you of editing the video.\n\nAs I stated to you then and now - the fact that they show that many hits against you is not conclusive that they are using cheats and can be reproduced - easily - in a manner that proves such.  Laser / Mash have tested this out for themselves and I assume they have informed you of such when you sent this to them.\n\nWas there something new here?
+
+== topic 5 'ban/ban appeal suggestion' in Feedback ==
+[p980|t5|2012-02-07T17:29:00] In the case where a ban is not questionable, I actually approve of this.\n\nIf someone was caught - absolutely - cheating, then giving them a one time chance to get back on the server for a fee sounds pretty normal.
+
+== topic 106 'Off-Topic:  TNT Giveaways' in General ==
+[p1010|t106|2012-02-09T08:56:00] Hey folks,\n\nYou guys know - by now - that I love little more than putting TNT into the hands of people who will use it for the betterment of the server (read as "Will go own some bluebie noobs").\n\nEven though I resigned as mod (too little time), I will still be doing this.\n\nWas hoping for some feedback about some giveaways.  I will continue to randomly announce an arena giveaway for - say - 2-5 stacks tnt and hop in for some carnage.  BBuuttt... I am looking for other ways.\n\nSo - here is what I have.  Anyone want to comment and or suggest other interesting ways to get tnt into the hands of the proles?\n\n- Arena Giveaway:  Jump into arena with lots of tnt / obsidian and watch as people pop the pinyata and try to get out alive.\n\n- Place it in a chest (unprotected land) and post (to the forums) the location of the chest (as well as 4-5 fake locations) and let the first person to get there / guess right get it?\n\n- Place it in the chest and make a unique visible building at it.  Do not post the location but post an image of it.  Wait for someone to find it.  This would be, mainly, for extremely large giveaways (5-10 stacks tnt).\n\n- With cooperation of an admin (if they are open for it):  Trick of Treat Lottery.  Create a thread to give away tnt:  Posting in the thread with your minecraft user enters you in it - you have -say- a 10% chance to get a stack of tnt, an 80% chance to get a stack of obsidian, and a - say- 20% chance of being tempbanned for 3 days.  Shadenfreude is a great thing.\n\n- Post / Announce the location of a chest with 5-10 stacks tnt.  The chest would be on protected land and whoever wanted it would need to tnt-cannon their way in (or get around certain traps / etc).  It would not be super difficult to getin but it should be time consuming.  The interesting part of this is that the first part of earning is to notice the post. Second, you would need to get to the location quickly.  Third - you would need to get the tnt (cannon in) before another team got there and ganked you so you may need to have a team standing by to protect.\n\n- Nether Run:  Post location of a chest with TNT in the nether - this may be next to, say, a blaze spawner or in the middle of a lava lake.  You will need to get there - alive - and then get the item.\n\n- Some other idea you have?
+[p1017|t106|2012-02-09T10:59:00] It is just a thought for those who want to play a lottery.  If It was just a day, it could be done without a thought if you wernt playing tomorrow anyway.  Could always up the benefit to make up for it I guess.  Again, this is just a thought...
+
+== topic 105 "Looking for New Moderators - Post here if you're interested." in Seeking a Faction ==
+[p1022|t105|2012-02-09T12:48:00] pogdoo wrote:	... Also why did shepherd resign? :/\nHi Pog,\n\nI still enjoy the server and respect the administration in all ways - it just comes down to time.  I am working 17-18 hours a day and either I will not be able to give the server the attention it deserves or I will give it too much and possibly impact my career.\n\nNot a worthwhile position.\n\nThats all - I still fully support the idea of server mods and think its a worthwhile thing for the right player.
+[p1047|t105|2012-02-09T20:04:00|edited:ShepherdBook x1] Now now, its not like you have any solid evidence (like, say, a hosting bill) so obviously you two are wrong and the proles in this thread are correct.\n\nThe admin's sure do troll hard in the forums.  The nerve.
+
+== topic 106 'Off-Topic:  TNT Giveaways' in General ==
+[p1072|t106|2012-02-10T19:48:00] Also - using the "book worm" plugin via laser's post, could add a treasure map that led the way to some small amount of tnt - like a full chest or so.\n\nProbably have to make the 'map locations' plots - obsidian protected - that dispensed a map when a pressure plate is stepped on - once every ___ time (clock time).\n\nIf I was a sadist, could instead make the chest a dispenser that dispensed tnt as long as a plate was stepped on - with a delay built in that meant draining it took an hour.  Would be interesting to see what would happen if two teams got to it in the same few minutes.\n\nI am feeling the need to give away a large amount of tnt.  I think BugBears is up to 4 double chests of tnt so they probably wouldnt miss it if I.. took one...
+[p1081|t106|2012-02-11T00:00:00] Hey folks - had a good time tonight.\n\nTwo TNT Giveaways in arena:\n\nGiveAway 1 - 10 Stacks of TNT\nGiveAway 2 - 36 Stacks of Sulphur\n\nEnjoy!
+
+== topic 111 'General Thread for "Funny" cheaters...' in Report Hacker ==
+[p1082|t111|2012-02-11T00:02:00] Hey folks,\n\nJust a small thread so I can post what looks like funny cheaters.  If you have any ignorant cheaters or funny ones, feel free to post also
+[p1083|t111|2012-02-11T00:03:00] HAY GUYS, I'M XRAYING IS THAT OK?!\n\nURL:  https://2img.net/i.imgur.com/vaAos.png\nSpoiler:
+[p1084|t111|2012-02-11T00:08:00] "Hmm... What was that command to show my hack help?  I always forgot if I am to use .xray or -xray.  Ok.. I think its -help - lets try"\n\nImage:  https://2img.net/i.imgur.com/Gu395.png\n\nSpoiler:
+[p1104|t111|2012-02-11T21:24:00] bolshak88:  "HEY GUYS WHY DID YOU BAN HB_IAN.  I AM GOING TO AUTO SPAM THIS TO FIND OUT WHY YOU BANNED SOMEONE.  THIS WONT BAN ME WILL IT?  F IT.   AUTO SPAM INC."\n\nImage:  https://2img.net/i.imgur.com/C2Lly.png\n\nSpoiler:
+
+== topic 118 'Nether Suggestions' in Feedback ==
+[p1109|t118|2012-02-11T23:12:00] Small note.\n\nYou are aware, I hope, that the nether is -unbounded-.\n\nIt does not stop at 4k, 4k.\n\nI know this because BugBears literally built a massive netherwort farm and auto-blaze-grinder / xp farm waaaay out there and it has never been griefed.  Been in place for at least... 45 days?
+
+== topic 121 'Unfunny Annoying Bastards...' in Report Hacker ==
+[p1116|t121|2012-02-11T23:46:00] For those videos / screenshots that are not active hacking but are annoyances that deserve to be noted.
+[p1117|t121|2012-02-11T23:47:00] Mrhalg\nServer Spammer =/\nLink:  https://2img.net/i.imgur.com/FZwol.png\n\nSpoiler:
+[p1118|t121|2012-02-11T23:56:00] Ducksauce97 - chat spamming, scrolled chat for a while with "t" and "v".. nice..\n\nEnjoy:  https://youtu.be/qlhkQGKnN6A
+
+== topic 122 'hey hoppywolf123 is stealing stuff so bann him perm' in Report Hacker ==
+[p1122|t122|2012-02-12T00:35:00] This is a griefing / stealing / pvp'ing allowed and encouraged server.\n\nExactly what is he doing that is against the rules and what proof do you have of it?
+
+== topic 111 'General Thread for "Funny" cheaters...' in Report Hacker ==
+[p1132|t111|2012-02-12T02:10:00] [Diamond] piktotheface7:  "Hmm.  You know... I always worry about typing in my hacked commands using a ',' instead of a '.'.  Wonder if I should pay bettert attention.  Hmm.. naww... I am sure its fine.  ,xray.  DAMNIT"\n\nUrl:  https://2img.net/i.imgur.com/ftp9A.png\n\nSpoiler:
+
+== topic 130 '[Not Hack related but relevant] mkiplm racist, caps, and spamming' in Report Hacker ==
+[p1156|t130|2012-02-12T13:01:00] Note - if you use "imgur" you dont have to try to split links apart in order to let people view them (without the http referer).  It just works.
+
+== topic 111 'General Thread for "Funny" cheaters...' in Report Hacker ==
+[p1158|t111|2012-02-12T13:20:00] Piktotheface7:  "OK, I fucked up yesterday with my xray.. but I think I got it figured out now... .xray... DAMNIT"\n\nLink:  https://2img.net/i.imgur.com/v2f1G.png\n\nSpoiler:
+
+== topic 105 "Looking for New Moderators - Post here if you're interested." in Seeking a Faction ==
+[p1198|t105|2012-02-12T16:38:00] Regardless of the content of the messages, I believe this thread is serving its purpose quite well.
+
+== topic 121 'Unfunny Annoying Bastards...' in Report Hacker ==
+[p1205|t121|2012-02-12T16:42:00] gilbo1968 - Server Advertising\n\nLink:  https://2img.net/i.imgur.com/BSVqF.png\n\nSpoiler:
+[p1209|t121|2012-02-12T16:56:00] passwordbrett - after becoming annoyed at the server instability, he very concisely gave a well thought out reasoned response to it.  Lol, nm - he just autospammed the server.\n\nLink:  https://2img.net/i.imgur.com/NH2Ff.png\n\nSpoiler:
+[p1224|t121|2012-02-12T20:10:00] MadMann23 - Constant spamming.  This guy really needs either a mute or a ban.  Admin?\n\nHis excuse: "I just want a faction, give me one and I will stop"\n\nYoutube:  https://youtu.be/-HRC4DeyuuA
+[p1262|t121|2012-02-13T06:49:00] Some angry kid "t" spamming for a while before he screams "FUCCCK YOU SERVER" or something similar...\n\nEnjoy:  https://youtu.be/X7tmIsVIKjc
+
+== topic 129 'New ideas/things at spawn?' in SwaggerCraft General ==
+[p1266|t129|2012-02-13T07:57:00] If I wanted to nitpick - I would actually change the arena portal too.\n\nSpecifically, remove the water.\n\nWhen I have given away a large amount of tnt - I find that the portals are "overloaded" with too many people using them.  I would hop in one and then find - 5 secs later - that my air supply is going down and I am not porting.  I go to leave and someone has blocked me in place.  I have to /f home (and hope there are no enemies near me) before I end up drowning.\n\nSo.... yeah:  removing the "lets kill you by drowning" death hazard would be great.
+
+== topic 121 'Unfunny Annoying Bastards...' in Report Hacker ==
+[p1305|t121|2012-02-13T21:58:00] Jamestrainclark - Curr was spamming / scrolling chat.\n\nhttps://youtu.be/ZbNWc4DyNJ4
+[p1306|t121|2012-02-13T22:11:00] free4allest - autospam...\n\nLink:  https://2img.net/i.imgur.com/xtIMT.png\n\nSpoiler:
+[p1307|t121|2012-02-14T00:33:00] PiemanMuffin - autospam\n\nLink:  https://imgur.com/lS3xF\n\nSpoiler:
+[p1308|t121|2012-02-14T00:39:00] magnuset5 - massive spammer... in fact, he is still spamming.  Jesus - Admin / Mods?\n\nYoutube:  https://youtu.be/hJfOwefeYnA
+
+== topic 149 'Player hacking [Evidence]' in Report Hacker ==
+[p1323|t149|2012-02-14T14:25:00] Doesn't look like cheating to me.\n\nAlso - why do you try to space out the link so someone has to make an effort to view it?
+
+== topic 121 'Unfunny Annoying Bastards...' in Report Hacker ==
+[p1324|t121|2012-02-14T14:32:00] Aiddamaid - nyan autospam\n\nLink:  https://2img.net/i.imgur.com/yJQ33.png\n\nSpoiler:\nMore =/\n\nhttps://2img.net/i.imgur.com/nzZaM.png\n\nhttps://imgur.com/faPUy
+[p1327|t121|2012-02-14T16:31:00] coolecoen:  "HEY GUYS JOIN MY SERVER AT _____"\n\nLink:  https://2img.net/i.imgur.com/km5lj.png\n\nSpoiler:
+
+== topic 45 '/f powerboost For Donors?' in Official ==
+[p1339|t45|2012-02-15T00:04:00] Hm.  Odd.\n\nI do believe I have changed my mind based on some of the discussion here.\n\nI had thought that +2 per Donation Rank was reasonable but it would have the result as making it much harder to raid people.  I would have to change to "Do not do, too overpowered" unfortunately.. =(
+
+== topic 66 'Plugin Suggestions' in Feedback ==
+[p1349|t66|2012-02-15T07:42:00] I do not believe the pipes would mean automatic grinders (still need someone within an X chunk radius to cause mob spawning and to let the UpdateTick run to suck it up with pipes).\n\nThat said, I do not approve of that plugin as it would absolutely make things too easy.
+
+== topic 157 'HeroicDeath Message Suggestions' in SwaggerCraft General ==
+[p1393|t157|2012-02-16T20:06:00] :Drown - # - %d has drowned to death.\n:Cactus - # - %d has died on a cactus.\n:Fire - # - %d has died due to fire damage.\n:Explosion - # - %d has died due to an explosion.\n:Creeper - # - %d has died due to a creeper explosion.\n:Fall - # - %d has died from fall damage.\n:PVP - # - %d has been killed by # - %a.\n:Void - # - %d has fallen into the void.\n:Monsters - # - %d has been killed by # - %a.\n:Lava - # - %d has died after falling into lava.\n:Other - # - %d has died.\n:Suffocation - # - %d has died of suffocation.\n:Dispenser - # - %d has been killed by a dispenser.\n:Lightning - # - %d has been struck by lightning.\n:Suicide - # - %d has commited suicide.\n:Starvation - # - %d has starved to death.\n\nWhat can I say?  I dont like "cute" messages... all of the ones I could think of would be "oh so clever" to some, and pointless to others.
+
+== topic 159 'Graphic Designers - Look here!' in Official ==
+[p1396|t159|2012-02-16T22:01:00] Rough Draft:\n\nTrying to fit a sparkle pony in here but having trouble. Will repost when I have that done.\n\n(I think this one is a winnar)
+[p1462|t159|2012-02-18T15:39:00] I have taken my style to a new medium.\n\nWhitney In The House!
+[p1554|t159|2012-02-21T22:03:00] PvP_Beast wrote:	My entry.\n\\nTo go on Swaggercraft.com Homepage. Fits inside the rectangle.\n\n\nI swear you are making me feel like an old man.\n\nI can read the top line.\n\nI can read the bottom line but it takes effort.\n\nThe middle line is like nails-on-chalkboard for my eyes.  It really is difficult.
+[p1592|t159|2012-02-23T02:16:00] Whoa Beast.\n\nNicely done man.\n\nMy eyes thank you and I -really- love the little creeper 'A's.
+
+== topic 217 'Whitelist?' in General ==
+[p1731|t217|2012-02-27T00:58:00] Whenever the server goes whitelist and Laser post information about it on the front page of the server website, and on his twitter, there is always a bet as to how many people ask about the whitelist or ask to be added to the whitelist.\n\nI am surprised there is only one so far.
+
+== topic 168 '1.2 Resolution anyone?' in SwaggerCraft General ==
+[p1732|t168|2012-02-27T01:05:00] This thread is great!\n\nOn a somewhat serious note, I am looking to make an 8x mob spawner.  Should net between 10-12 stacks of tnt a day (not a straight linear progression from a 4x mob spawner).
+[p1753|t168|2012-02-27T10:59:00] Aside - you -do- know that you dont have to find the biome right?\n\nThere are plenty of tools that wiull generate a biome map for you.
+
+== topic 267 'just a thourght' in General ==
+[p2008|t267|2012-03-09T01:13:00] Hey folks,\n\nIf Laser were giving people some type of combat advantage that could not be obtained otherwise (like some /fireball command or what-have-you) this may be a valid point.  As it is, every combat related ability that donors get can be obtained by someone else with some hard work.\n\nYou guys know ( - it was questioned quite a lot - ) that I have not donated.  That said, I 100% support the idea of anyone doing so.  Running a server takes big cash guys - look at some of the costs associated with it.  Laser / Mash ran this out of their pockets a while and now that donations are coming in they are able to afford better servers, more slots, etc.\n\nUnless something gives a truly unfair advantage - I say let people donate.\n\n(If you havent yet, why not toss a few bucks at Laser anyway?  You dont need that chili-cheesedog you were going to eat and it may pay help foot the bill for a server not as affected by ddos).
+
+== topic 275 'Buttons No More!' in Creations ==
+[p2054|t275|2012-03-12T19:27:00] You know that this will just result in your doors hanging open right?\n\nIts still not wise to use any redstone near 'protection from the raiders' doors...\n\nYou could, I suppose, make it so your doors stay open a set amount of time based on some repeaters... but yeah, I dont see this being used for this purpose on a factions server if you are wise.
+
+== topic 121 'Unfunny Annoying Bastards...' in Report Hacker ==
+[p2417|t121|2012-03-29T21:42:00] [image] https://2img.net/i.imgur.com/35xL4.png
+
+== topic 362 'Free copy of Sheps Mod Pack Contest - first one who succeeds, wins!' in General ==
+[p2425|t362|2012-03-30T19:15:00] =P\n\nDue to request, I am confirming that I will abide by losts contest and will provide a free license to the "winner"
+
+== topic 977 "Evolve's base drama stuffs.." in General ==
+[p5685|t977|2012-07-20T16:00:00] Howdy folks!\n\nShepherdBook - Professional programmer and modder of Minecraft (the two are not related)\n\nI have no statement regarding anything LL / Mash should do - its their house and they run it well enough without our interference.\n\nAbout the possibilities of malicious code:\n- It is not possible for a client that I am personally running to somehow steal the credentials from the client, say, Mash is running.  The clients themselves do not interact with each other in any fashion.\n\n- It is not only possible (but, I think, likely) to have a client that will store your login/password off when you login and will transmit that to a server for storage.  Think of some of the cheat minecraft clients and how there always appears to be a storm of account logins/passwords available to run ddos.  Have to come from somewhere and only a portion of these come from someone bruteforcing minecraft login servers.  So - if you are running a client that someone gave you (or you downloaded from a known hack website) or you have EVER done such, it would be a good idea to not do that, to change your password, and to stop trusting people.  Game modifications to minecraft right now have full access rights to everything you could do yourself - including the textbox controls that contain your login credentials when you type them in.\n\nDid that happen here?  Eh - my guess is that giving out your minecraft folder (if that happened) was probably the culprit but the paranoid me needs to ask a question.  Have you ever used any client (hack or not) from a party besides mojang?  IE - Ever run nodus or something similar?  Ever run "this cool client" from random person?  You still using the same login/pasword as you did back then?  Yeah, I would fix that.

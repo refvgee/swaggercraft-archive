@@ -1,0 +1,10 @@
+USERNAME: everett008
+aliases: ["everett008"]
+join_date: 2012-06-12 | location: None | member_count_at_last_scrape: 2
+posts: 2 in 1 topics | started 1 topics | first: 2012-06-15T02:16:00 | last: 2012-06-15T02:37:00
+forums: SwaggerCraft General(2)
+============================================================
+
+== topic 816 'How?' in SwaggerCraft General ==
+[p4757|t816|2012-06-15T02:16:00] I have made my own faction, claimed my own land and set my home. My base is 3 layers below ground and totally sealed off. How can someone get tin there when I cant build or destroy blocks on other peoples land, how can I protect againts this?
+[p4760|t816|2012-06-15T02:37:00] Ok thanks, Ill try that. Im new to minecraft and I was just making sure I was right about them not being able to build or destroy on my claim. I'm assuming its hackers considering there getting in right there where I claimed the land and set my base.

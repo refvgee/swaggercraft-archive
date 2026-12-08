@@ -1,0 +1,9 @@
+USERNAME: thunderx4
+aliases: ["thunderx4"]
+join_date: 2012-05-06 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-05-06T03:30:00 | last: 2012-05-06T03:30:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 611 'DELETE' in Report Hacker ==
+[p3525|t611|2012-05-06T03:30:00|edited:thunderx4 x1] Delete plz the person was glitching not hacking.

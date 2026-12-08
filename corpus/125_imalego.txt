@@ -1,0 +1,18 @@
+USERNAME: imalego
+aliases: ["imalego"]
+join_date: 2012-04-08 | location: None | member_count_at_last_scrape: 4
+posts: 4 in 4 topics | started 0 topics | first: 2012-04-10T05:01:00 | last: 2012-04-16T14:44:00
+forums: Market(2), Faction Recruiting(1), Report Hacker(1)
+============================================================
+
+== topic 24 '=-=-ArCaNe-=-= Samsizzle is too good for us.' in Faction Recruiting ==
+[p2769|t24|2012-04-10T05:01:00] -In game name:imalego\n-Why you would like to join:because my last faction got raided and it would be nice to be in a faction that won't get raided anytime soon\n-What are your intentions to help:i can bring in a stack of diamonds every 5 days\n-What is your profession [Skill] :mainly Swords and mining\n-What other factions have you been in:TheFlood Dominators\n-Will you do as you are told?:yes
+
+== topic 441 'xXpixelxjamesXx is a hacker' in Report Hacker ==
+[p2902|t441|2012-04-14T16:17:00] Wow wot a mug. He even admitted it  *facepalm*
+
+== topic 26 'Full Obsidian Base for sale.' in Market ==
+[p2942|t26|2012-04-16T14:40:00] I like it how much is it goin 4. My offer is 32 diamond blocks
+
+== topic 165 'Full obsidian sky base for sale' in Market ==
+[p2943|t165|2012-04-16T14:44:00] Can u upload pics?

@@ -1,0 +1,34 @@
+[
+  {
+    "username": "naruto85",
+    "role": "hacker-reporter",
+    "summary": "naruto85 (in-game naruto8544, 'Nar') was a teenage Factions player who became the forum's self-appointed hacker hunter: 39 of his 139 posts sit in Report Hacker and he started dozens of accusations (nick952, awesomesauce2222, qpthebossqp, 360Oreo, MrAddictiveGamer, minedudej, tweeker32, EpicElite7000). He applied for moderator in April 2012 (p3342) but nothing in the corpus shows an appointment, so he settled into the role of vocal policy critic and glitch watchdog. He also ran a 'name your price' market stall (p3423), traded TNT and enchanted gear, bid on obsidian bases, and was a energetic shitposter in General (he started the desktop thread, p7981).",
+    "personality": "Meticulous to a fault about hack evidence - frame-by-frame review, slow motion, chat-line timestamps, re-uploads in 1080p 'JUST FOR YOU MASH' (p5051, p5278, p6870, p7913) - yet openly admits uncertainty ('It's possible ForceField, but you never know', p6404). Combustible and theatrical ('You, sir, be very stupid', p5339; 'WHY DONT I GET AN APOLOGY???', p6871) with crude, self-censored humor and running bits ('Seems legit', 'herp', 'yayz', zodiac sign 'penis', p8716). Loyal to staff he likes, quick to troll joke applications aged 4 and 7 (p5484, p8450), and capable of a genuinely structured proposal when he wants to be (p5143).",
+    "positions": [
+      "Anti-AntiCheat, pro-NoCheat: catalogued its food/eating bugs and a v-clip exploit through roofs, urged LaserLag to switch back (p5017, p5020), then celebrated the reversal (p5021).",
+      "Wanted the map reset postponed until Minecraft 1.3 instead of an immediate reset, and proposed temporary virtual chests for players who had already torn down bases (p5143); dismissed the 'reset NOW' posts as repeating obvious demands without new reasons (p5152).",
+      "Thought unbans were far too cheap: second chances 'kinda goes out of hand when hackers can hack without a worry in the world' (p6371); wanted temp-bans extended to 15 days so banned hackers are auto-kicked from their factions (p5367).",
+      "Wanted member replies re-opened on Report Hacker threads: 'Members (BELIEVE IT OR NOT) know more about what's a glitch and/or a hack more than LaserLag or Mash' (p7063, p7071).",
+      "Pro-raiding gameplay changes: re-enable ender pearl teleporting (p6435), accepted TNT breaking obsidian while asking 'whats going to be LEFT to raid?' (p7239, p7244), voted yes to a full wipe of duped wealth (p7465), disable power gain in safezone (p7882, p7908), and ban or warn on setting homes in the warzone (p6252, p6297).",
+      "Cosmetic/economy ideas: swap the [Swag] and [Epic] rank names, add rank-gated /warp swagnether and epicnether, stop home setting in allied territory (p5367); resented the new /tpa system as giving nothing to old-time players (p7234, p7241).",
+      "Skeptical of sloppy claims: IP-locked logins must stay optional (p5668), questioned how a shared minecraft.jar could leak account data (p6261), defended Evolve's base drama with conditions rather than faction politics (p5668), and defended Niknaxx_ from aimbot insinuations (p6367)."
+    ],
+    "faction": "Self-reported past factions 'mooshroom, ftw, gng, weed, niggers, savages' in a semi-joking application (p8450), plus earlier claims of evolve/shitstain/arcane/decimation (p5484); no faction is confirmed by others. His byline consistently sides against faction Lava - 'I expect a bit of hate from Lava' (p5278) - and he repeatedly reported its members, while later posts describe a faction that raided Textus and candib (p6638, p8954, p7490).",
+    "real_life": [
+      "Was 14 years old and living in the United States, Eastern Standard Time, as of April 2012 (p3342).",
+      "Started Minecraft around Beta 1.2, 'a year or two' before 2012 (p3342); claims SwaggerCraft play since September 2011, later inflated to 'since alpha' (p3342, p8614).",
+      "Was a donor: listed rank [Swag] in April 2012, described himself as 'dark blue epic' by September 2012 (p3342, p8450).",
+      "Skype handle SavageBeast568544 and IGN naruto8544 given out for trades (p3422, p3423); by September he claimed he did not have Skype with a microphone (p8450).",
+      "Records gameplay with Bandicam and uploads to YouTube, complaining that re-uploading at 1080p would take 'a long ass time with my internet connection' (p3342, p6870, p7913).",
+      "A joke application lists play time as '10 - 30 min if im not grounded', hinting at parental restrictions (p5484).",
+      "Comfortable with Windows networking: instructed raided players to run 'netstat -n' to log spamming IPs during a suspected DDoS (p7489)."
+    ],
+    "reputation": "Widely treated as a competent glitch/hack investigator, if a noisy one. Friendly with bloodtamer (he endorsed his mod application so hard he'd 'eat my face', p3354), niknaxx_ (p6367), rocketeer55, ShaunDepro, Fire_unknown and Textus, and complimentary toward staff - TrevIzSick as 'Best Mod' (p8197) and gushing over Mash_Tactics' wallpapers (p7983), though he spars with Mash over /tpa and edit rules (p7071, p7241). Feuds: Linden, who called his v-clip video a fake screenshot fraud and he called him stupid in return (p5339, p5354); hawkkiller and G4ssy, who rejected his v-clip proof and implied he aimed (p5136, p5280, p5319, p5350); qpthebossqp and Lava repeatedly (p5278, p6404, p6870); and he denounced Lucas and associates as 'straight up scumbags' (p4222).",
+    "notable_quote": {
+      "text": "It's great that LaserLag gives second chances and all, but it kinda goes out of hand when hackers can hack without a worry in the world.",
+      "post_id": "p6371"
+    },
+    "activity": "139 posts in 95 topics, 36 threads started, from 2012-03-26 to 2012-10-17. Distribution: General 40, Report Hacker 39, SwaggerCraft General 19, Market 11, Official 10, Faction Recruiting 7, Creations 5, Feedback 5. Busy from April onward with a July-August peak driven by the qpthebossqp v-clip affair, the map-reset and obsidian-TNT debates, then thins out to sporadic hack reports and recruiting-troll posts through October; several reports carry edit counts (edited x1-x4) showing he kept updating evidence.",
+    "confidence": "high"
+  }
+]

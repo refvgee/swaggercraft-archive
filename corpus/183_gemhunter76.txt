@@ -1,0 +1,12 @@
+USERNAME: gemhunter76
+aliases: ["gemhunter76"]
+join_date: 2012-06-01 | location: None | member_count_at_last_scrape: 2
+posts: 2 in 2 topics | started 1 topics | first: 2012-07-25T09:50:00 | last: 2012-08-21T10:45:00
+forums: Official(1), Ask a Staff Member(1)
+============================================================
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p5821|t578|2012-07-25T09:50:00] Can I be a Chat moderator?\n\nIs their such a thing?\n\nI'd like to be able to silence or temp ban ppl who spam by changing their faction description a million times. It can't be /ignored by players. I've seen 20 or 30 people at a time, bail from this server when some asshole floods chat with impunity.\n\nThat type of spamming is an extra middle finger to the players and mods.\n\nnightfallstorm was just doing it. Advertising his gay uk sever.\n\nI've seen Mooshroom faction change their description 10000 times in a row.\nYou know who you are...you fucking prick.\n\nThey must think they are pretty cute.\n\nAdvertising other servers should get you banned pretty fast.\n\nBe nice if a limited set of powers could be allowed for chat protection.\n\nnote: nightfallstorm is back... doing more of the same\n-gem
+
+== topic 1320 'Got raided unexplicably , is new obsidian weakness in effect?' in Ask a Staff Member ==
+[p7328|t1320|2012-08-21T10:45:00] My base got raided in the last day or two. I cant figure out why.\nMy power was at max or near max, and i was offline for a day, maybe two.\n\nToday I logged in,and my faction power was down to three. and my base chunk got claimed and robbed. Can my faction power drop to 3 overnight, without me getting killed?\n\nDid somebody hack into my faction and open my faction to new members?\n\nIs their a way to check my recent "deaths", or to see my faction membership over the last few days.\n\nI'd like to find out if this was a hacker, or if my faction power dropped to fast.\n\nThanks\n-gem

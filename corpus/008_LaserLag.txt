@@ -1,0 +1,423 @@
+USERNAME: LaserLag
+aliases: ["LaserLag"]
+join_date: 2012-01-28 | location: Washington | member_count_at_last_scrape: 353
+posts: 169 in 85 topics | started 19 topics | first: 2012-01-28T22:03:00 | last: 2012-09-20T13:44:00
+forums: Official(62), General(39), Feedback(21), SwaggerCraft General(18), Report Hacker(9), Other Games(8), Seeking a Faction(7), Market(3)
+============================================================
+
+== topic 1 'LIKE FIRST' in General ==
+[p4|t1|2012-01-28T22:03:00] I didn't spend as much time as I would have liked setting it up. There are tons of options and stuff but I have to get started on homework ha. I'd appreciate any feedback especially along the lines of layout, color, and forum categories.
+
+== topic 3 'General Discussion Guidelines' in General ==
+[p10|t3|2012-01-29T00:31:00] ur stupid. obama jesus
+
+== topic 5 'ban/ban appeal suggestion' in Feedback ==
+[p14|t5|2012-01-29T02:03:00] You can appeal your ban from the contact page on our website: www.swaggercraft.com
+[p20|t5|2012-01-29T04:24:00] If you promise to uninstall all client modifications and never hack again, I'll unban you tomorrow.
+
+== topic 7 'I LIKE PRETTY COLOURS' in General ==
+[p21|t7|2012-01-29T04:25:00] PINK
+
+== topic 5 'ban/ban appeal suggestion' in Feedback ==
+[p27|t5|2012-01-29T12:09:00] Great. You are now unbanned.
+
+== topic 9 'Pro Bowl' in General ==
+[p28|t9|2012-01-29T13:04:00] Anyone watching it today? I am.\n\nAny thoughts on it?
+[p30|t9|2012-01-29T13:23:00] Jock.
+
+== topic 10 'Suggestions Towards The Server' in Feedback ==
+[p33|t10|2012-01-29T15:45:00] That is a possibility. There aren't any more colors to use but perhaps I could create titles for $60, $70, $80 etc up to $100.
+[p38|t10|2012-01-29T16:17:00] ~OrangeBox wrote:	I want a [Brony] title.\nBut only for me.\nLOL you salty dog.
+
+== topic 12 'Ponies' in General ==
+[p39|t12|2012-01-29T16:19:00] I feel pretty and witty and gay.
+[p43|t12|2012-01-29T16:30:00] [image] https://2img.net/h/24.media.tumblr.com/tumblr_ln5x1lDrY91qgacbfo1_400.gif
+[p45|t12|2012-01-29T16:36:00] Nice.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p46|t13|2012-01-29T16:46:00] Some time in the future I might regenerate the map. The reason for this is primarily because there will be a new jungle biome in the next Minecraft update. Obviously that biome will not exist on the current map which means I'd have to generate a new one for it to appear. And let's be honest, we all want kitties with all of our heart and souls.\n\nI think how I'll go about handling this is installing, for a short period, a virtual chest plugin. I would install it a week prior to the map regen and leave it for a week after. This would give you the chance to deposit some of your items in the virtual chest so they will survive the regen as the items will be saved to a plugin, not map files.\n\nThis won't be for awhile but I just wanted to let you guys know my ideas for the future. Minecraft 1.2 isn't out yet and it will take time after that for Bukkit/plugins to update.
+[p47|t13|2012-01-29T16:53:00] When it comes time, I'll put up a poll  I know a lot of people love their bases and would rather keep that than have a new biome.
+[p49|t13|2012-01-29T16:58:00] ~OrangeBox wrote:	How about everybody over a certain rank gets to keep a certain amount of chunks?\nNo. That's too hard.
+[p52|t13|2012-01-29T17:06:00] B1GBADW0IF wrote:	How about u put the old world for download, and we have to go in mcedit and select our base as a schematic and you put it in the new world? This would only be for donators ofc.\nI will not copy bases from the old world to the new because it is too much work plus some people's bases just can't be feasibly transferred. Like big underground bases.
+
+== topic 15 'Winter X Games' in General ==
+[p56|t15|2012-01-29T17:36:00] EVERYBODY SHOULD BE WATCHING THIS TONIGHT!!! SO FIRED UP FOR SNOWMOBILE BEST TRICK! FRONT FLIP AND DOUBLE BACK FLIP SHOULD BE ATTEMPTED TONIGHT!\n\nSo watch...or you'll be banned.
+
+== topic 16 'New Banner?' in General ==
+[p58|t16|2012-01-29T17:40:00] Looks awesome!!! I put it up. Could I suggest one thing though? Could you take off the website address at the bottom? I don't think it needs it.\n\nOr maybe center it more and use a different font.
+[p60|t16|2012-01-29T18:19:00] Cool! Maybe you could make it the dimensions of the entire gray area at the top.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p61|t13|2012-01-29T18:23:00] I'm so kind.\n\nI think OrangeBox meant that I should charge $100 to save a base haha.
+[p67|t13|2012-01-29T19:31:00] It's worth it to me
+
+== topic 15 'Winter X Games' in General ==
+[p68|t15|2012-01-29T19:32:00] That's a chop.
+
+== topic 18 'Forums' in Feedback ==
+[p86|t18|2012-01-30T00:53:00] Lol.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p87|t13|2012-01-30T00:54:00] B1GBADW0IF wrote:	What I would do is leave the regular world and make a portal to the new world and people can transfer there items through the worlds. And you would keep it on for a week and delete the old world. The only problem I see is there might a lot of lag.\nThe virtual chest basically does the same thing...
+
+== topic 15 'Winter X Games' in General ==
+[p90|t15|2012-01-30T01:11:00] Well you guys missed a front flip on a snowmobile and a perfect run by Shaun White.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p93|t13|2012-01-30T01:16:00] It would be too hard to monitor every donor's virtual chest and put a limit on amounts especially since some have donated multiple times. I think the simplest and most fair thing to do is to give everyone access.
+
+== topic 15 'Winter X Games' in General ==
+[p103|t15|2012-01-30T11:56:00] [image] https://www.youtube.com/embed/dQLCO9JkVeE
+
+== topic 16 'New Banner?' in General ==
+[p106|t16|2012-01-30T16:31:00] Looking good! I took a screenshot of the gray area, you can download it and see the dimensions or whatever. My only suggestion about the new version is to take away the red glare thing behind the S.
+
+== topic 18 'Forums' in Feedback ==
+[p108|t18|2012-01-30T18:06:00] rick123 wrote:	Reason why chocolate milk is shit.\n1. fuck choclate\n2. fuck milk\n3. fuck strong bones\n4. milks for bitches\n5. your a bitch\n6. cows are queer\n7. i eat cows\n8. fuck animals\n9. i eat bitches\n\nQuoted for truth.
+
+== topic 23 'Star Wars: The Old Republic' in Other Games ==
+[p146|t23|2012-01-31T14:54:00] Mash and I play SWTOR.\n\nWe play on the server "Wall of Light" on the Republic side.\n\nMy username is "Lag" and his is "Mash".
+[p154|t23|2012-01-31T18:00:00] How long until your birthday? You better play with us
+
+== topic 25 'SU......PERBOWL' in General ==
+[p175|t25|2012-01-31T19:47:00] I can usually find reasons to root for a team... i.e. I wanted to see the 49ers in the Super Bowl because of the Alex Smith story and I wanted to see the Ravens because it might be Ray Lewis/Ed Reed's last shot.\n\nSadly, I have almost no rooting interest in either team. All I can hope for is the game come to down to the final minutes or overtime.\n\nI'm just gonna pick New England.
+
+== topic 29 'Skyrim' in Other Games ==
+[p224|t29|2012-02-01T16:21:00] Nothing.
+
+== topic 31 'minecraft' in Other Games ==
+[p252|t31|2012-02-01T21:27:00] whiskeasy wrote:	You'd think they would update the graphics or something, I mean wow, it's 2012.\nThis.
+
+== topic 33 'Goodbye <3' in General ==
+[p256|t33|2012-02-01T21:35:00] Goodnight, sweet prince.
+
+== topic 31 'minecraft' in Other Games ==
+[p275|t31|2012-02-01T23:32:00] ttomss wrote:	i like 16x16 cuz its easy to alter my texture to what i want like 2 moths ago i made all my tools different colourd dildos\nYou're hilarious.
+
+== topic 45 '/f powerboost For Donors?' in Official ==
+[p286|t45|2012-02-02T13:50:00] The Factions update includes a new feature: /f powerboost. This allows me to boost a certain player or faction's power up by a set amount. For example, if I boost your power by 5, you will have a max power of 15, instead of 10.\n\nI'm wondering what everyone thinks about adding a powerboost as a donation perk.\n\nThere are 3 options:\n\n1. Adding them in intervals of 1 to the ranks: 1 extra for Iron, 2 for Gold, 3 for Diamond, 4 for Swag, 5 for Epic.\n\n2. Adding them in intervals 2 to the ranks: 2 extra for Iron, 4 for Gold, 6 for Diamond, 8 for Swag, 10 for Epic.\n\n3. Or not adding it because it would make donors too overpowered from a raiding standpoint.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p289|t13|2012-02-02T14:13:00] People, people, people! Please read the post!!! Did nobody see the part about the virtual chest? YOU CAN STORE STUFF IN IT AND IT WILL BE THERE NO MATTER WHAT WORLD YOU ARE IN. Stuff in your virtual chest will survive a world reset! THAT IS HOW WE WOULD TRANSFER ITEMS BETWEEN WORLDS. LOL.
+[p293|t13|2012-02-02T14:24:00] adamg355 wrote:\n\nLOL i just saw the 3rd page and didn't see your origional post but everybody is complaining about it so i decided to put my thought in\n\nAnd cool a virtural chest nice.\nHahaha no biggie xD That wasn't directed entirely at you.
+[p307|t13|2012-02-02T17:19:00] I haven't looked at any of the virtual chest plugins yet but I assume you can set it to whatever you want... I'm not going to let it be infinite though. There will be a limit.
+
+== topic 48 'Forums in the forum xD' in Feedback ==
+[p332|t48|2012-02-02T21:21:00] All good suggestions. However I don't think their is enough traffic to the forums to necessitate a bunch of subforums. I think I will separate the Faction section in to a "Looking for Faction" section and a Faction recruitment section.
+
+== topic 12 'Ponies' in General ==
+[p333|t12|2012-02-02T21:22:00] Hurr duurrrr ponies are for gurls, they are dummm!!!!!!!!11!!1!
+
+== topic 50 'LasarLeg' in Report Hacker ==
+[p345|t50|2012-02-02T21:52:00] WER IZ ADMEN?????????/ BAN HIM HACKS I KNOW HACKS NO OWTHR EXPLENASHION
+
+== topic 49 'Player Description Template' in Seeking a Faction ==
+[p351|t49|2012-02-02T22:00:00] In-game name: LasxrLeg\n\nTime spent on server: 7 min\n\nPrevious factions (if any) : none no 1 will inv me 4 some reezon\n\nNotable skills/preferences(Miner/PvPer/Raider/etc.): rape ppl n mine stuf good\n\nPrevious bans from the server (if any) : 5 timz for hecking n mowth1ng off\n\nNotable MCMMO skills: wat is that\n\nLength of time playing Minecraft (Approximate) : wel im 6 yurs old so yoo dew da math\n\nDonation rank (if any) : member
+
+== topic 11 'Mob tower for sale!' in Market ==
+[p402|t11|2012-02-03T00:12:00] Moved to new Market forum.
+
+== topic 56 'Custom Builds' in Market ==
+[p403|t56|2012-02-03T00:12:00] Moved to new Market forum.
+
+== topic 26 'Full Obsidian Base for sale.' in Market ==
+[p404|t26|2012-02-03T00:12:00] Moved to new Market forum.
+
+== topic 51 'Pokemans!' in Other Games ==
+[p406|t51|2012-02-03T00:29:00] Editing EVs is for winners who want to spend more time battling real people than scrub Pogeymans.
+
+== topic 45 '/f powerboost For Donors?' in Official ==
+[p410|t45|2012-02-03T01:24:00] Lol I will leave the poll up for a few more days, possibly a week. If it does happen, it's gonna be a real B doing this command for current donors XD.
+
+== topic 48 'Forums in the forum xD' in Feedback ==
+[p792|t48|2012-02-05T02:32:00] Your so dumb.
+
+== topic 84 'Why the server has been offline all day.' in Official ==
+[p794|t84|2012-02-05T02:36:00|edited:LaserLag x1] The server was crashing repeatedly for no apparent reason. No errors in the log or anything. I contacted our host and I finally found the reason:\n\nQuote :			There have been several DDoS attacks on the node your server is on. We have yet to determine which server is being targeted in particular. Do you know if they are possibly being directed at you? If so, it will help is resolve the issue.\nThey also said they are working on finding the attacker ASAP. Sorry but this one is out of my hands. I'm waiting for word back from our host. We should be back online tomorrow. I appreciate your patience.\n\nUpdate: Just emailed the host. Asking what the best action to take is. I don't want to bring the server back on just to have it crash every minute.
+
+== topic 60 'Forum posting in general' in Official ==
+[p796|t60|2012-02-05T02:38:00] But what if we have I have a question regarding one of the issues being discussed?
+
+== topic 31 'minecraft' in Other Games ==
+[p797|t31|2012-02-05T02:39:00] whiskeasy wrote:		adamg355 wrote:		whiskeasy wrote:	You'd think they would update the graphics or something, I mean wow, it's 2012.\nThe graphics are just fine get a different texture pack.\n\n\nhaha\nWhat are sarcasm?
+
+== topic 84 'Why the server has been offline all day.' in Official ==
+[p799|t84|2012-02-05T02:42:00] jokaly wrote:	I wasnt patient...\nYou're welcome.
+[p877|t84|2012-02-05T13:27:00] It's back online. Still watching for DDoS attacks. I think the host is going to monitor it.
+
+== topic 88 'NEED ADMIN HELP PLEASE' in General ==
+[p919|t88|2012-02-06T01:59:00] I did not ever know that /home bed was an option for anyone... It was never intended and if it isn't working now, it's going to stay that way.
+
+== topic 90 'My English Paper' in General ==
+[p948|t90|2012-02-06T22:21:00] A+
+
+== topic 105 "Looking for New Moderators - Post here if you're interested." in Seeking a Faction ==
+[p1002|t105|2012-02-09T00:30:00|edited:LaserLag x2] Sadly, ShepherdBook has resigned as moderator. There are no hard feelings and I know everyone loved how great of a job he did. Of course, this now leaves us devoid of mods.\n\nI would like to find 2 to 3 fairly active moderators. I have some strict requirements though. Please read these and only put yourself up for consideration if you feel you can meet these demands.\n\nHere are some duties that would be expected of you as a SwaggerCraft mod:\n\n1. Straight up ban people who autospam, including "left the game".\n\n2. Check the NoCheat violations of persons whom are called out in chat. It may take time to learn how to read these but generally violations that are low in number and only in one or two categories don't mean anything. However, if the violations are in the hundreds/thousands, and in multiple categories, I'd say you are safe to ban them. Also it is requirement to use a chatmod that allows chat scrolling. Or just use SpoutCraft which has it built in.\n\n3. Not overly necessary but try to help people with honest questions such as ones involving plugins like Factions and mcMMO.\n\n4. If a person is typing in caps excessively, ask them to stop. If they don't, give them a temporary mute.\n\n5. Warn people who advertise other servers. If they don't stop, feel free to ban.\n\n6. Use the command most appropriate for the job. Use your best judgement on whether to /ban, /kick, /jail, /mute etc.\n\n7. Perhaps most important...when in doubt, ask me! I'm available at almost all hours.\n\nPlease remember that you represent SwaggerCraft. It is important to be mature at all times but this doesn't mean you can't joke around\n\nThings to avoid and other tips:\n\n1. Do not let your emotions affect how you moderate. For example, obviously do not ban someone just because they raided you or killed you. (I CAN NOT STRESS THIS ENOUGH). If someone is harassing you, even though a rule says "Do not disrespect admins and mods", try to be the bigger man and /ignore them. It's safe to say that you will have a target on your back; do not let people get in your head.\n\n2. Do not let the power go to your head. You are a player like everyone else. I once had a mod go on a mass banning spree. It was bad.\n\n3. There is a difference between glitching and hacking (and lag for that matter). Generally I do not ban for glitching (besides like duping and bedrock mining) because it's too hard to prove. If people are confused about things, please point them to the Tips page on our website.\n\n4. You are allowed to play regularly. Let people know you have no special powers besides moderating tools if they accuse you of foul play. For example, you can not spawn items, teleport to people (besides /tpa), use god mode, or go invisible.\n\n5. Do not give in to people begging (oh they will beg) for action if you deem that the person isn't hacking from the tools available to you. If it is a big deal, pass it on to me. I have access to the full NoCheat logs that ARE NOT cleared upon log out.\n\n6. Just because you are a mod it doesn't mean you are untouchable. Your powers can be revoked at any time and you can be banned too.\n\nGeneral banning procedure:\n\nWhen you do the /ban command, it works like this: "/ban [playername] [reason]". For the reason (obviously) put why they are being banned i.e. speed hacking, server advertising, autospam, etc. Also tell them that they can appeal their ban at www.swaggercraft.com\n\nFor example, banning someone with very high fight violations (forcefield or something) would look like this:\n\nCode:							/ban LaserLag Fight violations - Appeal at swaggercraft.com\n\nCommands available to you:\n\n1. /ban -usage: /ban [playername] [reason]\n2. /mute -usage: /mute [playername]\n3. /togglejail - usage: /togglejail [playername] jail\n4. /kick -usage: /kick [playername] [reason]\n5. /nocheat playerinfo [playername]\n\nYou can also use temp for most commands. For example: /tempban [playername] [time]\nThe time is weird though and has to be written in seconds. To ban someone for 5 minutes, it would look like /tempban laserlag 300\n\nHere is the kicker. I will require every single moderation move you make, from a mute to a ban, to be recorded (screenshot or video depending on situation) and then posted on the private Ban Reports forum that will become visible to you. For certain things, like server advertisement or autospam, a screenshot will do. But for NoCheat violations where a chat scroll is required to see their name, it has to be a video.\n\nThe reason for this is so I can know whether or not you are abusing your powers. I do not want people being banned for no reason or for stupid reasons.\n\nIf I find out you are abusing your powers, you will be IP banned.\n\nOkay, now on to the application format. Please copy/paste this in to your post and fill it out.\n\nMinecraft name:\nAge:\nCountry:\nHow long have you been playing Minecraft?\nHow long have you been playing on SwaggerCraft?:\nHow often do you play on weekdays?\nHow often do you play on weekends?\nWhy do you think you will be a good mod?:\n\nFinalists will be contacted and a Skype interview may be conducted.
+[p1028|t105|2012-02-09T14:59:00] Lol. The server has been around for barely 5 months. Just sayin'.
+
+== topic 107 'Please up vote SwaggerCraft on reddit!' in Official ==
+[p1045|t107|2012-02-09T19:50:00] Go here and click the up arrow in the top left.\n\nDon't be afraid to leave a nice comment too
+
+== topic 105 "Looking for New Moderators - Post here if you're interested." in Seeking a Faction ==
+[p1046|t105|2012-02-09T20:02:00] Mash_Tactics wrote:	Yes, the server was here during 1.7.3\n\n1.8 came less than 5 months ago.\n\nThe server was started in September. Do you really think that us, the founders, would forget when it was started?							Quote :			The server was started in September.\nQuote :			started in September.\nQuote :			September
+[p1050|t105|2012-02-09T22:35:00] samsizzle wrote:	How active do you have to be? Like 3 hours a day or more?\nYeah, preferably 3 or more hours a day. The longer the better. The major factor though will be maturity.\n\nAlso, a tip for you future applicants, proper English goes a long way.\n\nso don tipe like dis plz and mebe u wil get notized beter
+
+== topic 66 'Plugin Suggestions' in Feedback ==
+[p1071|t66|2012-02-10T18:44:00] Moved to Feedback forum. I looked at the BookWorm plugin. I like it and I'll think about implementing it.
+
+== topic 142 'UPDATE: mcMMO is back!' in Official ==
+[p1230|t142|2012-02-12T22:26:00|edited:LaserLag x2] Due to lag and a ton of bugs caused by mcMMO, it will be temporarily disabled. It will probably be disabled until they release a new update. My apologies to all you RPG enthusiasts.\n\nAlso, if you have any screenshots or video of people abusing mcMMO bugs, please post it here or contact me.\n\nmcMMO released an update and we are now running it. It's back and better than ever!
+
+== topic 105 "Looking for New Moderators - Post here if you're interested." in Seeking a Faction ==
+[p1304|t105|2012-02-13T21:56:00] People...\n\nPlease do not use this thread to bash mods or applications. This thread is only for posting your mod application. You can do all the criticizing you want in the feedback forum.
+
+== topic 118 'Nether Suggestions' in Feedback ==
+[p1333|t118|2012-02-14T20:37:00] Land claiming is disabled for reason. It's hard enough to manage one world. The Nether is a pain because it's so easy for a faction to claim a section of land and basically make huge areas of the Nether inaccessible.\n\nSo yeah it's basically a wilderness to explore and get resources. Personally, I'd rather have it disabled altogether but when enchants came out it justified bringing it back.
+
+== topic 45 '/f powerboost For Donors?' in Official ==
+[p1335|t45|2012-02-14T22:21:00] Textus wrote:	I think this would be a good idea if you made it so people spawn at their /f home when they die.\nThis will never happen. The main reason is because if another faction gets in your base and kills you, you're done. You'll get spawn killed over and over. Lose all your power and lose your base. There is nothing wrong with the current system of spawning at spawn. Lol.
+
+== topic 154 'Fighting skills got reset.' in Feedback ==
+[p1373|t154|2012-02-16T15:01:00] Sorry about this. I was going to implement a level cap for combat skills at 500. I started lowering a few people on /mctop before I realized the cap wasn't working and was causing the server to crash.\n\nNext time you're on, I can restore your stats so it is fair. I have a backup of them.
+
+== topic 157 'HeroicDeath Message Suggestions' in SwaggerCraft General ==
+[p1374|t157|2012-02-16T15:05:00] HeroicDeath is the plugin that announces how people die. The messages are fully customizable. Use this thread to come up with some hilarious and witty death messages. I'll add some good ones to SwaggerCraft.\n\nHere is the list of death categories:\n\n:Drown\n:Cactus\n:Fire\n:Explosion\n:Creeper\n:Fall\n:PVP\n:Void\n:Monsters\n:Lava\n:Other\n:Suffocation\n:Dispenser\n:Lightning\n:Suicide\n:Starvation\n\nAnd here are the variables you can use:\n# - %d holds the name of the dead player.\n# - %a holds the name of the attacking entity (player or monster) for PVP and Monster deaths.\n# - %i holds the name of the attacking player's current item for PVP deaths.
+
+== topic 129 'New ideas/things at spawn?' in SwaggerCraft General ==
+[p1375|t129|2012-02-16T15:07:00] ShaunDepro wrote:	The arena portals work well, but you have to agree that they could be improved to fit with the rest of the theme of the spawn, not just a bedrock tent with water held back by signs.\nJust working within the confines of that warp plugin
+[p1376|t129|2012-02-16T15:09:00] ShepherdBook wrote:	If I wanted to nitpick - I would actually change the arena portal too.\n\nSpecifically, remove the water.\n\nWhen I have given away a large amount of tnt - I find that the portals are "overloaded" with too many people using them.  I would hop in one and then find - 5 secs later - that my air supply is going down and I am not porting.  I go to leave and someone has blocked me in place.  I have to /f home (and hope there are no enemies near me) before I end up drowning.\n\nSo.... yeah:  removing the "lets kill you by drowning" death hazard would be great.\nThe water is necessary for the warps.
+
+== topic 158 'UPDATE: [Iron] Giveaway is over' in Official ==
+[p1378|t158|2012-02-16T15:39:00|edited:LaserLag x1] It's that time of the year again, folks. I will be giving away another free [Iron] rank! All you have to do is...\n\n1. Vote everyday on all the server lists we are listed on - found here. You must also leave a nice comment on each server list page. This can be a copy/paste of the review you will be writing below.\n\n2. You must go to our Minecraft Forum thread and our Planet Minecraft page and write up a nice review. Also, don't forget to vote us up on Planet Minecraft (upper left corner, diamond above the numbers).\n\n3. Finally, you have to follow me on Twitter and tweet me when you have completed the previous steps. Please include your Minecraft name and any other aliases on those sites if needed. If you don't have a Twitter account, make one! You can find my Twitter page here - @LaserLag\n\nAfter about a week or so I'll choose someone who wrote an awesome review and completed all the steps to receive the [Iron] rank\n\nOnly non-donors are eligible to win. But please, everyone, feel free to do this! [strike]
+
+== topic 159 'Graphic Designers - Look here!' in Official ==
+[p1380|t159|2012-02-16T16:49:00|edited:LaserLag x2] I feel that SwaggerCraft's online presence demands a more professional look. There are three things that I would like: a logo, a banner (few sizes), and a background for the website and forum.\n\nHere's more info:\n\nThe color scheme I'm looking for is basically the new colors of swaggercraft.com - #ffffff, #222222, and #0072F2\n\nThe logo should say SwaggerCraft and try to incorporate a Minecraft style in someway. Dimensions don't really matter but obviously don't make it too big or too small. I'd like to use the logo for my twitter background too.\n\nI need 2 types of banners. One for advertising and one for the website/forum.\n\nThe advertising banner should be 468x60 and convey something along these lines:\n\nTry to incorporate the logo in the banners and background.\n\nKeep in mind that I'm looking for high quality stuff. Don't waste your (and my) time posting stuff you made in MS Paint.\n\nIf you have any questions, feel free to ask!\n\nPlease post what you come up with here. If I use what you make, you'll be compensated on SwaggerCraft
+[p1391|t159|2012-02-16T19:57:00] pogdoo wrote:	Laser why dont you do a double iron rank giveaway and the best one of these gets an iron rank as well?\nThe reward for this will vary on the quality of the work.
+[p1397|t159|2012-02-16T22:01:00] whiskeasy wrote:	Two ad banner designs so far.\nMaybe if there are enough entries, you should have a forum-wide vote?\n\n1.\n\n2.\n\nWow! Those look great.\n\nAnd a vote is a possibility. But I know what I like
+[p1398|t159|2012-02-16T22:04:00] ShepherdBook wrote:	Rough Draft:\n\nTrying to fit a sparkle pony in here but having trouble. Will repost when I have that done.\n\n(I think this one is a winnar)\nShut it down. Let's go home. We have a winner.
+[p1409|t159|2012-02-17T02:14:00] Everyone please read the new color scheme information that I updated in the original post. You don't have to match these colors entirely but it would be nice if you could stick to this general color scheme.\n\nSorry for the late update
+[p1419|t159|2012-02-17T07:41:00] whiskeasy wrote:	My attempts at working around the color scheme are as follows\nbackground / logo thing\nwith color scheme kinda / alt color\nand a new ad banner adhering to the color scheme which I like less than the other ones\n\nIf anyone has any feedback, I'd love to hear it. Also, anyone can feel free to build upon my designs if they wish.\nThis is pretty good. I'm going to use it for my twitter background for now
+[p1425|t159|2012-02-17T14:30:00] GetKnifed808 wrote:\n\nSame thing as my other banner but with the new colors. Any suggestions?\n\nEdit: Oh and what size should the logo be. the same as this?\nI'm thinking more of a square or slightly rectangular logo. Exact dimensions do not matter but just make sure you can resize it just in case.\n\nAlong these proportions:\n\nor\n\nEdit: If you need more ideas, I like how Minecraft-server-list.com did their logo/banner thing:
+[p1436|t159|2012-02-17T19:51:00] One more thing to think about... I like a minimalistic look. Simple yet stylish. Kind of like the new look of the website.
+
+== topic 163 'Skyrim Adventures' in Other Games ==
+[p1439|t163|2012-02-17T20:59:00] Once upon a time I made past the introduction thing and then realized my laptop can't run it. The end.
+
+== topic 121 'Unfunny Annoying Bastards...' in Report Hacker ==
+[p1449|t121|2012-02-17T23:28:00] I should really check this forum more often XD.
+
+== topic 159 'Graphic Designers - Look here!' in Official ==
+[p1480|t159|2012-02-18T21:41:00] MrCabbagePotato wrote:	Here's my Banner. I tried to make it simple yet stylish, But I guess thats your choice xP\n\n\nI think this is a good start. I could use something like this for the website but I would need a few changes:\n\n1. Make the dimensions about the dimensions of the red rectangle, maybe a bit smaller. But so it will fit in it:\n\n(Also, not the size of the red rectangle in that image but inside of that general area on the website. The image is a bit smaller than reality )\n\n2. I like that blue font on the white background. But for the website, I won't need the "www." and ".com" part. Just make SwaggerCraft a bit bigger. I also do not need the server IP on the image.\n\n3. Get rid of the black part and just incorporate that text in to the white part.
+[p1491|t159|2012-02-19T14:56:00] MrCabbagePotato wrote:	Okay, I took what you said into account and changed it to fit what you said. I stole the Diamond in the A from the Logo someone made :3\n\nMy Logo will be coming later in the week, between Monday and Wednesday, I'm looking forward to it.\nThis is getting close but here are a few more things...\n\nReduce the height of it by about 25%. It's a little too tall.\n\nMake the SwaggerCraft text bigger (might need to make the image a bit longer).\n\nPerhaps try doing a black or another color background for the "Pvp......Go raid" text at the bottom. So it isn't all white.\n\nBasically squish it down so there isn't all that white space and make the SwaggerCraft text bigger
+[p1546|t159|2012-02-21T20:26:00] PvP_Beast wrote:	My entry.\n\\nTo go on Swaggercraft.com Homepage. Fits inside the rectangle.\n\n\nLooks pretty good. However, I just realized that having the banner where I wanted it doesn't look good at all haha. So now I'm asking for a full width banner that fits in the gray area of swaggercraft.com\n\nSorry for all these changes XD
+[p1584|t159|2012-02-22T23:43:00] Wow, thanks a lot man! Those look stunning
+[p1586|t159|2012-02-22T23:56:00] PvP_Beast wrote:	No problem. . Any more requests? Lol.\nOne site needs a 560x100 banner. Other than that, not much right now XD\n\nWell...actually... the bottom font on the small banner. It is kind of muddled/hard to read after uploading to server sites. Do you think you could use a plain yet 8bit looking font for that? Only on the small banner.
+[p1593|t159|2012-02-23T04:57:00] Beast, read your last post XD
+[p1609|t159|2012-02-23T22:02:00] PvP_Beast wrote:	I do not understand what I was trying to say to be completely honest. I was tired at the time. I apologize for the confusion. Lulz.\n\nO. Now I look stupid and was confused. I understand now. Lolol. Derp.\nLaserLag wrote:	Beast, read your last post XD\n\n\nHaha. Do you think you could do that 560x100 banner?
+
+== topic 158 'UPDATE: [Iron] Giveaway is over' in Official ==
+[p1610|t158|2012-02-23T22:15:00] Thanks everyone for entering! Unfortunately for everyone not named 73554b, you didn't win.\n\nOnce again, 73554b comes away with a free [Iron] rank. Expect a giveaway sometime in the future.
+
+== topic 66 'Plugin Suggestions' in Feedback ==
+[p1678|t66|2012-02-26T04:55:00] As far as I know there is no plugin that can stop actual x-raying. All the ones posted just monitor ore habits and see if like they are mining diamonds too quickly. Which, to be honest, isn't that big of a deal to me.\n\nCFBanner was the only plugin that came close to stopping x-ray by actually disabling the use of Zombe and CJB cheats but it's out of date plus there are many, many other clients.
+[p1679|t66|2012-02-26T04:57:00] vongriva wrote:	what economy plugin does swaggercraft use? if it isnt iconomy, you definitaly need to use iconomy, it is really organized.\nI use EssentialsEco. iConomy took months to update, was too clunky, and has tons of features I had no use for. EssentialsEco is easy to use and built in with Essentials. It does exactly what I need it to do.
+
+== topic 159 'Graphic Designers - Look here!' in Official ==
+[p1794|t159|2012-02-28T16:25:00] UNDEADbladeMC wrote:	I think the white bit should go and maybe the the same colour as the forum background\nOh for the forums yeah. This is a good idea. I'll have to talk to PvP_Beast.
+
+== topic 258 '/spawn command' in SwaggerCraft General ==
+[p1933|t258|2012-03-05T23:58:00] pogdoo wrote:		ShaunDepro wrote:	With a much longer delay to teleport / longer time to use (like kits.)\nYes a long delay something along the lines of 48 hours?
+
+== topic 387 "OKAY YALL READ THIS. 4/13/2012 - I'VE SWITCHED FROM ANTICHEAT TO NOCHEAT+" in Seeking a Faction ==
+[p2529|t387|2012-04-02T16:04:00|edited:LaserLag x2] Basically all you need to know is that it's now /nocheatplus playerinfo [name] now. For more info on the plugin, Google it
+
+== topic 424 'CORRUPTED MODS' in Creations ==
+[p2776|t424|2012-04-11T02:49:00] Wow, this is awesome! Could you upload a version with out the text?
+
+== topic 570 'Suggestions for tips page.' in Official ==
+[p3260|t570|2012-04-25T12:12:00] I recently made some minor updates to our tips page. I'm sure a lot of this is out of date. I haven't raided in a loooooong time (never on SwaggerCraft) so I don't know all the latest tricks of the trade. If there are any new glitches you'd like to share with the community, post here! Also, let me know if you feel anything else should be added.
+
+== topic 569 'RIP Kilinkrevenge' in General ==
+[p3261|t569|2012-04-25T12:15:00] O.o
+[p3264|t569|2012-04-25T14:38:00] 8_B_A_L_L wrote:	Link me a news article thing.\nThis.
+
+== topic 414 'WHAT DO U DO WHEN SWAGGERCRAFT IS DOWN' in SwaggerCraft General ==
+[p3265|t414|2012-04-25T14:40:00] I die a little on the inside.
+
+== topic 424 'CORRUPTED MODS' in Creations ==
+[p3266|t424|2012-04-25T14:48:00] ShaunDepro wrote:\nMy new Twitter background
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p3335|t578|2012-04-27T18:58:00|edited:LaserLag x5] This post is pretty old. But feel free to post an application anyways. If we have interest in you, you will be approached.\n\nWell it's about that time again. Recently, our current mods have not been as active as I would like. I'm in need of some cool, mature, trustworthy people that can handle the responsibility of being a SwaggerCraft moderator.\n\nHere are some duties that would be expected of you as a SwaggerCraft mod:\n\n1. Straight up ban bot spam.\n\n2. Check the NoCheat violations of persons whom are called out in chat. It may take time to learn how to read these but generally violations that are low in number and only in one or two categories don't mean anything. However, if the violations are in the hundreds/thousands, and in multiple categories, I'd say you are safe to ban them. If you have any questions, please consult another moderator or myself.\n\n3. Try to help people with honest questions such as ones involving plugins like Factions and mcMMO.\n\n4. If a person is typing in caps excessively or spamming ("CAN I JOIN A FRACTION etc", ask them to stop. If they don't, give them a temporary mute.\n\n5. Ban people who advertise other servers.\n\n6. Use the command most appropriate for the job. Use your best judgement on whether to /ban, /kick, /mute etc.\n\n7. Donors can be banned but please make sure your proof is solid (that goes for all other bans of course).\n\n8. Perhaps most important...when in doubt, ask me! I'm available at almost all hours.\n\nPlease remember that you represent SwaggerCraft. It is important to be mature at all times but this doesn't mean you can't joke around\n\nThings to avoid and other tips:\n\n1. Do not let your emotions affect how you moderate. For example, obviously do not ban someone just because they raided you or killed you. (I CAN NOT STRESS THIS ENOUGH). If someone is harassing you, even though a rule says "Do not disrespect admins and mods", try to be the bigger man and /ignore them. It's safe to say that you will have a target on your back; do not let people get in your head.\n\n2. Do not let the power go to your head. You are a player like everyone else. I once had a mod go on a mass banning spree. It was bad.\n\n3. There is a difference between glitching and hacking (and lag for that matter). Generally I do not ban for glitching (besides like duping and bedrock mining) because it's too hard to prove. If people are confused about things, please point them to the Tips page on our website.\n\n4. You are allowed to play regularly. Let people know you have no special powers besides moderating tools if they accuse you of foul play. For example, you can not spawn items, teleport to people (besides /tpa), use god mode, or go invisible.\n\n5. Do not give in to people begging (oh they will beg) for action if you deem that the person isn't hacking from the tools available to you. If it is a big deal, pass it on to me. I have access to the full NoCheat logs that ARE NOT cleared upon log out.\n\n6. Just because you are a mod it doesn't mean you are untouchable. Your powers can be revoked at any time and you can be banned too.\n\n7.  PLEASE BE POLITE AND COURTEOUS TO ALL PLAYERS! Help new people with their questions.\n\nGeneral banning procedure:\n\nWhen you do the /ban command, it works like this: "/ban [playername] [reason]". For the reason (obviously) put why they are being banned i.e. speed hacking, server advertising, autospam, etc. Also tell them that they can appeal their ban at www.swaggercraft.com\n\nFor example, banning someone with very high fight violations (forcefield or something) would look like this:\n\nCode:							/ban LaserLag Fight violations - Appeal at swaggercraft.com\nI MUST STRESS THAT PUTTING A MEANINGFUL REASON IS OF UTMOST IMPORTANCE TO ME.\n\nCommands available to you:\n\n1. /ban -usage: /ban [playername] [reason]\n2. /mute -usage: /mute [playername] (TimeUnit) (TimeType)\n3. /togglejail - usage: /togglejail [playername] jail (Edit: Actually, we don't use jail. Don't worry about this.\n4. /kick -usage: /kick [playername] [reason]\n5. /nocheatplus playerinfo [playername]\n\nYou can also do /tempban. For example: /tempban [playername] [amount] [typeoftime]\nTo ban someone for 1 hour, it would look like /tempban laserlag 1 hour\n[/color]\n\nHere is the kicker. I will require every single moderation move you make, from a mute to a ban, to be recorded (screenshot or video depending on situation) and then posted on the private Ban Reports forum that will become visible to you. For certain things, like server advertisement or autospam, a screenshot will do. But for NoCheat violations where a chat scroll is required to see their name, it has to be a video. You can either post your reports as they happen or wait until the end of the day.\n\nThe reason for this is so I can know whether or not you are abusing your powers. I do not want people being banned for no reason or for stupid reasons.\n\nIf I find out you are abusing your powers, you will be IP banned.\n\nOkay, now on to the application format. Please copy/paste this in to your post and fill it out.\n\nMinecraft name:\nAge:\nCountry and timezone:\nHow long have you been playing Minecraft?\nHow long have you been playing on SwaggerCraft?:\nHow often do you play on weekdays?\nHow often do you play on weekends?\nDo you have any experience reading NoCheat violations?\nDo you have any mod/admin experience on another server?\nAre you a donor? If so, what rank?\nDoes your computer have the capability to record video of bans?\nCan you be reliably contacted through email, Twitter, and/or Skype?:\nWhy do you think you will be a good mod?:\n\nFinalists will be contacted and a Skype interview may be conducted.[/b]
+[p3363|t578|2012-04-27T22:41:00] Fire_unknown wrote:	This should not be fair that donors get treated differently. EVERYONE should be treated the same.This is like being racist but with money,\nDonors can still be banned. However, I would rather handle their cases myself because when you're dealing with real money...it IS different.
+[p3376|t578|2012-04-28T12:06:00] I've updated the application. If you've already posted your app, could you update your post to include your timezone? Thanks!
+[p3430|t578|2012-04-29T23:18:00] xxxmarine79 wrote:	I want be mod\nI catch cheters and hakers\nI always will be troo to swagger\nYou are the bestt lazer!\nI think me and you as a team equals two thumbs upp!\nI like minecraft\nI dig holes and look for ores in reel life and i found diamond once, then i lost it when a creaper esploded LOLOALAOLAAOALOALA my mom thought that was funny\nI think if you make my mod that you well be  vury hapy with whatch you get.\nummm my mom says that you have to give me a chance or it would be your loss.\nyou can always call me ALWAYS 4ever you just tell mom its Lazer and you need to speak to bobby and she will come get me. But dont call aftur 4pm or before 5pm ok???????\nOk so I need special mod powers and make me the head admin mod. I will be bettur then the rest and bettur then nikecleats because his name is a shoe and shoes smell LMAOROFLMAOFDLSFOLASLDFOAMCAOSDCARLVREOLv\n\n\nPlease welcome the new admin.
+[p3483|t578|2012-05-02T22:09:00] Please do not critique applications. That's my job
+[p3617|t578|2012-05-10T19:42:00] I added two new fields to the application:\n\nDo you have any experience reading NoCheat violations?\nDo you have any mod/admin experience on another server?\n\nPlease update your mod apps
+
+== topic 625 'West Gate Pvp Border. Like or No?' in SwaggerCraft General ==
+[p3618|t625|2012-05-10T19:52:00|edited:LaserLag x1] I'll probably get around to doing this soon. I personally don't see how it will help but if that's what the players want, I'll give it to them haha.\n\nI just see it like this... If someone really wanted to PvP, they would use West Gate or the arena. The line hoppers only show up for PvP because they can do just that. Take away that ability and they just won't show up anymore. I don't see how this solves anything.\n\nBut again, I will try to add the wall soon but I'll have to change a lot around the other sides because of the hills. Not a big deal but it will be a little bit harder than it was for West.
+
+== topic 670 'Is the server down????' in SwaggerCraft General ==
+[p3926|t670|2012-05-20T23:06:00] Yes it was a DDoS attack and we are fairly certain on who was behind it. I'm just waiting for host to do some stuff, including move us to a working IP.
+
+== topic 701 'Tutorial and Tips for new players' in Official ==
+[p4168|t701|2012-05-28T19:00:00] I want to add a tutorial page to help new players. What do you think should be on this page? Do you have anything you want to contribute? Maybe a video on how to build a TNT cannon or how to make a secure base. Anything would be appreciated!
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p4219|t578|2012-05-30T14:40:00] codydragon wrote:	Minecraft name: codydragon\nDo you have any mod/admin experience on another server? Yes, I am admin on SwavverCraft\nSwavverCraft
+
+== topic 676 'GetKnifed808 - Good Bye Message' in SwaggerCraft General ==
+[p4410|t676|2012-06-05T14:03:00] I don't understand these posts about how SwaggerCraft has gotten worse. It's always had the same general setup. It's not like I removed Factions or something. With that being said, it's fine if you get bored with it. Just move on and skip these drama queen posts.\n\nIn my eyes, the server has had several improvements that players were asking for. Such as the anti-linehopping walls around spawn, /spawn for everyone, disabled instant damage potions in PvP, /trade plugin etc.\n\nIt's funny... 100% of people who say they are quitting always come back. In fact, you are online right now
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p4413|t770|2012-06-05T14:29:00] I'm interested in hearing everyone's thoughts about  mcMMO and which facets of it are overpowered. Go here to see what I can selectively disable. I'm also considering capping combat skills at 500. I want an honest and mature discussion. If you do not adhere to that, your post will be deleted and your forum account may be banned.
+[p4416|t770|2012-06-05T14:37:00] GetKnifed808 wrote:	Archery is way OP, capping the combat skills would be good but what about those people who spent all that swaggercraft time getting it up high to be the best?\nThey will probably rage. Lol. But if that's what's best for the community then it will be done.
+[p4419|t770|2012-06-05T14:54:00] GetKnifed808 wrote:	Laser what if people with high amounts of combat skills got to move some levels over to non-combat skills. Or would that take too long.\nThat's a good idea but it would be way too time consuming.
+[p4420|t770|2012-06-05T14:55:00] G4ssy wrote:	Only Problem Is Level 500 Cap. Sooner Or Later. EVERYBODY will have 500 combat skills on every skill then it will be like there is no difference.Then there will be no point in MCMMO\nI don't think EVERYBODY will be sitting at 500 but I understand your point.
+
+== topic 771 'G4ssy Quits.' in General ==
+[p4429|t771|2012-06-05T16:20:00] Bye.
+
+== topic 676 'GetKnifed808 - Good Bye Message' in SwaggerCraft General ==
+[p4430|t676|2012-06-05T16:21:00] kyle8800 wrote:	Laser its not the server that has gotten worst its the vibe/ people on the server that are getting worst\nAh. Well I can't really do much about that
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p4433|t770|2012-06-05T16:48:00] Fire_unknown wrote:	I think that it ONLY combat skills should be cap no the rest.\nYes that was my idea. Only combat skills would be capped. Sorry for the confusion.
+
+== topic 722 'Get rid or do something about McMMO' in SwaggerCraft General ==
+[p4434|t722|2012-06-05T16:49:00] This thread should have been posted to the Feedback section. However, I made a new thread discussing mcMMO here. Please go there to voice your feedback about mcMMO.
+
+== topic 704 'Fruity_Fresh and BartTheHomo... Typo *BartTheHobo' in Feedback ==
+[p4435|t704|2012-06-05T16:51:00] 10/10 Lol'd.
+
+== topic 708 'Banning' in Feedback ==
+[p4437|t708|2012-06-05T16:52:00] What a novel idea. Somebody give this guy a medal for this huge intellectual breakthrough.
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p4439|t770|2012-06-05T17:46:00] abcdefgih9 wrote:	Well, then im shit out of luck with axes :/\nKeep in mind that the decision to cap combat skills, though probable, hasn't been made yet. It's still an idea.
+
+== topic 688 'Mods' in General ==
+[p4459|t688|2012-06-05T20:44:00] LILOREB and Trev are no longer mods.
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p4461|t770|2012-06-05T20:46:00] Keep in mind that as of now, I can't change things like percentage chances. Pretty much just what is on the permission list that I linked in the original post.
+[p4476|t770|2012-06-06T13:02:00] EMG_81 wrote:	unarmed is op\nRaising your own Unarmed reduces your chances of being disarmed.
+
+== topic 688 'Mods' in General ==
+[p4477|t688|2012-06-06T13:05:00] This is poll is kind of silly. Of course we need more honest, mature, active mods. The problem is finding those people.
+
+== topic 748 'July 1' in General ==
+[p4614|t748|2012-06-08T20:36:00] Before the reset I strongly suggest that you log out in spawn. If not, you risk spawning in a lava pool or mountain on the new map.
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p4615|t770|2012-06-08T20:39:00] The general sense I'm getting is that people really only have a problem with archery. If it is capped, it will be capped at 500. So far that is the only skill I'm considering for a cap.
+
+== topic 721 'Ideas to for the server' in General ==
+[p4977|t721|2012-06-24T17:00:00] Fire_unknown wrote:\n\nIm not hungry\nLol'd.
+
+== topic 857 "Rockholder caught hacking.... Isn't that a shame?" in Report Hacker ==
+[p5007|t857|2012-06-26T00:07:00] Sorry but none of those videos were really conclusive. That "forcefield" could have easily been lag. Also, that really didn't look like aimbot. About the door thing, it's possible with Spoutcraft sprint toggle.
+
+== topic 880 '1.3 pushed back to August 1st. Do you want the map reset now? Or wait for 1.3?' in Official ==
+[p5126|t880|2012-07-03T13:32:00] Jeb recently announced that the Minecraft 1.3 update will be released on August 1st. Would you prefer waiting for 1.3 to come out so the map has all the new terrain features and structures (emerald ore, jungle temples etc) or would you want the map reset as early as next week? Let me know which you would prefer and why.
+[p5145|t880|2012-07-03T17:21:00] Just to clear up any confusion, if the map was reset next week there would not be another reset at 1.3. That would be unbelievably pointless
+
+== topic 881 'Faction members being capped?' in General ==
+[p5172|t881|2012-07-04T00:50:00] People brought up some decent points. I will wait until the map reset for the change. I will consider 20-25 for the cap.\n\nAnother idea to consider, instead of lowering the amount of total power per player, what if I set more power loss per death?
+
+== topic 880 '1.3 pushed back to August 1st. Do you want the map reset now? Or wait for 1.3?' in Official ==
+[p5174|t880|2012-07-04T01:03:00] I am pretty sure the reasons for the map reset are outlined in the website post about it. Basically:\n\nLessen the amount of duped items in circulation\nThe current map is ravaged and abused\nChanges to how you can obtain obsidian possibly left new players at a disadvantage\n1.3 was a convenient time due to new terrain generation and structures\nA map reset also presents a convenient time for potentially major changes like the archery cap, faction member cap, etc
+
+== topic 881 'Faction members being capped?' in General ==
+[p5175|t881|2012-07-04T01:08:00] I posted the updated information on the SwaggerCraft home page. Check it out yall.
+
+== topic 880 '1.3 pushed back to August 1st. Do you want the map reset now? Or wait for 1.3?' in Official ==
+[p5177|t880|2012-07-04T01:58:00] Childflayer wrote:\nAre you changing the map dimensions at all or is it going to stay the same size as the current one?\nThe map dimensions will stay the same, yes.
+
+== topic 881 'Faction members being capped?' in General ==
+[p5195|t881|2012-07-04T14:41:00] Textus wrote:	Make it so when you die, you spawn at your /f home! This would be so much easier for taking down big factions.\nLol this will never happen. You die once and you're screwed. Someone could just spawn camp you forever.
+
+== topic 880 '1.3 pushed back to August 1st. Do you want the map reset now? Or wait for 1.3?' in Official ==
+[p5196|t880|2012-07-04T14:45:00] I will go ahead with the map reset 1 week from today (July 11th). Thank you for your input. I won't bother with the 2k border. I'll just do the 4k border and people are right: The temples aren't a big deal and will be griefed to heck anyways. Emerald ore will be gone. And isn't useful to begin with. Unless you like to decorate
+
+== topic 890 'Terrible jokes' in General ==
+[p5292|t890|2012-07-08T01:48:00] "I was duping".
+
+== topic 881 'Faction members being capped?' in General ==
+[p5293|t881|2012-07-08T01:53:00] serin1 wrote:		LaserLag wrote:	People brought up some decent points. I will wait until the map reset for the change. I will consider 20-25 for the cap.\n\nAnother idea to consider, instead of lowering the amount of total power per player, what if I set more power loss per death?\n\nIncreasing the amount of power lost on death doesn't solve the problem of too many players.. (Just because someone gets to -10 in 2 deaths, if they're the only one online and they have 20 more players power, they're still only reducing the total power of the faction by 20)\n\nI have 2 thoughts on how to fix this, First of which.. Is increasing the rate at which people lose power while Also Increasing the negative cap to say -20.. This way, If someone dies too much, they instead lose their power, and counteract 2 additional players worth of power while also capping the amount of players at 20 per faction..  This way 5 players could effectively bring a 20 person faction to 0.  Also, People would have to be much more careful about the amount of times they died, but.. it would make recovering from a full-death take much longer..\n\nSecond is having power decrease every day (or every other day) for everyone.. This would do two things.. First, players would have to log in daily.. or they'd start losing their land.. Second, People with many many alts inflating their power would have to log them on every day and play for a couple minutes with each to keep their land. Which would be a huge hassle.. (Also, inactive factions would lose power faster and their land would be able to be reclaimed a bit faster)\n\nSide note:  One of the main things that annoyed me was running around exploring at the map and a lot of the raidable bases were claimed and I never saw the people who owned them online.. And there wasn't really a timer or anything on when the faction would be disbanded.\n\nFaction members are auto-kicked after 2 weeks of inactivity. If the last person in the faction is kicked, the faction is disbanded.\n\nI am pretty sure there is a setting for something like daily power decay but it was brought up before and many were against it. So what does everyone think about that now? Like say you lose 1 power every day you don't log in or something to that effect.
+
+== topic 900 'TexturePacks' in General ==
+[p5355|t900|2012-07-09T21:28:00] My favorite is Simplecraft.
+
+== topic 897 'glitches/faction raiding' in General ==
+[p5356|t897|2012-07-09T21:32:00] Toxicity33 wrote:	Allow the placement of lava and water in  enemy faction territory.  Water and lava placement can allow more possibilities in raiding the larger factions and their spawn base, and maybe the nub bases as well\n\nHaving water placement in enemy territory:\n-This can be used to scale tall obsidian towers, such as evolve's spawn base.\n-Allows quick access to the top of base\n-You can place water underneath a base, and glitch up by either setting your home in the water, or breaking the block where the water source was placed and glitching your head into it.\n-You can destroy torches with water sources, allowing you plunge a base into total darkness.  If Laser turns on creeper explosions, then it is possible to spawn a creeper inside a base and blow it up.\n\nHaving lava placement in enemy territory: (this will only work if laser re enables lava flow)\n-Obviously, you can lava a faction's f home, forcing them to lose power if they decide to go to their base.  Makes claiming a base over easier\n-Tired of the noob bases that have a water curtain over them because they cant afford obsidian?  Then turn that water into cobble!   You can just tnt the cobble, and there you go, you've raided a noob base!\n-Using water to get to the top of a base, you can place lava on the roof.  Having your home set in lava, and typing /home will glitch you down to the next airspace.  Another way to get into a base without vclipping down.\n-Allows major griefing of the more powerful factions.  This can be a reward for getting into a base.\n\nOf course, there are many ways to counter these raiding tactics, but I'll leave you to experiment to find out works best for you.\n\nAll I can picture is the whole map being flooded  "Griefers" just dumping water buckets from 256 height over other people's bases.
+
+== topic 715 'G4ssy and GetKnifed808' in Report Hacker ==
+[p5398|t715|2012-07-12T13:48:00] Plus there's the fact you could enter in any name you want in IRC.\n\nFor example, you hate X so you put X for your name on IRC. "OMG I SAW X ON NODUS IRC BAN PLZ HERE IS SCREENSHOT".
+
+== topic 917 'I HAVE DISABLED REPLIES FOR MEMBERS IN THIS FORUM.' in Report Hacker ==
+[p5402|t917|2012-07-12T13:57:00] Due to spam, I have disabled the ability for people to reply to threads in this forum. Everyone still has the ability to open a topic  but nobody, not even the original poster can reply. Thus, be as thorough as possible in your post. If necessary, edit your original post to include more information or to reply to an admin/mod.\n\nModerators and admins can still reply if needed.
+
+== topic 915 'Axes and Archery Cap' in SwaggerCraft General ==
+[p5403|t915|2012-07-12T14:00:00] Sorry but I will not move levels past the cap to a combat skill if that would put the combat skill over 500.
+
+== topic 918 'Donation Question' in SwaggerCraft General ==
+[p5440|t918|2012-07-14T16:36:00] That isn't how Buycraft works. You do not do $60+ donations through Buycraft. If you would have taken the time to read the whole donation page, you would have saved us both this issue.\n\nThe "tag/rank" shown in-game is the last one you received. Since you donated for Gold after Epic, you have all the permissions of Epic but your tag will show [Gold].\n\nBuycraft doesn't add up donations amounts and automagically change your rank. A $60 donation must be done through a direct donation via the link provided on the donation page. You are also supposed to contact me before any special donation. I can get on and change your rank to dark blue [Epic] though but for future reference, any special donations must be done using the special link found on the donation page of swaggercraft.com\n\nEdit: Okay, your title should be displayed correctly now. Let me know if it isn't. And by the way, an email or tweet is 100 times more likely to get my attention\n\nI really appreciate the donation.
+
+== topic 952 'Faction Arise.' in Report Hacker ==
+[p5531|t952|2012-07-17T14:42:00] Ban report accepted and the named people have been banned.
+
+== topic 944 'RE: Question on auto equipping' in Report Hacker ==
+[p5532|t944|2012-07-17T14:42:00] Weapons are also illegal. Also, why not just reply to the person who asked this instead of making your own thread?
+
+== topic 943 'Question on auto equipping' in Report Hacker ==
+[p5533|t943|2012-07-17T14:43:00] Yes if provable.
+
+== topic 928 'Hmmmmmmmm' in General ==
+[p5561|t928|2012-07-18T12:06:00|edited:LaserLag x5] Quote :			When Nike was banned for posting "Personal Information" of Linden on the server.\nI know there's most likely a story behind this one, but from what I know. Nike was leaking personal information about Linden on the server. Nike was then banned, and then rule #14 was put into play.\nhttp://www.swaggercraft.com/p/rules.html\nIf you know more then feel free to respond.\n\nLinden using Autoclicker. EaRs posted a video of Linden using Autoclicker at his grinder. Laser did nothing about it but add rule #16 right after. You can use the same link above to see it.\nVideo: https://www.youtube.com/watch?v=75QqvBqR_9o&feature=plcp\n\nSonic Duping. A lot of people on the server talk out of their ass when they talk about this story. Here's what really happened. A man named Sonic hopped on the server one day, (You might know this man as MrDove.) and started to dupe "LOADS" of stuff. Since I was a good friend of MrDove before he left the server, he gave me "A SHIT TON" of duped items. These items that I had received were then giving to Arcane. Word went out that Arcane was duping because they kept going to PvP with god armor. Laser went to Arcane's base to find a load of duped items. He then asked GetKnifed, who then "Confessed" to Laser about everything that had happend. Saying that they were giving the duped items by Sonic. Sonic also confessed to Laser that he gave us the duped items. Laser then went on to ban people such as myself, SamB, and MineFurHitler. We were banned for the possession of duped items. A rule that had not been implemented yet. Laser then added "posessing duped items" into rule #11.\nHere's a picture of the rule before Laser changed it.\n\nI just want to mention that each situation is unique. Giving out personal information of several players and continuing to harass players, spam, and disrespect mods/admins (Nike) is ENTIRELY different than doing a glitch that was perfectly legal at the time (Linden). Do not even pretend that they are similar scenarios.\n\nAnd seriously, the duping thing? When was duping ever okay? Why would it make sense to be able to keep knowingly duped items? That'd be like saying "Hey bro, I know you don't play this server but could you dupe these items for me and give them to me? I won't get banned due to semantics, you duped them, not me".\n\nThe point is, in Linden's cases, everything he was doing was legal and my views on autoclicking and the /tpa thing were clear at the time. They were legal and known to be legal at the time. Giving out personal information, spamming, harassing, and duping are completely different. Those things were never okay under any circumstances and frankly, you don't need a "rule" to know that.\n\nBy the way, I don't plan my life or SwaggerCraft around Linden's raiding schedule. The /tpa rule was planned at least a week in advance to be added during the map reset but I was tired and forgot to add it. I added it a day or two after. Give your conspiracy theories a rest and stop getting worked up over the tiniest things. I know you guys love drama, but come on.
+[p5562|t928|2012-07-18T12:14:00|edited:LaserLag x2] lucasmetcalfe wrote:	Rocket i saw that video (Look at description) https://www.youtube.com/watch?v=TdRab_0k-1M&list=UUWmDlQBkWp6_ogSyylqLMrQ&index=2&feature=plcp\nAlso Mash i hear Linden has been Banned a few times.\nPERM ban No.1 http://forum.swaggercraft.com/t345-unban-for-linden11b\n+ He was PERM banned for which I don't know untill the Ddoser Blackmailed Laser for unban. https://twitter.com/SwaggerDown1\nHe has been warned for sevral differant things.\nTo be honest If Linden didn't hack at first (Xray diamonds) Evovle would of never existed.\nI don't know where you get your info but that "PERM" ban wasn't a permanent ban and he ASKED for it because he was tired of dealing with this exact bull crap.\n\nAnd a lot of people have been banned "a few times". People get banned over minor things, appeal, and get unbanned. Mistakes happen (both by players and mods/admins). This is nothing new. Almost everybody gets multiple chances. For goodness sake, this isn't the United States legal system. It's not a felony (unless you're duping). It's a video game.
+[p5563|t928|2012-07-18T12:15:00] Niner256 wrote:	Quite frankly, linden has no proof of when this video was actually taken and neither do we. But as far as i know, the love that laser has for evolve is way to strong. If they ever get raided he would probably do 1 or both things. Restart the map and make everybody start over..or rollback the server a few hours and lie to everyone saying that the server somehow "crashed" This new rule favors linden and he should be banned for doing his deed. If if he were banned for it, he would hop on his most commonly known alts which are NeonPandas or CyberRamen. If not them, he would use a skelly's alt which is Wickered. He would be bypassing the ban and most people would know. And as far as i know, the staff would make up a story for it or just keep the story up on their desk and never getting to it.\n\nGetting to your point mash about intelligence. For your information only 4 people in that faction have decent knowledge.. Im not pointing any fingers but lets just say 2 of them are mods and one is technically a mod, but she just doesn't want the job.\n\nThe faction evolve is not the most powerful faction Mister. There just the most liked by the staff. If you have ever heard the other side of the story..you will soon learn how much evolve is actually hated on this server. There are a few exceptions for some people in their faction, but not many.\n\nI'm not speaking for myself, I am speaking for most factions the want justice that will never be served.\n\nOn a final note, Evolve will never be raided.\nTell me one instance where I "favor" them? Do I chat with them more out of Minecraft? Sure. I'd like to consider Skelly and Biionic friends (as much as you can consider people you only know online, friends). But how do I favor them and the whole entire faction in-game? I honestly can't think of even one minute instance. All I ever do in-game is chat. And check out people who are called out for hacks. That's literally it. So please, enlighten me as to how joining their Skype calls twice a month gives them a massive, unfair advantage on the server.
+
+== topic 961 'Mobs' in General ==
+[p5574|t961|2012-07-18T19:21:00] I said 3 weeks and it's barely been a week lol.
+
+== topic 977 "Evolve's base drama stuffs.." in General ==
+[p5692|t977|2012-07-20T16:44:00] Mash is right. There are really only a few ways to have your account compromised:\n\n1. Something is wrong on Mojang's end (i.e. the whole migrated account hack/exploit)\n2. You download something harmful (i.e. a client that steals passwords, a key logger etc.)\n3. You send someone your .minecraft folder which contains your last-login information (which I'm pretty sure is the case here)\n4. You join a session stealing server.\n5. Your password is something incredibly stupid and easy to guess. (i.e. your password is 'password')\n6. You tell someone your password.\n\nThere is no way to magically pluck a password out of thin air or steal anyone's password at whim. If that were the case, how come Mash and I aren't hacked 24/7?\n\nI've always had the policy that account security issues are personal issues. Trust me when I say that people have been hacked before and bad stuff has happened to their faction/account. Evolve is not the first. The most I've ever done (and all I really can do) is ban the offending IP and, if an account is attached to the IP, ban the account. I'm not the FBI. I'm not going to launch a full-scale investigation.\n\nI've heard people say I should interrogate some of the alleged factions involved. What are they going to tell me? It's not like the offending person would happily step forward. I suggest you all drop it and move on because there isn't anything more I will do. I'm sorry if this sounds harsh. Trust me, I'd love to punish who ever was responsible but I'm not about to go on a witch hunt and start banning innocent people.\n\nEdit: What I'm perfectly fine with doing is installing a plugin like AuthMe and making it optional. Rocket and I have been working together to find one that suits our needs. This SHOULD prevent something like this happening again.
+
+== topic 1118 "It's all skelly's fault." in SwaggerCraft General ==
+[p6200|t1118|2012-07-31T21:41:00] Every. Time. Skelly.
+
+== topic 1136 'No Warzone Home Setting' in SwaggerCraft General ==
+[p6349|t1136|2012-08-04T15:30:00] There is no config option to disable /sethome in the Warzone. I will see if something reasonable can be done though.\n\nAlso, this thread should be in the feedback forum.
+
+== topic 981 'cmon lzr pul urself 2gathr' in Feedback ==
+[p6351|t981|2012-08-04T15:50:00] Lolwat.
+
+== topic 1147 'Defined system of punishments?' in Feedback ==
+[p6352|t1147|2012-08-04T15:53:00|edited:LaserLag x6] I apologize for not reading all the posts here but we are already in the process of more clearly defining punishment for offenses. These guidelines should be posted on the website when we have the plugins and framework laid out.\n\nWe will be implementing a "3 strikes" system. Severe offenses will be a strike and 3 strikes equals a permanent ban. I consider vclipping, aimbot, forcefield, and other hacks that give a distinct advantage in raiding/PvP as severe. I'm thinking 1 week for the first offense, 2 weeks for the second, and finally a perm ban on the third offense.\n\nI am more lenient (i.e. don't want to perm ban) on autoequip and autosprint because those "features" can be found in less sinister mods and are often triggered by accident (though that still doesn't make it right).\n\nEdit: I don't know if they will be as minutely detailed as some might like but as Mash said, most cases are not black and white and mods/staff will still have some leeway to make judgement calls.\n\nEdit 2: There will be general guidelines for spam but again, I don't have an issue with leaving most of it up to the mod's discretion.
+
+== topic 1034 'Server is almost dead' in Feedback ==
+[p6353|t1034|2012-08-04T15:56:00] I think our definitions of "almost dead" are vastly different but...thanks for the suggestions. Once we are on the new node, and once stuff gets updated, I will look in to adding more "fun" plugins provided that the server can handle it.\n\nI am mainly looking at finding a decent arena plugin that will allow regulated duels, free for alls, and team matches. Possibly CTF and King of the Hill as well.\n\nI'm also considering adding an auction plugin.
+
+== topic 1147 'Defined system of punishments?' in Feedback ==
+[p6356|t1147|2012-08-04T16:12:00] rocketeer55 wrote:		Mash_Tactics wrote:\nLet's say you have two players. Jerry and Tom. (Herr.)\n\nTom and Jerry both were banned under the pretense of hacks. They were banned by two different moderators.\n\nModerator A, who banned Jerry, presented a very clear video of Jerry using forcefield.\n\nModerator B, who banned Tom, presented a very sketchy, laggy, and unclear video of Tom POSSIBLY using flight hacks.\n\nTom is the only person here who would have a case for an appeal. The proof against him was sketchy at best, and he can use that to have the ban rescinded. Jerry on the other hand was obviously hacking. There will be no appeal process for him because the ban was handled as it should have been.\n\nThat's not to say that Tom will automatically be unbanned. However, it does mean that me and Laser will review the video, and decide if it's grounds for him serving out his entire sentence.\n\nI agree with this, except that jerry almost always gets unbanned as well\nA first or second time offender, sure.
+
+== topic 1202 'RIP OFF' in SwaggerCraft General ==
+[p6530|t1202|2012-08-10T14:52:00] Scamming isn't against the rules. It's virtually impossible to enforce. With that being said, I will be working on finding another working trade plugin (i.e. no dupe bugs).
+
+== topic 1214 'Mah Leaving' in SwaggerCraft General ==
+[p6791|t1214|2012-08-14T19:38:00] Lol.
+
+== topic 1259 'QPthebossQP Finally Caught Aimbot' in Report Hacker ==
+[p6892|t1259|2012-08-16T15:41:00] Just watched half the video. Saw nothing.
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p6980|t578|2012-08-18T02:00:00] skelly wrote:		Supermuslim64 wrote:	Why do you think you will be a good mod?: Well, as a player i know what people want in a moderator. A mod should be someone who listens what everyone has to say, doesn't rage ban, and actually helps the people out. If i get this position i would be just that person for swagger. Im not saying our current mods don't do that im saying that I would be a good addition to the staff\nButts and butts and butts and butts!\nGood point, Skelly.
+
+== topic 1291 'Spawn in /f home' in SwaggerCraft General ==
+[p7093|t1291|2012-08-19T03:46:00] Yep, never happening. I don't know why this keeps getting suggested. All you would have to do is camp a person's /f home (spawn) and they lose. They can't play the server again. They would just die and die and die and die and die and die. And lose their base.
+[p7102|t1291|2012-08-19T04:18:00] Linden wrote:	Well, You wouldn't understand but It's nice having people in your base if you know how to handle it you will win in the end.\nSorry but I laughed.
+
+== topic 1471 'Fast Food Soups and tweaks to mcmmo' in Feedback ==
+[p8301|t1471|2012-09-20T13:44:00] I'd love to take out most or all of the armor damage from axes but as far as I know it isn't configurable right now.\n\nAs far as the fast eating, what is wrong with instant health potions? Isn't the only difference the half second you spend "eating" it?

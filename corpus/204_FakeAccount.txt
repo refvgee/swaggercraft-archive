@@ -1,0 +1,9 @@
+USERNAME: FakeAccount
+aliases: ["FakeAccount"]
+join_date: 2012-07-08 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-07-08T13:18:00 | last: 2012-07-08T13:18:00
+forums: SwaggerCraft General(1)
+============================================================
+
+== topic 901 'New Rules' in SwaggerCraft General ==
+[p5321|t901|2012-07-08T13:18:00] Is it just me or the more rules laser adds to the server just makes it harder for players.\n\n1.No tpa glitch to go down trapdoors.- This just made it harder to raid bases and its a glitch no a hack.\n2. Not been able to post on ban appeals - This made it harder for people to share why this person should or should not be unbanned. Also making it harder for laser to decide what to do\n3. Cyberbullying- This rule will never work on a PvP/Raid server. People like to talk shit about each other. If someone gets upset then they take the internet too seriously\n4. The new floating spawn bases- This makes it harder to make spawn traps or run from enemies\n---------------------------------------------------------------------------------------------------------------------------------------------------\nAS PLAYERS WE NEED A VOICE\n\nThoughts?...

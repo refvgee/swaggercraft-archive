@@ -1,0 +1,9 @@
+USERNAME: guest1234
+aliases: ["guest1234"]
+join_date: 2012-05-15 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 0 topics | first: 2012-05-15T11:56:00 | last: 2012-05-15T11:56:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 608 'Ban Linden11b' in Report Hacker ==
+[p3679|t608|2012-05-15T11:56:00] LOL funny how you can instantley /tpaccept you only get that if you bind it to a key witch you can only do if you have nodus!!!!!!!!!!!!!!!! you my friend are a hacker!

@@ -1,0 +1,9 @@
+USERNAME: ImKyros
+aliases: ["ImKyros"]
+join_date: 2012-07-20 | location: None | member_count_at_last_scrape: 3
+posts: 1 in 1 topics | started 1 topics | first: 2012-10-14T14:33:00 | last: 2012-10-14T14:33:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 1876 'HILLY1999' in Report Hacker ==
+[p8955|t1876|2012-10-14T14:33:00] HILLY1999 admitting to hacking\n\n"i love hacking lol"

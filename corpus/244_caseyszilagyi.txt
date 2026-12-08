@@ -1,0 +1,9 @@
+USERNAME: caseyszilagyi
+aliases: ["caseyszilagyi"]
+join_date: 2012-08-16 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-08-16T14:39:00 | last: 2012-08-16T14:39:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 1260 'Toxicity33 and _mr_moose_ Hacking?' in Report Hacker ==
+[p6884|t1260|2012-08-16T14:39:00] So The other day, blade (UNDEADbladeMC) and I built an obby, underwater base, with a two block thick roof, with no doors. The next day, we find some people outside the base trying to get in. I was derping around in the base to make sure they couldn't get in when they somehow got in. Sorry for the crap quality and Demo Mode across the middle, but please take a look\n\nhttps://www.youtube.com/watch?v=JAZx99hrWfI&feature=plcp\n\nP.S: Anyone know a good recording program that doesn't cost a ton for a mac?

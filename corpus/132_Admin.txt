@@ -1,0 +1,15 @@
+USERNAME: Admin
+aliases: ["Admin"]
+join_date: 2012-01-28 | location: None | member_count_at_last_scrape: 4
+posts: 3 in 3 topics | started 2 topics | first: 2012-01-28T21:31:00 | last: 2012-02-03T00:10:00
+forums: General(1), Official(1), Other Games(1)
+============================================================
+
+== topic 1 'LIKE FIRST' in General ==
+[p1|t1|2012-01-28T21:31:00] FIRST
+
+== topic 2 "Let's get it started in here." in Official ==
+[p2|t2|2012-01-28T21:44:00] And derp.
+
+== topic 51 'Pokemans!' in Other Games ==
+[p401|t51|2012-02-03T00:10:00|edited:Admin x1] Dude I should bust out my LEGIT (edited EV's but all possible) POGEYMANS AND WE SHOULD DO BATTLE.\n\nCRAP POSTED ON THE ADMIN ACCOUNT LOL

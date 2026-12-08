@@ -1,0 +1,9 @@
+USERNAME: xxSniper234
+aliases: ["xxSniper234"]
+join_date: 2012-07-13 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-07-13T15:53:00 | last: 2012-07-13T15:53:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 923 'Evolve Hacking' in Report Hacker ==
+[p5422|t923|2012-07-13T15:53:00] I was in my base when I saw some members of Evolve on the roof then they vclip'd inside and killed me. This is the video.

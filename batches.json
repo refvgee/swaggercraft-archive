@@ -1,0 +1,1824 @@
+[
+  {
+    "batch": 0,
+    "users": [
+      {
+        "username": "ShaunDepro",
+        "key": "shaundepro",
+        "posts": 597,
+        "file": "corpus/000_ShaunDepro.txt"
+      }
+    ],
+    "total_posts": 597,
+    "combined_file": "corpus/batch_00_combined.txt"
+  },
+  {
+    "batch": 1,
+    "users": [
+      {
+        "username": "Fire_unknown",
+        "key": "fire_unknown",
+        "posts": 417,
+        "file": "corpus/001_Fire_unknown.txt"
+      }
+    ],
+    "total_posts": 417,
+    "combined_file": "corpus/batch_01_combined.txt"
+  },
+  {
+    "batch": 2,
+    "users": [
+      {
+        "username": "Mash_Tactics",
+        "key": "mash_tactics",
+        "posts": 365,
+        "file": "corpus/002_Mash_Tactics.txt"
+      },
+      {
+        "username": "Guest",
+        "key": "guest",
+        "posts": 239,
+        "file": "corpus/003_Guest.txt"
+      }
+    ],
+    "total_posts": 604,
+    "combined_file": "corpus/batch_02_combined.txt"
+  },
+  {
+    "batch": 3,
+    "users": [
+      {
+        "username": "8_B_A_L_L",
+        "key": "8_b_a_l_l",
+        "posts": 181,
+        "file": "corpus/004_8_B_A_L_L.txt"
+      },
+      {
+        "username": "MISTERbobPLOODY",
+        "key": "misterbobploody",
+        "posts": 175,
+        "file": "corpus/005_MISTERbobPLOODY.txt"
+      },
+      {
+        "username": "Textus",
+        "key": "textus",
+        "posts": 173,
+        "file": "corpus/006_Textus.txt"
+      },
+      {
+        "username": "jokaly",
+        "key": "jokaly",
+        "posts": 170,
+        "file": "corpus/007_jokaly.txt"
+      }
+    ],
+    "total_posts": 699,
+    "combined_file": "corpus/batch_03_combined.txt"
+  },
+  {
+    "batch": 4,
+    "users": [
+      {
+        "username": "LaserLag",
+        "key": "laserlag",
+        "posts": 169,
+        "file": "corpus/008_LaserLag.txt"
+      },
+      {
+        "username": "TrevIzSick",
+        "key": "trevizsick",
+        "posts": 159,
+        "file": "corpus/009_TrevIzSick.txt"
+      },
+      {
+        "username": "pandabear135",
+        "key": "pandabear135",
+        "posts": 155,
+        "file": "corpus/010_pandabear135.txt"
+      },
+      {
+        "username": "vongriva",
+        "key": "vongriva",
+        "posts": 150,
+        "file": "corpus/011_vongriva.txt"
+      }
+    ],
+    "total_posts": 633,
+    "combined_file": "corpus/batch_04_combined.txt"
+  },
+  {
+    "batch": 5,
+    "users": [
+      {
+        "username": "pogdoo",
+        "key": "pogdoo",
+        "posts": 147,
+        "file": "corpus/012_pogdoo.txt"
+      },
+      {
+        "username": "lucasmetcalfe",
+        "key": "lucasmetcalfe",
+        "posts": 142,
+        "file": "corpus/013_lucasmetcalfe.txt"
+      },
+      {
+        "username": "naruto85",
+        "key": "naruto85",
+        "posts": 139,
+        "file": "corpus/014_naruto85.txt"
+      },
+      {
+        "username": "Linden",
+        "key": "linden",
+        "posts": 138,
+        "file": "corpus/015_Linden.txt"
+      },
+      {
+        "username": "rocketeer55",
+        "key": "rocketeer55",
+        "posts": 137,
+        "file": "corpus/016_rocketeer55.txt"
+      }
+    ],
+    "total_posts": 703,
+    "combined_file": "corpus/batch_05_combined.txt"
+  },
+  {
+    "batch": 6,
+    "users": [
+      {
+        "username": "Zootable",
+        "key": "zootable",
+        "posts": 122,
+        "file": "corpus/017_Zootable.txt"
+      },
+      {
+        "username": "Aus10IsANoob",
+        "key": "aus10isanoob",
+        "posts": 116,
+        "file": "corpus/018_Aus10IsANoob.txt"
+      },
+      {
+        "username": "Niner256",
+        "key": "niner256",
+        "posts": 107,
+        "file": "corpus/019_Niner256.txt"
+      },
+      {
+        "username": "GetKnifed808",
+        "key": "getknifed808",
+        "posts": 98,
+        "file": "corpus/020_GetKnifed808.txt"
+      },
+      {
+        "username": "Virtualpixels",
+        "key": "virtualpixels",
+        "posts": 83,
+        "file": "corpus/021_Virtualpixels.txt"
+      },
+      {
+        "username": "skelly",
+        "key": "skelly",
+        "posts": 81,
+        "file": "corpus/022_skelly.txt"
+      },
+      {
+        "username": "lolplayer365",
+        "key": "lolplayer365",
+        "posts": 79,
+        "file": "corpus/023_lolplayer365.txt"
+      }
+    ],
+    "total_posts": 686,
+    "combined_file": "corpus/batch_06_combined.txt"
+  },
+  {
+    "batch": 7,
+    "users": [
+      {
+        "username": "Warren91208",
+        "key": "warren91208",
+        "posts": 75,
+        "file": "corpus/024_Warren91208.txt"
+      },
+      {
+        "username": "ethanroxx",
+        "key": "ethanroxx",
+        "posts": 62,
+        "file": "corpus/025_ethanroxx.txt"
+      },
+      {
+        "username": "Kilinkrevenge25",
+        "key": "kilinkrevenge25",
+        "posts": 60,
+        "file": "corpus/026_Kilinkrevenge25.txt"
+      },
+      {
+        "username": "hawkkiller",
+        "key": "hawkkiller",
+        "posts": 60,
+        "file": "corpus/027_hawkkiller.txt"
+      },
+      {
+        "username": "samsizzle",
+        "key": "samsizzle",
+        "posts": 60,
+        "file": "corpus/028_samsizzle.txt"
+      },
+      {
+        "username": "serin1",
+        "key": "serin1",
+        "posts": 58,
+        "file": "corpus/029_serin1.txt"
+      },
+      {
+        "username": "EMG_81",
+        "key": "emg_81",
+        "posts": 56,
+        "file": "corpus/030_EMG_81.txt"
+      },
+      {
+        "username": "ShepherdBook",
+        "key": "shepherdbook",
+        "posts": 56,
+        "file": "corpus/031_ShepherdBook.txt"
+      },
+      {
+        "username": "~Princess Cadance",
+        "key": "~princess cadance",
+        "posts": 56,
+        "file": "corpus/032__Princess_Cadance.txt"
+      },
+      {
+        "username": "B1GBADW0IF",
+        "key": "b1gbadw0if",
+        "posts": 50,
+        "file": "corpus/033_B1GBADW0IF.txt"
+      },
+      {
+        "username": "Joah100",
+        "key": "joah100",
+        "posts": 47,
+        "file": "corpus/034_Joah100.txt"
+      },
+      {
+        "username": "Joshua9911222",
+        "key": "joshua9911222",
+        "posts": 42,
+        "file": "corpus/035_Joshua9911222.txt"
+      },
+      {
+        "username": "sl4yer_kid",
+        "key": "sl4yer_kid",
+        "posts": 39,
+        "file": "corpus/036_sl4yer_kid.txt"
+      }
+    ],
+    "total_posts": 721,
+    "combined_file": "corpus/batch_07_combined.txt"
+  },
+  {
+    "batch": 8,
+    "users": [
+      {
+        "username": "ttomss",
+        "key": "ttomss",
+        "posts": 39,
+        "file": "corpus/037_ttomss.txt"
+      },
+      {
+        "username": "Toxicity33",
+        "key": "toxicity33",
+        "posts": 38,
+        "file": "corpus/038_Toxicity33.txt"
+      },
+      {
+        "username": "adamg355",
+        "key": "adamg355",
+        "posts": 35,
+        "file": "corpus/039_adamg355.txt"
+      },
+      {
+        "username": "redgeorge4",
+        "key": "redgeorge4",
+        "posts": 35,
+        "file": "corpus/040_redgeorge4.txt"
+      },
+      {
+        "username": "UNDEADbladeMC",
+        "key": "undeadblademc",
+        "posts": 34,
+        "file": "corpus/041_UNDEADbladeMC.txt"
+      },
+      {
+        "username": "awesomesauce2222",
+        "key": "awesomesauce2222",
+        "posts": 33,
+        "file": "corpus/042_awesomesauce2222.txt"
+      },
+      {
+        "username": "Biionic",
+        "key": "biionic",
+        "posts": 29,
+        "file": "corpus/043_Biionic.txt"
+      },
+      {
+        "username": "IWreck",
+        "key": "iwreck",
+        "posts": 29,
+        "file": "corpus/044_IWreck.txt"
+      },
+      {
+        "username": "kyle8800",
+        "key": "kyle8800",
+        "posts": 28,
+        "file": "corpus/045_kyle8800.txt"
+      },
+      {
+        "username": "BartTheHobo",
+        "key": "bartthehobo",
+        "posts": 27,
+        "file": "corpus/046_BartTheHobo.txt"
+      },
+      {
+        "username": "abcdefgih9",
+        "key": "abcdefgih9",
+        "posts": 27,
+        "file": "corpus/047_abcdefgih9.txt"
+      },
+      {
+        "username": "Childflayer",
+        "key": "childflayer",
+        "posts": 26,
+        "file": "corpus/048_Childflayer.txt"
+      },
+      {
+        "username": "justinchudley",
+        "key": "justinchudley",
+        "posts": 25,
+        "file": "corpus/049_justinchudley.txt"
+      },
+      {
+        "username": "whiskeasy",
+        "key": "whiskeasy",
+        "posts": 25,
+        "file": "corpus/050_whiskeasy.txt"
+      },
+      {
+        "username": "qpthebossqp",
+        "key": "qpthebossqp",
+        "posts": 24,
+        "file": "corpus/051_qpthebossqp.txt"
+      },
+      {
+        "username": "G4ssy",
+        "key": "g4ssy",
+        "posts": 22,
+        "file": "corpus/052_G4ssy.txt"
+      },
+      {
+        "username": "Thex_xPope",
+        "key": "thex_xpope",
+        "posts": 22,
+        "file": "corpus/053_Thex_xPope.txt"
+      },
+      {
+        "username": "heathero",
+        "key": "heathero",
+        "posts": 22,
+        "file": "corpus/054_heathero.txt"
+      },
+      {
+        "username": "bloodtamer",
+        "key": "bloodtamer",
+        "posts": 21,
+        "file": "corpus/055_bloodtamer.txt"
+      },
+      {
+        "username": "aSharkk",
+        "key": "asharkk",
+        "posts": 20,
+        "file": "corpus/056_aSharkk.txt"
+      },
+      {
+        "username": "BenMcVety",
+        "key": "benmcvety",
+        "posts": 19,
+        "file": "corpus/057_BenMcVety.txt"
+      },
+      {
+        "username": "Pr0t3ctive_4848",
+        "key": "pr0t3ctive_4848",
+        "posts": 19,
+        "file": "corpus/058_Pr0t3ctive_4848.txt"
+      },
+      {
+        "username": "bluefireEnigmatic",
+        "key": "bluefireenigmatic",
+        "posts": 19,
+        "file": "corpus/059_bluefireEnigmatic.txt"
+      },
+      {
+        "username": "tactical_k",
+        "key": "tactical_k",
+        "posts": 18,
+        "file": "corpus/060_tactical_k.txt"
+      },
+      {
+        "username": "TheAce",
+        "key": "theace",
+        "posts": 17,
+        "file": "corpus/061_TheAce.txt"
+      },
+      {
+        "username": "crazyguys56",
+        "key": "crazyguys56",
+        "posts": 17,
+        "file": "corpus/062_crazyguys56.txt"
+      },
+      {
+        "username": "koolwrench",
+        "key": "koolwrench",
+        "posts": 17,
+        "file": "corpus/063_koolwrench.txt"
+      },
+      {
+        "username": "Dro",
+        "key": "dro",
+        "posts": 16,
+        "file": "corpus/064_Dro.txt"
+      },
+      {
+        "username": "Moosause",
+        "key": "moosause",
+        "posts": 15,
+        "file": "corpus/065_Moosause.txt"
+      },
+      {
+        "username": "Gam3rnathan",
+        "key": "gam3rnathan",
+        "posts": 14,
+        "file": "corpus/066_Gam3rnathan.txt"
+      },
+      {
+        "username": "goldenp200",
+        "key": "goldenp200",
+        "posts": 13,
+        "file": "corpus/067_goldenp200.txt"
+      }
+    ],
+    "total_posts": 745,
+    "combined_file": "corpus/batch_08_combined.txt"
+  },
+  {
+    "batch": 9,
+    "users": [
+      {
+        "username": "xxxmarine79",
+        "key": "xxxmarine79",
+        "posts": 13,
+        "file": "corpus/068_xxxmarine79.txt"
+      },
+      {
+        "username": "King_Of_King",
+        "key": "king_of_king",
+        "posts": 12,
+        "file": "corpus/069_King_Of_King.txt"
+      },
+      {
+        "username": "PvP_Beast",
+        "key": "pvp_beast",
+        "posts": 12,
+        "file": "corpus/070_PvP_Beast.txt"
+      },
+      {
+        "username": "codydragon",
+        "key": "codydragon",
+        "posts": 12,
+        "file": "corpus/071_codydragon.txt"
+      },
+      {
+        "username": "huntfirerun08",
+        "key": "huntfirerun08",
+        "posts": 12,
+        "file": "corpus/072_huntfirerun08.txt"
+      },
+      {
+        "username": "kilinkrevenge925",
+        "key": "kilinkrevenge925",
+        "posts": 12,
+        "file": "corpus/073_kilinkrevenge925.txt"
+      },
+      {
+        "username": "luckystars123",
+        "key": "luckystars123",
+        "posts": 12,
+        "file": "corpus/074_luckystars123.txt"
+      },
+      {
+        "username": "zZPoRk",
+        "key": "zzpork",
+        "posts": 12,
+        "file": "corpus/075_zZPoRk.txt"
+      },
+      {
+        "username": "Fupid",
+        "key": "fupid",
+        "posts": 11,
+        "file": "corpus/076_Fupid.txt"
+      },
+      {
+        "username": "LILOREB",
+        "key": "liloreb",
+        "posts": 11,
+        "file": "corpus/077_LILOREB.txt"
+      },
+      {
+        "username": "mortomax",
+        "key": "mortomax",
+        "posts": 11,
+        "file": "corpus/078_mortomax.txt"
+      },
+      {
+        "username": "SLUTxMUFFIN",
+        "key": "slutxmuffin",
+        "posts": 10,
+        "file": "corpus/079_SLUTxMUFFIN.txt"
+      },
+      {
+        "username": "TiiMoTHYx",
+        "key": "tiimothyx",
+        "posts": 10,
+        "file": "corpus/080_TiiMoTHYx.txt"
+      },
+      {
+        "username": "wjr5",
+        "key": "wjr5",
+        "posts": 10,
+        "file": "corpus/081_wjr5.txt"
+      },
+      {
+        "username": "Boats4lyfe",
+        "key": "boats4lyfe",
+        "posts": 9,
+        "file": "corpus/082_Boats4lyfe.txt"
+      },
+      {
+        "username": "NikeCleats.",
+        "key": "nikecleats.",
+        "posts": 9,
+        "file": "corpus/083_NikeCleats..txt"
+      },
+      {
+        "username": "flame_burger",
+        "key": "flame_burger",
+        "posts": 9,
+        "file": "corpus/084_flame_burger.txt"
+      },
+      {
+        "username": "I3lackminer",
+        "key": "i3lackminer",
+        "posts": 8,
+        "file": "corpus/085_I3lackminer.txt"
+      },
+      {
+        "username": "MrMajorMuffins",
+        "key": "mrmajormuffins",
+        "posts": 8,
+        "file": "corpus/086_MrMajorMuffins.txt"
+      },
+      {
+        "username": "RyanSayer",
+        "key": "ryansayer",
+        "posts": 8,
+        "file": "corpus/087_RyanSayer.txt"
+      },
+      {
+        "username": "Seventhspiker",
+        "key": "seventhspiker",
+        "posts": 8,
+        "file": "corpus/088_Seventhspiker.txt"
+      },
+      {
+        "username": "ThyLeader",
+        "key": "thyleader",
+        "posts": 8,
+        "file": "corpus/089_ThyLeader.txt"
+      },
+      {
+        "username": "mrbond404",
+        "key": "mrbond404",
+        "posts": 8,
+        "file": "corpus/090_mrbond404.txt"
+      },
+      {
+        "username": "10dog102",
+        "key": "10dog102",
+        "posts": 7,
+        "file": "corpus/091_10dog102.txt"
+      },
+      {
+        "username": "Uaint",
+        "key": "uaint",
+        "posts": 7,
+        "file": "corpus/092_Uaint.txt"
+      },
+      {
+        "username": "damiencw",
+        "key": "damiencw",
+        "posts": 7,
+        "file": "corpus/093_damiencw.txt"
+      },
+      {
+        "username": "jestjest",
+        "key": "jestjest",
+        "posts": 7,
+        "file": "corpus/094_jestjest.txt"
+      },
+      {
+        "username": "4lfalfa",
+        "key": "4lfalfa",
+        "posts": 6,
+        "file": "corpus/095_4lfalfa.txt"
+      },
+      {
+        "username": "IronWingz",
+        "key": "ironwingz",
+        "posts": 6,
+        "file": "corpus/096_IronWingz.txt"
+      },
+      {
+        "username": "Leafshade",
+        "key": "leafshade",
+        "posts": 6,
+        "file": "corpus/097_Leafshade.txt"
+      },
+      {
+        "username": "Supermuslim64",
+        "key": "supermuslim64",
+        "posts": 6,
+        "file": "corpus/098_Supermuslim64.txt"
+      },
+      {
+        "username": "Wicked_Wazza",
+        "key": "wicked_wazza",
+        "posts": 6,
+        "file": "corpus/099_Wicked_Wazza.txt"
+      },
+      {
+        "username": "fruity_fresh",
+        "key": "fruity_fresh",
+        "posts": 6,
+        "file": "corpus/100_fruity_fresh.txt"
+      },
+      {
+        "username": "homijoe",
+        "key": "homijoe",
+        "posts": 6,
+        "file": "corpus/101_homijoe.txt"
+      },
+      {
+        "username": "johnjohn213",
+        "key": "johnjohn213",
+        "posts": 6,
+        "file": "corpus/102_johnjohn213.txt"
+      },
+      {
+        "username": "knibis",
+        "key": "knibis",
+        "posts": 6,
+        "file": "corpus/103_knibis.txt"
+      },
+      {
+        "username": "urga2",
+        "key": "urga2",
+        "posts": 6,
+        "file": "corpus/104_urga2.txt"
+      },
+      {
+        "username": "11thHero",
+        "key": "11thhero",
+        "posts": 5,
+        "file": "corpus/105_11thHero.txt"
+      },
+      {
+        "username": "BL4K3D0N4LD",
+        "key": "bl4k3d0n4ld",
+        "posts": 5,
+        "file": "corpus/106_BL4K3D0N4LD.txt"
+      },
+      {
+        "username": "BunkerGrenader",
+        "key": "bunkergrenader",
+        "posts": 5,
+        "file": "corpus/107_BunkerGrenader.txt"
+      },
+      {
+        "username": "Ironman164",
+        "key": "ironman164",
+        "posts": 5,
+        "file": "corpus/108_Ironman164.txt"
+      },
+      {
+        "username": "Runeeddy31",
+        "key": "runeeddy31",
+        "posts": 5,
+        "file": "corpus/109_Runeeddy31.txt"
+      },
+      {
+        "username": "SamBrears",
+        "key": "sambrears",
+        "posts": 5,
+        "file": "corpus/110_SamBrears.txt"
+      },
+      {
+        "username": "Slay3r_888",
+        "key": "slay3r_888",
+        "posts": 5,
+        "file": "corpus/111_Slay3r_888.txt"
+      },
+      {
+        "username": "rick123",
+        "key": "rick123",
+        "posts": 5,
+        "file": "corpus/112_rick123.txt"
+      },
+      {
+        "username": "Asianaterz",
+        "key": "asianaterz",
+        "posts": 4,
+        "file": "corpus/113_Asianaterz.txt"
+      },
+      {
+        "username": "Bog420",
+        "key": "bog420",
+        "posts": 4,
+        "file": "corpus/114_Bog420.txt"
+      },
+      {
+        "username": "DiAmOnDxMiNeR",
+        "key": "diamondxminer",
+        "posts": 4,
+        "file": "corpus/115_DiAmOnDxMiNeR.txt"
+      },
+      {
+        "username": "Doe_Boy",
+        "key": "doe_boy",
+        "posts": 4,
+        "file": "corpus/116_Doe_Boy.txt"
+      },
+      {
+        "username": "LadyVelvet",
+        "key": "ladyvelvet",
+        "posts": 4,
+        "file": "corpus/117_LadyVelvet.txt"
+      },
+      {
+        "username": "MrCabbagePotato",
+        "key": "mrcabbagepotato",
+        "posts": 4,
+        "file": "corpus/118_MrCabbagePotato.txt"
+      },
+      {
+        "username": "NexTG_Duhz",
+        "key": "nextg_duhz",
+        "posts": 4,
+        "file": "corpus/119_NexTG_Duhz.txt"
+      },
+      {
+        "username": "Nickolas1198",
+        "key": "nickolas1198",
+        "posts": 4,
+        "file": "corpus/120_Nickolas1198.txt"
+      },
+      {
+        "username": "Niknaxx_",
+        "key": "niknaxx_",
+        "posts": 4,
+        "file": "corpus/121_Niknaxx_.txt"
+      },
+      {
+        "username": "ZpG96",
+        "key": "zpg96",
+        "posts": 4,
+        "file": "corpus/122_ZpG96.txt"
+      },
+      {
+        "username": "chamlet1234",
+        "key": "chamlet1234",
+        "posts": 4,
+        "file": "corpus/123_chamlet1234.txt"
+      },
+      {
+        "username": "gardensnakey",
+        "key": "gardensnakey",
+        "posts": 4,
+        "file": "corpus/124_gardensnakey.txt"
+      },
+      {
+        "username": "imalego",
+        "key": "imalego",
+        "posts": 4,
+        "file": "corpus/125_imalego.txt"
+      },
+      {
+        "username": "imcoolioz",
+        "key": "imcoolioz",
+        "posts": 4,
+        "file": "corpus/126_imcoolioz.txt"
+      },
+      {
+        "username": "lolo485",
+        "key": "lolo485",
+        "posts": 4,
+        "file": "corpus/127_lolo485.txt"
+      },
+      {
+        "username": "lootho",
+        "key": "lootho",
+        "posts": 4,
+        "file": "corpus/128_lootho.txt"
+      },
+      {
+        "username": "softhands dandypirate",
+        "key": "softhands dandypirate",
+        "posts": 4,
+        "file": "corpus/129_softhands_dandypirate.txt"
+      },
+      {
+        "username": "upupuuu",
+        "key": "upupuuu",
+        "posts": 4,
+        "file": "corpus/130_upupuuu.txt"
+      },
+      {
+        "username": "3bdulr7man",
+        "key": "3bdulr7man",
+        "posts": 3,
+        "file": "corpus/131_3bdulr7man.txt"
+      },
+      {
+        "username": "Admin",
+        "key": "admin",
+        "posts": 3,
+        "file": "corpus/132_Admin.txt"
+      },
+      {
+        "username": "Beverwolf",
+        "key": "beverwolf",
+        "posts": 3,
+        "file": "corpus/133_Beverwolf.txt"
+      },
+      {
+        "username": "CreeperGuy998",
+        "key": "creeperguy998",
+        "posts": 3,
+        "file": "corpus/134_CreeperGuy998.txt"
+      },
+      {
+        "username": "Dougthebug",
+        "key": "dougthebug",
+        "posts": 3,
+        "file": "corpus/135_Dougthebug.txt"
+      },
+      {
+        "username": "EmperorBlood",
+        "key": "emperorblood",
+        "posts": 3,
+        "file": "corpus/136_EmperorBlood.txt"
+      },
+      {
+        "username": "Gary_8usey",
+        "key": "gary_8usey",
+        "posts": 3,
+        "file": "corpus/137_Gary_8usey.txt"
+      },
+      {
+        "username": "Gollum1217",
+        "key": "gollum1217",
+        "posts": 3,
+        "file": "corpus/138_Gollum1217.txt"
+      },
+      {
+        "username": "Iseefire",
+        "key": "iseefire",
+        "posts": 3,
+        "file": "corpus/139_Iseefire.txt"
+      },
+      {
+        "username": "NickNp",
+        "key": "nicknp",
+        "posts": 3,
+        "file": "corpus/140_NickNp.txt"
+      },
+      {
+        "username": "NikeCleats",
+        "key": "nikecleats",
+        "posts": 3,
+        "file": "corpus/141_NikeCleats.txt"
+      },
+      {
+        "username": "Raethaer",
+        "key": "raethaer",
+        "posts": 3,
+        "file": "corpus/142_Raethaer.txt"
+      },
+      {
+        "username": "UndeadOrb100",
+        "key": "undeadorb100",
+        "posts": 3,
+        "file": "corpus/143_UndeadOrb100.txt"
+      },
+      {
+        "username": "Vanquil",
+        "key": "vanquil",
+        "posts": 3,
+        "file": "corpus/144_Vanquil.txt"
+      },
+      {
+        "username": "XxGaBGaB789xX",
+        "key": "xxgabgab789xx",
+        "posts": 3,
+        "file": "corpus/145_XxGaBGaB789xX.txt"
+      },
+      {
+        "username": "_TheLocalPedo_",
+        "key": "_thelocalpedo_",
+        "posts": 3,
+        "file": "corpus/146__TheLocalPedo_.txt"
+      },
+      {
+        "username": "aj34",
+        "key": "aj34",
+        "posts": 3,
+        "file": "corpus/147_aj34.txt"
+      },
+      {
+        "username": "boatsandhoesss",
+        "key": "boatsandhoesss",
+        "posts": 3,
+        "file": "corpus/148_boatsandhoesss.txt"
+      },
+      {
+        "username": "cpurple12",
+        "key": "cpurple12",
+        "posts": 3,
+        "file": "corpus/149_cpurple12.txt"
+      },
+      {
+        "username": "kevinlol1",
+        "key": "kevinlol1",
+        "posts": 3,
+        "file": "corpus/150_kevinlol1.txt"
+      },
+      {
+        "username": "kstevens",
+        "key": "kstevens",
+        "posts": 3,
+        "file": "corpus/151_kstevens.txt"
+      },
+      {
+        "username": "magma83",
+        "key": "magma83",
+        "posts": 3,
+        "file": "corpus/152_magma83.txt"
+      },
+      {
+        "username": "satisfiction",
+        "key": "satisfiction",
+        "posts": 3,
+        "file": "corpus/153_satisfiction.txt"
+      },
+      {
+        "username": "sherrycherry",
+        "key": "sherrycherry",
+        "posts": 3,
+        "file": "corpus/154_sherrycherry.txt"
+      },
+      {
+        "username": "yodaking1",
+        "key": "yodaking1",
+        "posts": 3,
+        "file": "corpus/155_yodaking1.txt"
+      },
+      {
+        "username": "Carlozzz",
+        "key": "carlozzz",
+        "posts": 2,
+        "file": "corpus/156_Carlozzz.txt"
+      },
+      {
+        "username": "Danyboy_32",
+        "key": "danyboy_32",
+        "posts": 2,
+        "file": "corpus/157_Danyboy_32.txt"
+      },
+      {
+        "username": "FohnFickle96",
+        "key": "fohnfickle96",
+        "posts": 2,
+        "file": "corpus/158_FohnFickle96.txt"
+      },
+      {
+        "username": "Golyshitskiy",
+        "key": "golyshitskiy",
+        "posts": 2,
+        "file": "corpus/159_Golyshitskiy.txt"
+      },
+      {
+        "username": "Groomster",
+        "key": "groomster",
+        "posts": 2,
+        "file": "corpus/160_Groomster.txt"
+      },
+      {
+        "username": "GtiGolf",
+        "key": "gtigolf",
+        "posts": 2,
+        "file": "corpus/161_GtiGolf.txt"
+      },
+      {
+        "username": "Gutrix",
+        "key": "gutrix",
+        "posts": 2,
+        "file": "corpus/162_Gutrix.txt"
+      },
+      {
+        "username": "Hoppywolf334",
+        "key": "hoppywolf334",
+        "posts": 2,
+        "file": "corpus/163_Hoppywolf334.txt"
+      },
+      {
+        "username": "IDontHateVests3",
+        "key": "idonthatevests3",
+        "posts": 2,
+        "file": "corpus/164_IDontHateVests3.txt"
+      },
+      {
+        "username": "Jalenman123",
+        "key": "jalenman123",
+        "posts": 2,
+        "file": "corpus/165_Jalenman123.txt"
+      },
+      {
+        "username": "L0stman",
+        "key": "l0stman",
+        "posts": 2,
+        "file": "corpus/166_L0stman.txt"
+      },
+      {
+        "username": "Lewii_",
+        "key": "lewii_",
+        "posts": 2,
+        "file": "corpus/167_Lewii_.txt"
+      },
+      {
+        "username": "Lil_Saucey22",
+        "key": "lil_saucey22",
+        "posts": 2,
+        "file": "corpus/168_Lil_Saucey22.txt"
+      },
+      {
+        "username": "Magest1cNoob",
+        "key": "magest1cnoob",
+        "posts": 2,
+        "file": "corpus/169_Magest1cNoob.txt"
+      },
+      {
+        "username": "Maguleir",
+        "key": "maguleir",
+        "posts": 2,
+        "file": "corpus/170_Maguleir.txt"
+      },
+      {
+        "username": "Manerd",
+        "key": "manerd",
+        "posts": 2,
+        "file": "corpus/171_Manerd.txt"
+      },
+      {
+        "username": "Marco2216",
+        "key": "marco2216",
+        "posts": 2,
+        "file": "corpus/172_Marco2216.txt"
+      },
+      {
+        "username": "Maximus616",
+        "key": "maximus616",
+        "posts": 2,
+        "file": "corpus/173_Maximus616.txt"
+      },
+      {
+        "username": "Minerjoe2323",
+        "key": "minerjoe2323",
+        "posts": 2,
+        "file": "corpus/174_Minerjoe2323.txt"
+      },
+      {
+        "username": "Serilum",
+        "key": "serilum",
+        "posts": 2,
+        "file": "corpus/175_Serilum.txt"
+      },
+      {
+        "username": "Sethtwn",
+        "key": "sethtwn",
+        "posts": 2,
+        "file": "corpus/176_Sethtwn.txt"
+      },
+      {
+        "username": "Shmoopernator",
+        "key": "shmoopernator",
+        "posts": 2,
+        "file": "corpus/177_Shmoopernator.txt"
+      },
+      {
+        "username": "ThugNastay",
+        "key": "thugnastay",
+        "posts": 2,
+        "file": "corpus/178_ThugNastay.txt"
+      },
+      {
+        "username": "Tiger_Sperm",
+        "key": "tiger_sperm",
+        "posts": 2,
+        "file": "corpus/179_Tiger_Sperm.txt"
+      },
+      {
+        "username": "airmonkey28",
+        "key": "airmonkey28",
+        "posts": 2,
+        "file": "corpus/180_airmonkey28.txt"
+      },
+      {
+        "username": "angus365",
+        "key": "angus365",
+        "posts": 2,
+        "file": "corpus/181_angus365.txt"
+      },
+      {
+        "username": "everett008",
+        "key": "everett008",
+        "posts": 2,
+        "file": "corpus/182_everett008.txt"
+      },
+      {
+        "username": "gemhunter76",
+        "key": "gemhunter76",
+        "posts": 2,
+        "file": "corpus/183_gemhunter76.txt"
+      },
+      {
+        "username": "holtcraft",
+        "key": "holtcraft",
+        "posts": 2,
+        "file": "corpus/184_holtcraft.txt"
+      },
+      {
+        "username": "jakef98",
+        "key": "jakef98",
+        "posts": 2,
+        "file": "corpus/185_jakef98.txt"
+      },
+      {
+        "username": "keir_mcnulty123",
+        "key": "keir_mcnulty123",
+        "posts": 2,
+        "file": "corpus/186_keir_mcnulty123.txt"
+      },
+      {
+        "username": "krackerjack",
+        "key": "krackerjack",
+        "posts": 2,
+        "file": "corpus/187_krackerjack.txt"
+      },
+      {
+        "username": "lexty678",
+        "key": "lexty678",
+        "posts": 2,
+        "file": "corpus/188_lexty678.txt"
+      },
+      {
+        "username": "made_in_a_minute",
+        "key": "made_in_a_minute",
+        "posts": 2,
+        "file": "corpus/189_made_in_a_minute.txt"
+      },
+      {
+        "username": "oib5",
+        "key": "oib5",
+        "posts": 2,
+        "file": "corpus/190_oib5.txt"
+      },
+      {
+        "username": "ookachaka",
+        "key": "ookachaka",
+        "posts": 2,
+        "file": "corpus/191_ookachaka.txt"
+      },
+      {
+        "username": "penguinleg",
+        "key": "penguinleg",
+        "posts": 2,
+        "file": "corpus/192_penguinleg.txt"
+      },
+      {
+        "username": "voluntaryrev",
+        "key": "voluntaryrev",
+        "posts": 2,
+        "file": "corpus/193_voluntaryrev.txt"
+      },
+      {
+        "username": "xxxdeath",
+        "key": "xxxdeath",
+        "posts": 2,
+        "file": "corpus/194_xxxdeath.txt"
+      },
+      {
+        "username": "zxkool_cutzxz",
+        "key": "zxkool_cutzxz",
+        "posts": 2,
+        "file": "corpus/195_zxkool_cutzxz.txt"
+      },
+      {
+        "username": "-Dutch-LBP-",
+        "key": "-dutch-lbp-",
+        "posts": 1,
+        "file": "corpus/196_-Dutch-LBP-.txt"
+      },
+      {
+        "username": "1thebeast",
+        "key": "1thebeast",
+        "posts": 1,
+        "file": "corpus/197_1thebeast.txt"
+      },
+      {
+        "username": "3williy",
+        "key": "3williy",
+        "posts": 1,
+        "file": "corpus/198_3williy.txt"
+      },
+      {
+        "username": "Asteryx21",
+        "key": "asteryx21",
+        "posts": 1,
+        "file": "corpus/199_Asteryx21.txt"
+      },
+      {
+        "username": "BananaSmasher9",
+        "key": "bananasmasher9",
+        "posts": 1,
+        "file": "corpus/200_BananaSmasher9.txt"
+      },
+      {
+        "username": "D-Mac",
+        "key": "d-mac",
+        "posts": 1,
+        "file": "corpus/201_D-Mac.txt"
+      },
+      {
+        "username": "Dougernator",
+        "key": "dougernator",
+        "posts": 1,
+        "file": "corpus/202_Dougernator.txt"
+      },
+      {
+        "username": "Ducibooi",
+        "key": "ducibooi",
+        "posts": 1,
+        "file": "corpus/203_Ducibooi.txt"
+      },
+      {
+        "username": "FakeAccount",
+        "key": "fakeaccount",
+        "posts": 1,
+        "file": "corpus/204_FakeAccount.txt"
+      },
+      {
+        "username": "GamingJew",
+        "key": "gamingjew",
+        "posts": 1,
+        "file": "corpus/205_GamingJew.txt"
+      },
+      {
+        "username": "Goldslayday",
+        "key": "goldslayday",
+        "posts": 1,
+        "file": "corpus/206_Goldslayday.txt"
+      },
+      {
+        "username": "HardenedPotatoe",
+        "key": "hardenedpotatoe",
+        "posts": 1,
+        "file": "corpus/207_HardenedPotatoe.txt"
+      },
+      {
+        "username": "IVIeTo",
+        "key": "ivieto",
+        "posts": 1,
+        "file": "corpus/208_IVIeTo.txt"
+      },
+      {
+        "username": "ImKyros",
+        "key": "imkyros",
+        "posts": 1,
+        "file": "corpus/209_ImKyros.txt"
+      },
+      {
+        "username": "Iseehoesss",
+        "key": "iseehoesss",
+        "posts": 1,
+        "file": "corpus/210_Iseehoesss.txt"
+      },
+      {
+        "username": "Itsyuka",
+        "key": "itsyuka",
+        "posts": 1,
+        "file": "corpus/211_Itsyuka.txt"
+      },
+      {
+        "username": "JWS5221",
+        "key": "jws5221",
+        "posts": 1,
+        "file": "corpus/212_JWS5221.txt"
+      },
+      {
+        "username": "Jadarius",
+        "key": "jadarius",
+        "posts": 1,
+        "file": "corpus/213_Jadarius.txt"
+      },
+      {
+        "username": "Jop2000",
+        "key": "jop2000",
+        "posts": 1,
+        "file": "corpus/214_Jop2000.txt"
+      },
+      {
+        "username": "KMiner",
+        "key": "kminer",
+        "posts": 1,
+        "file": "corpus/215_KMiner.txt"
+      },
+      {
+        "username": "Kampert",
+        "key": "kampert",
+        "posts": 1,
+        "file": "corpus/216_Kampert.txt"
+      },
+      {
+        "username": "Kolgork",
+        "key": "kolgork",
+        "posts": 1,
+        "file": "corpus/217_Kolgork.txt"
+      },
+      {
+        "username": "Kyle_the_mickan",
+        "key": "kyle_the_mickan",
+        "posts": 1,
+        "file": "corpus/218_Kyle_the_mickan.txt"
+      },
+      {
+        "username": "LIL_SIDDI",
+        "key": "lil_siddi",
+        "posts": 1,
+        "file": "corpus/219_LIL_SIDDI.txt"
+      },
+      {
+        "username": "MINERJOE",
+        "key": "minerjoe",
+        "posts": 1,
+        "file": "corpus/220_MINERJOE.txt"
+      },
+      {
+        "username": "MUZCRAT4thewin",
+        "key": "muzcrat4thewin",
+        "posts": 1,
+        "file": "corpus/221_MUZCRAT4thewin.txt"
+      },
+      {
+        "username": "Matsuzen",
+        "key": "matsuzen",
+        "posts": 1,
+        "file": "corpus/222_Matsuzen.txt"
+      },
+      {
+        "username": "MeltedHD",
+        "key": "meltedhd",
+        "posts": 1,
+        "file": "corpus/223_MeltedHD.txt"
+      },
+      {
+        "username": "Nathan209",
+        "key": "nathan209",
+        "posts": 1,
+        "file": "corpus/224_Nathan209.txt"
+      },
+      {
+        "username": "PROfessor_eric",
+        "key": "professor_eric",
+        "posts": 1,
+        "file": "corpus/225_PROfessor_eric.txt"
+      },
+      {
+        "username": "PenguiN_x",
+        "key": "penguin_x",
+        "posts": 1,
+        "file": "corpus/226_PenguiN_x.txt"
+      },
+      {
+        "username": "Penornor",
+        "key": "penornor",
+        "posts": 1,
+        "file": "corpus/227_Penornor.txt"
+      },
+      {
+        "username": "Pipe_96",
+        "key": "pipe_96",
+        "posts": 1,
+        "file": "corpus/228_Pipe_96.txt"
+      },
+      {
+        "username": "Queen Blood",
+        "key": "queen blood",
+        "posts": 1,
+        "file": "corpus/229_Queen_Blood.txt"
+      },
+      {
+        "username": "Rising",
+        "key": "rising",
+        "posts": 1,
+        "file": "corpus/230_Rising.txt"
+      },
+      {
+        "username": "Robin",
+        "key": "robin",
+        "posts": 1,
+        "file": "corpus/231_Robin.txt"
+      },
+      {
+        "username": "Rye",
+        "key": "rye",
+        "posts": 1,
+        "file": "corpus/232_Rye.txt"
+      },
+      {
+        "username": "Sonic456",
+        "key": "sonic456",
+        "posts": 1,
+        "file": "corpus/233_Sonic456.txt"
+      },
+      {
+        "username": "TynanBaker",
+        "key": "tynanbaker",
+        "posts": 1,
+        "file": "corpus/234_TynanBaker.txt"
+      },
+      {
+        "username": "UnstableKOTOR",
+        "key": "unstablekotor",
+        "posts": 1,
+        "file": "corpus/235_UnstableKOTOR.txt"
+      },
+      {
+        "username": "XXXwanerbrosXXX",
+        "key": "xxxwanerbrosxxx",
+        "posts": 1,
+        "file": "corpus/236_XXXwanerbrosXXX.txt"
+      },
+      {
+        "username": "Zinc",
+        "key": "zinc",
+        "posts": 1,
+        "file": "corpus/237_Zinc.txt"
+      },
+      {
+        "username": "Zuar",
+        "key": "zuar",
+        "posts": 1,
+        "file": "corpus/238_Zuar.txt"
+      },
+      {
+        "username": "ZzahmetZz1",
+        "key": "zzahmetzz1",
+        "posts": 1,
+        "file": "corpus/239_ZzahmetZz1.txt"
+      },
+      {
+        "username": "acc_name1",
+        "key": "acc_name1",
+        "posts": 1,
+        "file": "corpus/240_acc_name1.txt"
+      },
+      {
+        "username": "bendizzels",
+        "key": "bendizzels",
+        "posts": 1,
+        "file": "corpus/241_bendizzels.txt"
+      },
+      {
+        "username": "bg387",
+        "key": "bg387",
+        "posts": 1,
+        "file": "corpus/242_bg387.txt"
+      },
+      {
+        "username": "braxfactor12",
+        "key": "braxfactor12",
+        "posts": 1,
+        "file": "corpus/243_braxfactor12.txt"
+      },
+      {
+        "username": "caseyszilagyi",
+        "key": "caseyszilagyi",
+        "posts": 1,
+        "file": "corpus/244_caseyszilagyi.txt"
+      },
+      {
+        "username": "charlie.mckee2",
+        "key": "charlie.mckee2",
+        "posts": 1,
+        "file": "corpus/245_charlie.mckee2.txt"
+      },
+      {
+        "username": "cjhind12345",
+        "key": "cjhind12345",
+        "posts": 1,
+        "file": "corpus/246_cjhind12345.txt"
+      },
+      {
+        "username": "coolace18",
+        "key": "coolace18",
+        "posts": 1,
+        "file": "corpus/247_coolace18.txt"
+      },
+      {
+        "username": "demon123123",
+        "key": "demon123123",
+        "posts": 1,
+        "file": "corpus/248_demon123123.txt"
+      },
+      {
+        "username": "dogfreak594",
+        "key": "dogfreak594",
+        "posts": 1,
+        "file": "corpus/249_dogfreak594.txt"
+      },
+      {
+        "username": "fallenwolvezz",
+        "key": "fallenwolvezz",
+        "posts": 1,
+        "file": "corpus/250_fallenwolvezz.txt"
+      },
+      {
+        "username": "guest1234",
+        "key": "guest1234",
+        "posts": 1,
+        "file": "corpus/251_guest1234.txt"
+      },
+      {
+        "username": "halo3noab",
+        "key": "halo3noab",
+        "posts": 1,
+        "file": "corpus/252_halo3noab.txt"
+      },
+      {
+        "username": "hawkky",
+        "key": "hawkky",
+        "posts": 1,
+        "file": "corpus/253_hawkky.txt"
+      },
+      {
+        "username": "hobbster54",
+        "key": "hobbster54",
+        "posts": 1,
+        "file": "corpus/254_hobbster54.txt"
+      },
+      {
+        "username": "jacko1123",
+        "key": "jacko1123",
+        "posts": 1,
+        "file": "corpus/255_jacko1123.txt"
+      },
+      {
+        "username": "jjd1198",
+        "key": "jjd1198",
+        "posts": 1,
+        "file": "corpus/256_jjd1198.txt"
+      },
+      {
+        "username": "jonahfox2",
+        "key": "jonahfox2",
+        "posts": 1,
+        "file": "corpus/257_jonahfox2.txt"
+      },
+      {
+        "username": "kespakin",
+        "key": "kespakin",
+        "posts": 1,
+        "file": "corpus/258_kespakin.txt"
+      },
+      {
+        "username": "kmoreno",
+        "key": "kmoreno",
+        "posts": 1,
+        "file": "corpus/259_kmoreno.txt"
+      },
+      {
+        "username": "lansing",
+        "key": "lansing",
+        "posts": 1,
+        "file": "corpus/260_lansing.txt"
+      },
+      {
+        "username": "link491",
+        "key": "link491",
+        "posts": 1,
+        "file": "corpus/261_link491.txt"
+      },
+      {
+        "username": "louiered1",
+        "key": "louiered1",
+        "posts": 1,
+        "file": "corpus/262_louiered1.txt"
+      },
+      {
+        "username": "magnuset5",
+        "key": "magnuset5",
+        "posts": 1,
+        "file": "corpus/263_magnuset5.txt"
+      },
+      {
+        "username": "majye12",
+        "key": "majye12",
+        "posts": 1,
+        "file": "corpus/264_majye12.txt"
+      },
+      {
+        "username": "matt98770",
+        "key": "matt98770",
+        "posts": 1,
+        "file": "corpus/265_matt98770.txt"
+      },
+      {
+        "username": "milo1027",
+        "key": "milo1027",
+        "posts": 1,
+        "file": "corpus/266_milo1027.txt"
+      },
+      {
+        "username": "mkiplm",
+        "key": "mkiplm",
+        "posts": 1,
+        "file": "corpus/267_mkiplm.txt"
+      },
+      {
+        "username": "mvikoren",
+        "key": "mvikoren",
+        "posts": 1,
+        "file": "corpus/268_mvikoren.txt"
+      },
+      {
+        "username": "nathan123",
+        "key": "nathan123",
+        "posts": 1,
+        "file": "corpus/269_nathan123.txt"
+      },
+      {
+        "username": "nick952",
+        "key": "nick952",
+        "posts": 1,
+        "file": "corpus/270_nick952.txt"
+      },
+      {
+        "username": "no one",
+        "key": "no one",
+        "posts": 1,
+        "file": "corpus/271_no_one.txt"
+      },
+      {
+        "username": "noller1234",
+        "key": "noller1234",
+        "posts": 1,
+        "file": "corpus/272_noller1234.txt"
+      },
+      {
+        "username": "paintball2321",
+        "key": "paintball2321",
+        "posts": 1,
+        "file": "corpus/273_paintball2321.txt"
+      },
+      {
+        "username": "rnemet",
+        "key": "rnemet",
+        "posts": 1,
+        "file": "corpus/274_rnemet.txt"
+      },
+      {
+        "username": "roboflash",
+        "key": "roboflash",
+        "posts": 1,
+        "file": "corpus/275_roboflash.txt"
+      },
+      {
+        "username": "solly9876",
+        "key": "solly9876",
+        "posts": 1,
+        "file": "corpus/276_solly9876.txt"
+      },
+      {
+        "username": "storm1230",
+        "key": "storm1230",
+        "posts": 1,
+        "file": "corpus/277_storm1230.txt"
+      },
+      {
+        "username": "syndicate680",
+        "key": "syndicate680",
+        "posts": 1,
+        "file": "corpus/278_syndicate680.txt"
+      },
+      {
+        "username": "theepicbeast33",
+        "key": "theepicbeast33",
+        "posts": 1,
+        "file": "corpus/279_theepicbeast33.txt"
+      },
+      {
+        "username": "thunderx4",
+        "key": "thunderx4",
+        "posts": 1,
+        "file": "corpus/280_thunderx4.txt"
+      },
+      {
+        "username": "tntommygun",
+        "key": "tntommygun",
+        "posts": 1,
+        "file": "corpus/281_tntommygun.txt"
+      },
+      {
+        "username": "vengeu2",
+        "key": "vengeu2",
+        "posts": 1,
+        "file": "corpus/282_vengeu2.txt"
+      },
+      {
+        "username": "vercyv",
+        "key": "vercyv",
+        "posts": 1,
+        "file": "corpus/283_vercyv.txt"
+      },
+      {
+        "username": "williac5",
+        "key": "williac5",
+        "posts": 1,
+        "file": "corpus/284_williac5.txt"
+      },
+      {
+        "username": "xAwsomedavex",
+        "key": "xawsomedavex",
+        "posts": 1,
+        "file": "corpus/285_xAwsomedavex.txt"
+      },
+      {
+        "username": "xFusionFox",
+        "key": "xfusionfox",
+        "posts": 1,
+        "file": "corpus/286_xFusionFox.txt"
+      },
+      {
+        "username": "xXpixelxjamesXx",
+        "key": "xxpixelxjamesxx",
+        "posts": 1,
+        "file": "corpus/287_xXpixelxjamesXx.txt"
+      },
+      {
+        "username": "xxSniper234",
+        "key": "xxsniper234",
+        "posts": 1,
+        "file": "corpus/288_xxSniper234.txt"
+      },
+      {
+        "username": "xx_mojang_xx",
+        "key": "xx_mojang_xx",
+        "posts": 1,
+        "file": "corpus/289_xx_mojang_xx.txt"
+      },
+      {
+        "username": "xxjmodxx.... i was banned",
+        "key": "xxjmodxx.... i was banned",
+        "posts": 1,
+        "file": "corpus/290_xxjmodxx...._i_was_banned.txt"
+      },
+      {
+        "username": "zeebyboy",
+        "key": "zeebyboy",
+        "posts": 1,
+        "file": "corpus/291_zeebyboy.txt"
+      }
+    ],
+    "total_posts": 686,
+    "combined_file": "corpus/batch_09_combined.txt"
+  }
+]

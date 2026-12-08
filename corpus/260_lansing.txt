@@ -1,0 +1,9 @@
+USERNAME: lansing
+aliases: ["lansing"]
+join_date: 2012-09-17 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-09-17T09:14:00 | last: 2012-09-17T09:14:00
+forums: Ask a Staff Member(1)
+============================================================
+
+== topic 1542 'How did he get in?' in Ask a Staff Member ==
+[p8260|t1542|2012-09-17T09:14:00] Is glitching allowed on the server?\n\nSomeone got into our base protected by iron doors levers and the likes. Took all good stuff and left. No tnt blast holes anywhere?\n\nhe just put a sighn outside our area saying\n\nthnx for the stuff.\n\nNothing was claimed near our base nor did he take anything so he could mine though.

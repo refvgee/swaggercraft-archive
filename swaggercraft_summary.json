@@ -1,0 +1,18 @@
+{
+  "finished_at": "2026-12-06T05:10:42",
+  "forums_crawled": 15,
+  "login_required_forums": [
+    "f7-forum",
+    "f12-forum",
+    "f13-forum",
+    "f14-forum"
+  ],
+  "topics": 834,
+  "posts": 6491,
+  "users": 292,
+  "pages_fetched": 985,
+  "non200_pages": 49,
+  "fts5": true,
+  "minutes": 9.0,
+  "db": "C:\\Users\\Bac\\Documents\\Default Project\\swaggercraft-archive\\swaggercraft.db"
+}

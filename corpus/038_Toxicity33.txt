@@ -1,0 +1,104 @@
+USERNAME: Toxicity33
+aliases: ["Toxicity33"]
+join_date: 2012-06-23 | location: China | member_count_at_last_scrape: 38
+posts: 38 in 27 topics | started 4 topics | first: 2012-06-24T11:33:00 | last: 2012-10-18T22:23:00
+forums: General(15), SwaggerCraft General(14), Feedback(7), Report Hacker(1), Market(1)
+============================================================
+
+== topic 851 'For Lucas' in SwaggerCraft General ==
+[p4965|t851|2012-06-24T11:33:00] As per request
+
+== topic 897 'glitches/faction raiding' in General ==
+[p5318|t897|2012-07-08T12:25:00] Allow the placement of lava and water in  enemy faction territory.  Water and lava placement can allow more possibilities in raiding the larger factions and their spawn base, and maybe the nub bases as well\n\nHaving water placement in enemy territory:\n-This can be used to scale tall obsidian towers, such as evolve's spawn base.\n-Allows quick access to the top of base\n-You can place water underneath a base, and glitch up by either setting your home in the water, or breaking the block where the water source was placed and glitching your head into it.\n-You can destroy torches with water sources, allowing you plunge a base into total darkness.  If Laser turns on creeper explosions, then it is possible to spawn a creeper inside a base and blow it up.\n\nHaving lava placement in enemy territory: (this will only work if laser re enables lava flow)\n-Obviously, you can lava a faction's f home, forcing them to lose power if they decide to go to their base.  Makes claiming a base over easier\n-Tired of the noob bases that have a water curtain over them because they cant afford obsidian?  Then turn that water into cobble!   You can just tnt the cobble, and there you go, you've raided a noob base!\n-Using water to get to the top of a base, you can place lava on the roof.  Having your home set in lava, and typing /home will glitch you down to the next airspace.  Another way to get into a base without vclipping down.\n-Allows major griefing of the more powerful factions.  This can be a reward for getting into a base.\n\nOf course, there are many ways to counter these raiding tactics, but I'll leave you to experiment to find out works best for you.
+
+== topic 976 'Camoninja22 - Msg Spamming' in Report Hacker ==
+[p5632|t976|2012-07-19T20:55:00] camoninja22 spamming me.  Proof for skellyplay
+
+== topic 1068 'The Guide tag' in General ==
+[p6073|t1068|2012-07-29T00:39:00] You can start by not using hacks on this server.  I doubt flying in pvp and using forcefield would make you help out this server.
+
+== topic 1100 'The end' in General ==
+[p6119|t1100|2012-07-30T16:32:00] The End is not enabled.  You just fall through the portal if you try jumping in it.
+
+== topic 1160 "It's time to stop unbanning people" in Feedback ==
+[p6369|t1160|2012-08-05T12:20:00] ~This topic is similar to serin1's thread, but is not the same~\n\nWhat to do with unbanning:\n\nAt the moment on Swaggercraft, there is a growing number of members using hacked clients and illegal mods.  These people get caught eventually, but the problem is not over.  The REAL problem that Swaggercraft has with hackers is that fact that EVERY SINGLE hacker who makes an appeal gets unbanned.\n\nLaser, I know that you like to give people a second chance and all, but I think unbanning obvious hackers with vclip, forcefield and combat hacks is simply not an option anymore.  If you would look at the ban appeals, pretty much everyone gets unbanned, no matter the what the offense was.  Honestly, I'm really sick of seeing players who have been banned multiple times for hacking, and all you do is unban them in 3 days and tell them to "Never use hacks again"\n\nBut guess what?  I'll tell you a fun fact, laser:  A vast majority of those people getting unbanned continue using nodus or whatever client they use.  They NEVER EVER stop hacking, it just doesn't work that way.  I pick on people, but I have to give examples on what I mean.\n\n11thhero:  So his first ban was using an autoclicker.  Ok, that's not a big deal, unban in 7 days.  I'm fine with that.  But what DOES tick me off is that 11thhero says: "I promise i will never do anything like this again".  Guess what?  A few weeks later, this kid is caught sprinting backwards, while using major forcefield.  What happened to him going clean?  What was the point in unbanning him if he would continue using Nodus?  Oh yeah, and here comes the kicker:  The kid gets banned for the second time for using Nodus, and Laser UNBANS HIM!\n\nSo really, where is the logic in unbanning hackers?  I don't see it.  Same thing happens with qpthebossqp, hawkkiller and many other well known Nodus users, they get unbanned every single time they appeal.\n\nBan Appeals\n\n\nWhat a Ban Appeal is:\nA ban appeal is what a user would use to get unbanned.  The purpose of this, is to argue about an unfair ban.\n\nWhat a Ban Appeal is on Swaggercraft:\nOn Swaggercraft, a ban appeal can be used 3 times or more to get automatically unbanned.  It does not matter how much proof there is, the person could world edit the spawn out and still get unbanned by posting an appeal.  You can post a screenshot of yourself using Nodus (Chococyclops) and still get unbanned just for saying sorry.  Even though the rules say that duping is a permaban, you can still make an appeal to get unbanned even though the owner of the server is 100% sure that you duped.  Plus, you can always DDoS the server for a quick unban.\n\nSo again, with the unbans.  Ban appeals are NOT tickets to get unbanned.  If there is solid evidence that you hack, then you're banned for good.  No appeal, no tempban.  Just a solid permaban.  Because as I said earlier, the person won't take of their Nodus.\n\nHalf the server hacks.\n\nThis is proabably true.  Half of the server has hacked or is hacking at some point.  And you know what?  It's because Laser, you keep unbanning people.\n\nFor example, Player A is flying around spawn, and is the only hacker known to Swaggercraft.  Player A gets banned, and appeals.  He gets unbanned.  Soon, Player A starts flying around in PvP AGAIN and gets unbanned.  Player B sees this and gets the idea that you can hack all you want on this server and not get in major trouble.  Soon, this trend goes on and it turns out that half the server is afraid of a ban.\n\nSo why is everyone on this server hacking?  Because everyone knows that you can get unbanned for anything.\n\nDonating for an unban\n\nThe current system of donating for an unban is bullshit.  You literally get away with anything as long as you donate $5.\nAnd in a way, you're getting REWARDED for hacking.  So pretty much, you can forcefield while derping all you want, donate $30 for Swag and get unbanned.  So what just happened?  You just got a donor rank AND you got the ability to hack for one day without a ban.  Amazing.\n\nThe new system for paying to get unbanned should go like this:\n-You pay $15 to get unbanned\n-You do NOT get a donor rank in the package\n-If you had a previous donor rank, it gets reset to [Member]\n-Your inventory, money and mcmmo stats should be reset\n-Basically, it would be like joining the server for the very first time\n\nI know this might seem harsh, but that's what you get for breaking the rules.  I understand that people have donated money for items, stats and a rank, but it's their responsibility to take care of that.  If you don't think you cant control your passion for Nodus, don't play on this server.  A donor rank should never ever be an excuse to get unbanned.  If you want to hack, it's your choice.  Understand that you can lose everything you've paid for if you get caught hacking.  Your money, your choice.\n\nLaser, I'm sorry to pick on your habit in unbans, but it has to stop.  This can't go on forever until almost everyone is using Nodus.  I understand that you need funds to keep the server up and running, but a donor should not have a special "hacking permit" included with their package.\n\nI would like to end this thread off by giving you guys a quote:\nWhen minedudej was caught sprint hacking, forcefielding and flying all at the same time, this is what he said:\n\n"It doesn't matter if I get banned, Laser would just unban me in 3 days"
+[p6388|t1160|2012-08-05T15:56:00] Mash, I'm not asking for Laser and you to ban every single hacker.  What I do want is a permaban for the hackers that have solid evidence against them.  For example, if there's a video of you obviously forcefield and sprint hacking, it should be a permaban.\n\nWhen you mention the server losing players, it won't.  I'm sure a lot of new players are leaving this server because of the amount of hackers playing.  Plus, whenever you encounter a new player and you kill them, they end up calling hacks on you.  Why do they call hacks?  Most likely because of previous experience with forcefielders or sprint hackers on this server.
+[p6391|t1160|2012-08-05T16:40:00] Well the way the 3 strike system is set up, you're pretty much unbanning someone who will be hacking in the future.  Do you really think that someone will Nodus will just give up on it?  The reason people use it is to either troll people or have a massive advantage over people.  I think the punishment should be more severe than just a ban for the first time.  Maybe your rank gets dropped down by 1 for every ban.  That will make people think before they hack.  The system needs to be set up so people are actually scared of getting banned.  Getting unbanned instantly an appeal is put up is not very punishing.
+
+== topic 1179 'Sigs?' in General ==
+[p6425|t1179|2012-08-06T16:08:00] Go to Profile, and 2 to the right of Information is the signature option.\n\nEDIT:  I think they might be disabled.
+
+== topic 1246 '"The Server\'s Getting Worse."' in SwaggerCraft General ==
+[p7127|t1246|2012-08-19T15:54:00] I don't like it when I get DDoSed in PvP.
+
+== topic 1012 'SwaggerCraft Playlist' in General ==
+[p7143|t1012|2012-08-19T16:59:00] [image] https://www.youtube.com/embed/RS4o37I5dMk https://www.youtube.com/embed/ehwYjuZ6e_Q
+
+== topic 1246 '"The Server\'s Getting Worse."' in SwaggerCraft General ==
+[p7150|t1246|2012-08-19T17:27:00] Fire_unknown wrote:		Toxicity33 wrote:	I don't like it when I get DDoSed in PvP.\nName one person who does\n\nNot going to point fingers.\n\nMash, getting your network attacked by members of Swaggercraft IS an example of the server getting worse.  The community makes up a big part of the server.  How the community reacts and treats other players affects the server.  How does this not affect the server?  Your members are using a new way to have an unfair advantage in pvp, without getting caught.\n\nYou might say, "Oh, you have no proof", but I dont need it.  You can believe what you want, but I'm just telling you, some members of Swaggercraft have been getting DDoSed in the past couple of days.\n\nFor example, Crazyguys56 goes out to PvP the faction Damn.  Textus combat logs, and Crazyguys56 is standing there waiting for him to join the game.  All of a sudden, Crazy's internet crashes and goes down for serveral minutes.\nTextus rejoins and runs away\n\n-Damn is attempting to raid FTW.  They can't get in, so Crazyguys gets repeatedly DDoSed.\n\n-Yesterday, FTW and I where fighting JohnJohn and his allies.  EVERY single time Wjr would jump in the warzone, his internet would crash and JohnJohn would get him in combat while he was crashing.\n\nI'd just like to inform you, Mash of what's going on with the community.  I know there is no proof, but I just wanted to tell you.
+
+== topic 1291 'Spawn in /f home' in SwaggerCraft General ==
+[p7184|t1291|2012-08-19T20:22:00] This is not related to the topic, but I don't want to make a new thread.\n\nMake it so that you cannot leave the faction when you have negative power.
+
+== topic 1307 'Disabling water as a TNT deterrent?' in SwaggerCraft General ==
+[p7192|t1307|2012-08-19T20:58:00] I know how to blow up stuff covered in water\n\nIt is possible.\n\nKeep water shields.
+
+== topic 1302 'Server down?' in General ==
+[p7228|t1302|2012-08-20T16:49:00] Through skype chat.  Louis told us that he would get someone to DDoS the server...so he can get unabanned.
+
+== topic 1326 'Obsidian being able to be blown up Yey or Ney' in SwaggerCraft General ==
+[p7350|t1326|2012-08-21T17:49:00] Honestly, I'm fine with this rule.  I say, go for it.  But the thing that bugs me is the timing of this rule.  Why the hell would you slap this rule on in the middle of a map?  Everyone's got a nice base set up, and suddenly you're telling them to change their base design.\n\nA lot of good faction will need to rebuild a new base just to add extra walls and shields.  I say, have this change take place in the next map wipe.
+[p7356|t1326|2012-08-21T17:57:00] Mash_Tactics wrote:		Toxicity33 wrote:	Honestly, I'm fine with this rule.  I say, go for it.  But the thing that bugs me is the timing of this rule.  Why the hell would you slap this rule on in the middle of a map?  Everyone's got a nice base set up, and suddenly you're telling them to change their base design.\n\nA lot of good faction will need to rebuild a new base just to add extra walls and shields.  I say, have this change take place in the next map wipe.\nWell, the thing is, the next map wipe is going to have another item splice. Depending on your rank, you're only going to be able to transfer a limited amount of items.\n\nBased on that, people will have way more resources now to defend their things.\nReally, I would like to see the next map wipe as a blank slate.  This means that money gets wiped along with items and inventories.  I think that the economy in Swaggercraft is fucked up.  You got duped diamonds everywhere, duped tnt, and huge amounts of money.  Hell, you didn't even wipe all of Damn/Arcane's duped stuff.\n\nIf you put this new raiding rule in the new map, everyone would need to work for their obby and tnt.  This way, a raid would be a risky thing.  If you choose to invest all your tnt on a faction, go ahead, you don't have 10 double chests of tnt anyways.
+[p7357|t1326|2012-08-21T17:59:00] And what I'm trying to say is you build a huge obby base this map, and you gotta get rid of it because there's no way you could triple thick the walls.  Take Damn and Evolve's base as examples.
+[p7381|t1326|2012-08-21T20:07:00] I'll bet the people who don't want the wipe are the dupers xD\n\nBut yeah, I'm fine with a complete map wipe excluding mcmmo.
+
+== topic 1332 'Next Map Wipe' in General ==
+[p7416|t1332|2012-08-22T12:11:00] The biggest change I would like to see is a balance in the economy.  I really don't want billionares on this server, nor would I like to see someone with a double chest of diamond blocks in the first week.  My suggestion for voting is to remove diamonds.  Voting for 2 diamond blocks a day completely ruins the economy.  I want to see the members of this server actually WORK for their diamonds and diamond armor, not vote.\n\nBut yeh, I agree with Linden on everything else.
+
+== topic 1422 "You're on the list?" in General ==
+[p7769|t1422|2012-08-29T21:20:00] weed sucks hawkkiller's dick
+[p7773|t1422|2012-08-29T23:25:00] I like how an alt faction is considered one of the best factions.
+
+== topic 1471 'Fast Food Soups and tweaks to mcmmo' in Feedback ==
+[p7947|t1471|2012-09-02T12:23:00] This thread will list off a couple things that will improve pvp and some changes I want in Mcmmo.\n\nFast Food Soups\n\nBasically, the FastSoup plugin allows players to intantly eat their mushroom soups instantly like pre 1.8 minecraft.  All you have to do is right click with the soup in your hand and you'll regain health instantly.  This addition would make pvp fun and action packed.\n\nI think Pvp on swaggercraft has been a bit bland lately, so why not spice it up?  The instaheal soups will quicken up the pace of pvp, and have longer lasting fights.  Right now, a lot of fights tend to be "hit and run" because of the splash instant health pots.  With the soups, more people would face an enemy head on and actually FIGHT.\n\nPlus, soups are pretty cheap, so anyone can use em.\n\nChanges to Mcmmo combat skills.\n\nAxes - Would it be too much to remove the damage it deal to armor?  If you have 750 axes, it takes around 10 hits to remove someone's diamond helm, and a couple more hits to strip em naked.  Really, this is too much.  I think axes would be fine with their critical hit and knockback effect anyways.  You can think of axes as the poor man's enchanted sword.\n\nI would really like to see it removed, god armor is useless on this server, half broken armor needs to be repaired, and noobs with their only set of diamond armor get stripped down.   And if the instant soups change does take place, axes will just end the battle too quickly.\n\nUnarmed -  You can 3 hit kill someone in diamond armor with level 400+ unarmed, berserker and a strength II pot\n\nJust disable berserkers damage increase.
+
+== topic 1476 'Other opinions.' in General ==
+[p7965|t1476|2012-09-03T10:21:00] Closer reset as in one month away?  I'd rather have the reset on christmas break.
+
+== topic 1515 'Damn Axes' in SwaggerCraft General ==
+[p8140|t1515|2012-09-09T11:11:00] Remove mcmmo
+
+== topic 1524 "MineDude's Lista" in General ==
+[p8180|t1524|2012-09-11T21:01:00] Naw, I still beat ace
+
+== topic 1471 'Fast Food Soups and tweaks to mcmmo' in Feedback ==
+[p8328|t1471|2012-09-21T15:33:00] LaserLag wrote:\n\nAs far as the fast eating, what is wrong with instant health potions? Isn't the only difference the half second you spend "eating" it?\nSo is the final answer a no?  Because I would LOVE it if you would run fastsoups for a couple of days.  See how players respond to it.  I obviously think that this spices up the game and adds a little more skill into PvP.
+
+== topic 1700 'Same faced skins.' in Feedback ==
+[p8582|t1700|2012-09-30T22:38:00] No because your arm swings in a different pattern when you move forwards.
+[p8593|t1700|2012-10-01T15:21:00] Aus10IsANoob wrote:	 this is just.. ridiculous.\nTHE BACK OF YO HEAD IS RIDDIKULUS!
+
+== topic 1780 'My List' in General ==
+[p8712|t1780|2012-10-06T19:34:00] Best grinder blower uppers: AnusIsANoob and Toxicity33.  We could probably pop a couple holes in any given mcmmo grinder.
+
+== topic 1776 "Virt and Lolplayer's Enchant/Pot Shop [CHEAPER THAN WJR'S, PRICES REDUCED]" in Market ==
+[p8791|t1776|2012-10-08T11:47:00] Gimme dat 3 double chests of health II pots
+
+== topic 1780 'My List' in General ==
+[p8815|t1780|2012-10-08T18:24:00] Blackest person on this server: Austin or Hawk.\nWhitest person on this server: Me
+
+== topic 1875 'Free Custom Skins!' in General ==
+[p8975|t1875|2012-10-14T22:12:00] Slap a fancy red tie on Hobbes :3
+
+== topic 1897 'Money give away!!!!!!!!!!' in SwaggerCraft General ==
+[p9015|t1897|2012-10-15T18:07:00] Ign: Toxicity33\nRank: [Swag]\nWhy do you need the 20k? Hawk is my fav nigga <3\n\nFor 10k [only 3 people]\nmake the best pixart on swaggercraft..[Take a ss or let me tp to it]\nThe pixel art in front of my base is obviously made by me, and not Austin.\n\nFor 5k [only 6 people]\nI will pick a random noob.[member rank only]\nIgn: Mr_TurboGoose
+
+== topic 1910 'Remove 1:30 poison' in SwaggerCraft General ==
+[p9046|t1910|2012-10-16T15:09:00] Sweet jesus, remove both poisons.
+[p9072|t1910|2012-10-17T15:21:00] Niner256 wrote:	Heres an idea, Remove all potions and just make it fair. The best Pvpers will win.\nDat idea.\n\nShould really bring out the instasoups.
+
+== topic 1927 '/f desc? Why?' in General ==
+[p9110|t1927|2012-10-18T21:29:00] What if you just request a f desc and have laser change it for you?
+
+== topic 1918 'BIGGER MONEY GIVEAWAY!!! (Hawk is a jew)' in SwaggerCraft General ==
+[p9112|t1918|2012-10-18T22:23:00] 200k - Toxicity33\nRank - Swag\nReason - dat mob cube\n\nBest pixel art - If Austin can't win it, Ill just say I was the one who made the pixel art\n\n100k noob prize - Mr_TurboGoose

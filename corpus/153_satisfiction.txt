@@ -1,0 +1,15 @@
+USERNAME: satisfiction
+aliases: ["satisfiction"]
+join_date: 2012-10-11 | location: Atlanta, Ga | member_count_at_last_scrape: 3
+posts: 3 in 3 topics | started 2 topics | first: 2012-10-11T19:15:00 | last: 2012-10-18T01:38:00
+forums: Report Hacker(2), General(1)
+============================================================
+
+== topic 1840 'threats of nodus' in Report Hacker ==
+[p8890|t1840|2012-10-11T19:15:00] [img][/img]
+
+== topic 1919 'dougernator trying to get me banned' in Report Hacker ==
+[p9085|t1919|2012-10-17T19:30:00] so dougernator starts bitching about the server.. and so i naturally defend the server ... then he says something about lag.. and so I agree by saying "the lag I give ya".... which he then immediately turns around and tries to say it is an admission of guilt that i was DDOSing or something.. ridiculous!\n\njust thought I would cover my ass by explaining that I at no point said I was ddosing anyone, but that i was just agreeing on a point made about lag at peak server traffic times..\n\nsad i even have to post this in my defense....\n\nhttps://i.servimg.com/u/f36/17/86/17/84/douger10.png
+
+== topic 1786 'Red Wool Or Blue Wool?' in General ==
+[p9094|t1786|2012-10-18T01:38:00] redstone block.\n\njust imagine

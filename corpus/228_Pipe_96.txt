@@ -1,0 +1,9 @@
+USERNAME: Pipe_96
+aliases: ["Pipe_96"]
+join_date: 2012-07-21 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 0 topics | first: 2012-07-21T16:13:00 | last: 2012-07-21T16:13:00
+forums: Official(1)
+============================================================
+
+== topic 159 'Graphic Designers - Look here!' in Official ==
+[p5707|t159|2012-07-21T16:13:00] I'm sorry for the old topic, but i tried and would like you to see if it's ok.\nYou can tell me if you like the 3d (If it should start from left, etc.) or other details you would like.

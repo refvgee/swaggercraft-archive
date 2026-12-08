@@ -1,0 +1,41 @@
+[
+ {
+  "username": "hawkkiller",
+  "role": "player / Mooshroom leader / trader / giveaway host",
+  "summary": "Dylan, a 14-year-old US-East grinder with axes at 733 ('i 2 hit ppl'), who rose from obsidian seller (Feb 2012) to Mooshroom faction leader by October - running its recruiting thread ('Mooshroom - In the Top 5'), hosting the two October money giveaways, and posting hacker reports right up to the end. Applied for mod twice (p1041, p5025: 'im on 15 hours or more a day') and was himself repeatedly accused of hacking via his alt RemyLeHeau ('my name is BIG LIKES CAPS', 'ASK LASER TO IP HIM AND ME').",
+  "personality": "Loud, caps-heavy, thick-skinned hustler: answers every hack accusation with counter-attack energy, runs market spam relentlessly, generous with giveaways at the end. Poor spelling worn as armor ('HUNTTTTTTTTTT!!!!!!!!!!!!!!!!!1').",
+  "positions": "Pro /f powerboost-style donor perks (he was Epic rank); against 'lag' excuses for vclip reports; wanted TNT sold cheap to fuel raiding; late-poison stance: started the 'Remove 1:30 poison' thread ('do i need to say more?').",
+  "faction": "Mooshroom (leader), formerly Shock/Karnage/SpecialOp member",
+  "real_life": ["Age 14, USA Eastern time (p1041)", "IRL name Dylan (revealed in Fanboys application p4776)", "Claimed 15-16h/day playtime as mod qualification (p5025)", "'stop nike' note in Skype field - NikeCleats drama (p4776)"],
+  "reputation": "Respected-as-feared trader-leader; constant hack suspicions (t576 'Hawkkiller/Remy the 8 year old hax', t620); Warren91208 and others defended him against 'abusive mods'; Niner256 argued his vclip was a world-border glitch. MISTERbobPLOODY's 'Hawk is a jew' giveaway title shows the banter-familiarity of the final era.",
+  "notable_quote": {"text": "YOUR THE ONE WITH NODUS HERE / my name is BIG LIKES CAPS", "post_id": 3560},
+  "activity": "2012-02-05 to 2012-10-17; Report Hacker (17), Market (15), Faction Recruiting (Mooshroom)",
+  "confidence": "high"
+ },
+ {
+  "username": "samsizzle",
+  "role": "player / Amaranth-Management faction head / mod (hired Feb 2012)",
+  "summary": "A 17-going-on-18 Canadian who joined day two of the forum, ran The Management (formerly Amaranth) faction with utopian ambitions ('Create a functioning utopian society within Swaggercraft. Ascend as the Sun God of Swaggercraft'), got hired as a mod, and left June 2012 after an honest confession: 'honestly I think its time for an MCMMO overhaul... the whole pay to win aspect of pvp' (p4518) - one of the clearest critiques of the server's economy, written by someone inside the staff.",
+  "personality": "Articulate and idea-rich (infrastructure redesign thread with dictionary quote, water-border PvP arena mockups he promised to build), mildly sarcastic ('Thanks for the input there, doctor phil'), self-aware about absences ('Sorry I haven't been on lately... school and shit').",
+  "positions": "Anti-donor mcMMO purchases: 'It completely destroys the value of MCMMO skills' (p1840); against /kit donor items daily; wanted standard punishments with zero donor/non-donor difference (p1998, p2004); pro donor powerboost in 2-man intervals; wanted an anti-xray plugin ('the only plugin Swaggercraft actually needs'); argued new-map features were overhyped because xray would strip emeralds week one.",
+  "faction": "Amaranth → The Management (owner)",
+  "real_life": ["Age 17, turns 18 'in a couple weeks' at Feb 9 mod app (p1051)", "Canada (profile location; timezone never pinned)", "School kept him busy during exam stretches (p971, p4519)"],
+  "reputation": "Well-liked staff-intellectual; trusted enough that Hubert/Nodus IRC scandal saw people defend his honesty first ('I don't believe serin1 would lie' - he said of others too). Feud-light; sparred with Textus over duping, with NikeCleats flirt-jokes ('I heard you have a crush on me, Nike').",
+  "notable_quote": {"text": "MCMMO as it is on swaggercraft is extremely unbalanced in a way that isn't fun at all for casual players.", "post_id": 4518},
+  "activity": "2012-01-30 to 2012-06-07; Official (9), General (13), SwaggerCraft General (11)",
+  "confidence": "high"
+ },
+ {
+  "username": "serin1",
+  "role": "player / policy gadfly / would-be mod",
+  "summary": "An adult (the only confirmed grown-up besides Mash/Laser-era staff: 'using the internet since the early 90's', accused of being ~27 and having a real job) who arrived May 2012 and immediately became the forum's professional dissenter: dumped 20MB of Nodus IRC join-logs proving half the server used hacked clients (t652), ran the Map Reset Poll that forced the inventory-carryover debate, drafted a formal standard-punishment proposal ('taking some of the discretion out of mods/owner's hands', p6300) and got shut down by Mash, who admitted staff 'wouldn't give up power'.",
+  "personality": "Patient, pedantic, quietly devastating: corrects grammar with XKCD references, chronicles his own necropost guilt with absurdist elephant-and-spider saga posts, and closes arguments by conceding gracefully ('It's obvious to me that arguing with you is useless... The entire Idea is dead', p6329).",
+  "positions": "Wanted inventory/money wiped at reset to kill dupe wealth (his poll thread); pro water/lava placement in enemy land for raiding viability; against donor logblock (it 'makes raiding people suck'); argued rules were multiplying into noob-hostility (p5323 quote analysis); demanded punishment standardization and mod accountability; insisted admins should play un-opped among players.",
+  "faction": "solo/obsidian-box base",
+  "real_life": ["Adult - 'I actually (i hope so) have a real job' per Niner's attack he didn't deny (p4824)", "Uses mIRC, knows IRC hostname lookup, filed Google Docs zips - technical professional habits", "Old enough to remember early-90s internet usage (contested age ~27, p4812 context)"],
+  "reputation": "Polarizing 'grammar cop' and truth-teller: kids called him pedophile/boomer; Textus dueled him over duping quotes; samsizzle and rocketeer engaged him seriously. Staff listened to his data (his Nodus logs moved the hack debate) but rejected his governance reforms.",
+  "notable_quote": {"text": "My entire idea hinged on the fact that you and laser would be willing to give up some power and standardize some rules. It's completely obvious to me that you're completely unwilling to do either..", "post_id": 6329},
+  "activity": "2012-05-17 to 2012-08-04; SwaggerCraft General (25), Feedback (8), Report Hacker (7)",
+  "confidence": "high"
+ }
+]

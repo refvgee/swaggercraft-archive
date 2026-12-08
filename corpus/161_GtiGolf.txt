@@ -1,0 +1,12 @@
+USERNAME: GtiGolf
+aliases: ["GtiGolf"]
+join_date: 2012-04-28 | location: None | member_count_at_last_scrape: 5
+posts: 2 in 2 topics | started 0 topics | first: 2012-05-19T21:27:00 | last: 2012-05-20T17:48:00
+forums: Report Hacker(1), SwaggerCraft General(1)
+============================================================
+
+== topic 669 'RESOLVED' in Report Hacker ==
+[p3851|t669|2012-05-19T21:27:00] If people are wanting bans for what people say in chat its never going to work. I have a way to fix it once and for all /ignore (playername) kk fixed now. Nike can be unbanned
+
+== topic 670 'Is the server down????' in SwaggerCraft General ==
+[p3888|t670|2012-05-20T17:48:00] why would it be nike?

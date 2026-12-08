@@ -1,0 +1,15 @@
+USERNAME: Raethaer
+aliases: ["Raethaer"]
+join_date: 2012-05-05 | location: None | member_count_at_last_scrape: 15
+posts: 3 in 3 topics | started 3 topics | first: 2012-05-07T20:14:00 | last: 2012-07-31T16:34:00
+forums: Feedback(1), SwaggerCraft General(1), Report Hacker(1)
+============================================================
+
+== topic 621 'Spawn Hopping fixed?' in Feedback ==
+[p3561|t621|2012-05-07T20:14:00] The new pvp wall you put up i nwest gate is great, but could you put one regular block between the soul sand and water, because i have lost multiple diamond armor sets due to getting stuck on the edge of soul sand and water and being unable to move. Thanks for your consideration,
+
+== topic 1101 'Unarmed nerf?' in SwaggerCraft General ==
+[p6120|t1101|2012-07-30T16:34:00] I've been pvping lately against people with 750+ unarmed, and i would lose my sword every other hit, while their auto attacks did over four hearts per hit in full diamond armor. Could you capp it off at some point? Or just get rid of the huge disarming chance.
+
+== topic 1112 'Wtf banned?' in Report Hacker ==
+[p6178|t1112|2012-07-31T16:34:00] I got banned for a bot, while i wasn't even typing? Can i get unbanned?

@@ -1,0 +1,13 @@
+USERNAME: Gary_8usey
+aliases: ["Gary_8usey"]
+join_date: 2012-07-12 | location: None | member_count_at_last_scrape: 3
+posts: 3 in 2 topics | started 2 topics | first: 2012-07-12T14:47:00 | last: 2012-07-13T16:01:00
+forums: SwaggerCraft General(2), Report Hacker(1)
+============================================================
+
+== topic 918 'Donation Question' in SwaggerCraft General ==
+[p5404|t918|2012-07-12T14:47:00] Team,\n\nI donated $60 and never received my items. I also was tagged as "Gold" even tough I donated $60. The only option I saw was a $50 donation so I donated $50 and + a ten dollar package which was gold = $60\n\nI wanted to bring this to your attention. It could have easily been looked over.\n\nThanks,\n\nGary_8usey
+[p5423|t918|2012-07-13T16:01:00] I donated $60 for the first time I donated. I should have bypassed gold.
+
+== topic 924 'ZombieMonkXD' in Report Hacker ==
+[p5424|t924|2012-07-13T16:01:00] ZombieMonkXD is hacking. He is no clipping around the map and took all of the diamond armor, blocks, etc on me.

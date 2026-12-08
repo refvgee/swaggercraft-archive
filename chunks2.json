@@ -1,0 +1,397 @@
+[
+  {
+    "chunk": 0,
+    "file": "corpus/sc_00.txt",
+    "users": [
+      "Guest"
+    ],
+    "expect": 1,
+    "posts": 239
+  },
+  {
+    "chunk": 1,
+    "file": "corpus/sc_01.txt",
+    "users": [
+      "8_B_A_L_L"
+    ],
+    "expect": 1,
+    "posts": 181
+  },
+  {
+    "chunk": 2,
+    "file": "corpus/sc_02.txt",
+    "users": [
+      "MISTERbobPLOODY"
+    ],
+    "expect": 1,
+    "posts": 175
+  },
+  {
+    "chunk": 3,
+    "file": "corpus/sc_03.txt",
+    "users": [
+      "Textus"
+    ],
+    "expect": 1,
+    "posts": 173
+  },
+  {
+    "chunk": 4,
+    "file": "corpus/sc_04.txt",
+    "users": [
+      "jokaly"
+    ],
+    "expect": 1,
+    "posts": 170
+  },
+  {
+    "chunk": 5,
+    "file": "corpus/sc_05.txt",
+    "users": [
+      "pogdoo"
+    ],
+    "expect": 1,
+    "posts": 147
+  },
+  {
+    "chunk": 6,
+    "file": "corpus/sc_06.txt",
+    "users": [
+      "lucasmetcalfe"
+    ],
+    "expect": 1,
+    "posts": 142
+  },
+  {
+    "chunk": 7,
+    "file": "corpus/sc_07.txt",
+    "users": [
+      "naruto85"
+    ],
+    "expect": 1,
+    "posts": 139
+  },
+  {
+    "chunk": 8,
+    "file": "corpus/sc_08.txt",
+    "users": [
+      "Linden"
+    ],
+    "expect": 1,
+    "posts": 138
+  },
+  {
+    "chunk": 9,
+    "file": "corpus/sc_09.txt",
+    "users": [
+      "rocketeer55"
+    ],
+    "expect": 1,
+    "posts": 137
+  },
+  {
+    "chunk": 10,
+    "file": "corpus/sc_10.txt",
+    "users": [
+      "Zootable"
+    ],
+    "expect": 1,
+    "posts": 122
+  },
+  {
+    "chunk": 11,
+    "file": "corpus/sc_11.txt",
+    "users": [
+      "Aus10IsANoob"
+    ],
+    "expect": 1,
+    "posts": 116
+  },
+  {
+    "chunk": 12,
+    "file": "corpus/sc_12.txt",
+    "users": [
+      "Niner256"
+    ],
+    "expect": 1,
+    "posts": 107
+  },
+  {
+    "chunk": 13,
+    "file": "corpus/sc_13.txt",
+    "users": [
+      "GetKnifed808"
+    ],
+    "expect": 1,
+    "posts": 98
+  },
+  {
+    "chunk": 14,
+    "file": "corpus/sc_14.txt",
+    "users": [
+      "Virtualpixels",
+      "skelly"
+    ],
+    "expect": 2,
+    "posts": 164
+  },
+  {
+    "chunk": 15,
+    "file": "corpus/sc_15.txt",
+    "users": [
+      "lolplayer365",
+      "Warren91208"
+    ],
+    "expect": 2,
+    "posts": 154
+  },
+  {
+    "chunk": 16,
+    "file": "corpus/sc_16.txt",
+    "users": [
+      "ethanroxx",
+      "Kilinkrevenge25"
+    ],
+    "expect": 2,
+    "posts": 122
+  },
+  {
+    "chunk": 17,
+    "file": "corpus/sc_17.txt",
+    "users": [
+      "hawkkiller",
+      "samsizzle"
+    ],
+    "expect": 2,
+    "posts": 120
+  },
+  {
+    "chunk": 18,
+    "file": "corpus/sc_18.txt",
+    "users": [
+      "serin1",
+      "EMG_81",
+      "ShepherdBook"
+    ],
+    "expect": 3,
+    "posts": 170
+  },
+  {
+    "chunk": 19,
+    "file": "corpus/sc_19.txt",
+    "users": [
+      "~Princess Cadance",
+      "B1GBADW0IF",
+      "Joah100"
+    ],
+    "expect": 3,
+    "posts": 153
+  },
+  {
+    "chunk": 20,
+    "file": "corpus/sc_20.txt",
+    "users": [
+      "Joshua9911222",
+      "sl4yer_kid",
+      "ttomss",
+      "Toxicity33"
+    ],
+    "expect": 4,
+    "posts": 158
+  },
+  {
+    "chunk": 21,
+    "file": "corpus/sc_21.txt",
+    "users": [
+      "adamg355",
+      "redgeorge4",
+      "UNDEADbladeMC",
+      "awesomesauce2222",
+      "Biionic"
+    ],
+    "expect": 5,
+    "posts": 166
+  },
+  {
+    "chunk": 22,
+    "file": "corpus/sc_22.txt",
+    "users": [
+      "tactical_k",
+      "TheAce",
+      "crazyguys56",
+      "koolwrench",
+      "Dro",
+      "Moosause",
+      "Gam3rnathan",
+      "goldenp200",
+      "xxxmarine79",
+      "King_Of_King",
+      "PvP_Beast"
+    ],
+    "expect": 11,
+    "posts": 164
+  },
+  {
+    "chunk": 23,
+    "file": "corpus/sc_23.txt",
+    "users": [
+      "codydragon",
+      "huntfirerun08",
+      "kilinkrevenge925",
+      "luckystars123",
+      "zZPoRk",
+      "Fupid",
+      "LILOREB",
+      "mortomax",
+      "SLUTxMUFFIN",
+      "TiiMoTHYx",
+      "wjr5",
+      "Boats4lyfe",
+      "NikeCleats.",
+      "flame_burger",
+      "I3lackminer",
+      "MrMajorMuffins"
+    ],
+    "expect": 16,
+    "posts": 166
+  },
+  {
+    "chunk": 24,
+    "file": "corpus/sc_24.txt",
+    "users": [
+      "RyanSayer",
+      "Seventhspiker",
+      "ThyLeader",
+      "mrbond404",
+      "10dog102",
+      "Uaint",
+      "gemhunter76",
+      "holtcraft",
+      "jakef98",
+      "keir_mcnulty123",
+      "krackerjack",
+      "lexty678",
+      "made_in_a_minute",
+      "oib5",
+      "ookachaka",
+      "penguinleg",
+      "voluntaryrev",
+      "xxxdeath",
+      "zxkool_cutzxz",
+      "-Dutch-LBP-",
+      "1thebeast",
+      "3williy",
+      "Asteryx21",
+      "BananaSmasher9",
+      "D-Mac",
+      "Dougernator",
+      "Ducibooi",
+      "FakeAccount",
+      "GamingJew",
+      "Goldslayday",
+      "HardenedPotatoe",
+      "IVIeTo",
+      "ImKyros",
+      "Iseehoesss",
+      "Itsyuka",
+      "JWS5221",
+      "Jadarius",
+      "Jop2000",
+      "KMiner",
+      "Kampert"
+    ],
+    "expect": 40,
+    "posts": 93
+  },
+  {
+    "chunk": 25,
+    "file": "corpus/sc_25.txt",
+    "users": [
+      "Kolgork",
+      "Kyle_the_mickan",
+      "LIL_SIDDI",
+      "MINERJOE",
+      "MUZCRAT4thewin",
+      "Matsuzen",
+      "MeltedHD",
+      "Nathan209",
+      "PROfessor_eric",
+      "PenguiN_x",
+      "Penornor",
+      "Pipe_96",
+      "Queen Blood",
+      "Rising",
+      "Robin",
+      "Rye",
+      "Sonic456",
+      "TynanBaker",
+      "UnstableKOTOR",
+      "XXXwanerbrosXXX",
+      "Zinc",
+      "Zuar",
+      "ZzahmetZz1",
+      "acc_name1",
+      "bendizzels",
+      "bg387",
+      "braxfactor12",
+      "caseyszilagyi",
+      "charlie.mckee2",
+      "cjhind12345",
+      "coolace18",
+      "demon123123",
+      "dogfreak594",
+      "fallenwolvezz",
+      "guest1234",
+      "halo3noab",
+      "hawkky",
+      "hobbster54",
+      "jacko1123",
+      "jjd1198"
+    ],
+    "expect": 40,
+    "posts": 40
+  },
+  {
+    "chunk": 26,
+    "file": "corpus/sc_26.txt",
+    "users": [
+      "jonahfox2",
+      "kespakin",
+      "kmoreno",
+      "lansing",
+      "link491",
+      "louiered1",
+      "magnuset5",
+      "majye12",
+      "matt98770",
+      "milo1027",
+      "mkiplm",
+      "mvikoren",
+      "nathan123",
+      "nick952",
+      "no one",
+      "noller1234",
+      "paintball2321",
+      "rnemet",
+      "roboflash",
+      "solly9876",
+      "storm1230",
+      "syndicate680",
+      "theepicbeast33",
+      "thunderx4",
+      "tntommygun",
+      "vengeu2",
+      "vercyv",
+      "williac5",
+      "xAwsomedavex",
+      "xFusionFox",
+      "xXpixelxjamesXx",
+      "xxSniper234",
+      "xx_mojang_xx",
+      "xxjmodxx.... i was banned",
+      "zeebyboy"
+    ],
+    "expect": 35,
+    "posts": 35
+  }
+]

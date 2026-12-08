@@ -1,0 +1,35 @@
+USERNAME: LILOREB
+aliases: ["LILOREB"]
+join_date: 2012-02-15 | location: None | member_count_at_last_scrape: 13
+posts: 11 in 8 topics | started 0 topics | first: 2012-02-15T04:50:00 | last: 2012-04-29T19:20:00
+forums: Feedback(4), Official(2), Seeking a Faction(2), Report Hacker(1), Creations(1), General(1)
+============================================================
+
+== topic 66 'Plugin Suggestions' in Feedback ==
+[p1346|t66|2012-02-15T04:50:00] I would love an anti x-ray and I would also love the pipes mod for collecting my loot but it is just a suggestion . Also if you could please change the factions mod back to lowering power by 1 a day then it would be great that way I can start claiming some of these people that haven't played in months. Also would love a server wipe for biome but apparently that is already decided\n\nThe anti x-ray I propose is used on massivecraft. (Where factions came from I think) This is a link to the bukkit plugin.\n\nThe pipes are part of buildcraft. You can download them seperately but I know that this is not getting anywhere.\n\nAll in all it is an awesome server. These are just minor tweaks.
+[p1347|t66|2012-02-15T04:51:00] Can't post links apparently... Wait 7  days?
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p1503|t13|2012-02-20T14:18:00] I am totally for the regen. Would love to see an anti x-ray mod on the restart too. That would be an awesome time to implement the really big things. Also great idea on the virtual chest thing. Can't wait to build a bigger spawn trap . And like pog, I would like to figure out how many chests we get to use.
+
+== topic 66 'Plugin Suggestions' in Feedback ==
+[p1506|t66|2012-02-20T17:27:00] So the first one is a basic anti lag system that I see alot of big servers using.\nThe second one is a great and easy way to stop x ray\nI know that x ray is not allowed but I don't think we have a way to stop it and it seems like somepeople have an advantage over me and can see certain traps
+[p1735|t66|2012-02-27T02:41:00] Okay I can finally post links. Laser these are two great plugins that you need to add. The first is the anti x-ray that I have mentioned earlier in my posts here. http://dev.bukkit.org/server-mods/ore-client-obfuscation/\n\nThe second is really just a big saver on server cpu and even though you are upgrading this might still help it is called nolagg.\nhttp://dev.bukkit.org/server-mods/nolagg/\n\nPlease take the time to check them out before we wipe for the new server because it would be nice to have a truly even playing field.
+
+== topic 387 "OKAY YALL READ THIS. 4/13/2012 - I'VE SWITCHED FROM ANTICHEAT TO NOCHEAT+" in Seeking a Faction ==
+[p2530|t387|2012-04-02T16:47:00] Thx for the update
+
+== topic 419 'DELETE ME' in Report Hacker ==
+[p2752|t419|2012-04-08T21:06:00] Was this about me muting deci when they came into my channel screaming?
+
+== topic 424 'CORRUPTED MODS' in Creations ==
+[p2761|t424|2012-04-09T16:29:00] Badass
+
+== topic 422 'DA HELL!' in General ==
+[p2770|t422|2012-04-10T10:03:00] Seems butthurt
+
+== topic 427 'Seeking a faction please invite!' in Seeking a Faction ==
+[p2774|t427|2012-04-10T23:46:00] Hey man,\nYou sound like a great guy. Got a mic? Send me a pm ingame when you are on.
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p3421|t578|2012-04-29T19:20:00] If I am replaced by anyone from deci then I will be very sad.

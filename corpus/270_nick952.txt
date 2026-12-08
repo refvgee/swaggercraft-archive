@@ -1,0 +1,9 @@
+USERNAME: nick952
+aliases: ["nick952"]
+join_date: 2012-05-07 | location: None | member_count_at_last_scrape: 5
+posts: 1 in 1 topics | started 1 topics | first: 2012-05-07T18:47:00 | last: 2012-05-07T18:47:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 620 'hawkkiller caught hacking' in Report Hacker ==
+[p3558|t620|2012-05-07T18:47:00] hacks into my base multiple times

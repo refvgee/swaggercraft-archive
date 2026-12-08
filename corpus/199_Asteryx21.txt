@@ -1,0 +1,9 @@
+USERNAME: Asteryx21
+aliases: ["Asteryx21"]
+join_date: 2012-08-24 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 0 topics | first: 2012-08-31T16:10:00 | last: 2012-08-31T16:10:00
+forums: General(1)
+============================================================
+
+== topic 1332 'Next Map Wipe' in General ==
+[p7871|t1332|2012-08-31T16:10:00] Hello me and DarKillers [ my faction ] woud like to ask you IF it's possible at the new update to wipe everything but not bases . It was hard for us to make it .\nWe are kinda new to this server so we don't know if that's possible .

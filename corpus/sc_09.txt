@@ -1,0 +1,358 @@
+USERNAME: rocketeer55
+aliases: ["rocketeer55"]
+join_date: 2012-03-18 | location: None | member_count_at_last_scrape: 343
+posts: 137 in 79 topics | started 4 topics | first: 2012-04-29T18:16:00 | last: 2012-09-09T02:35:00
+forums: General(42), Report Hacker(36), SwaggerCraft General(32), Feedback(13), Official(6), Ask a Staff Member(4), Creations(3), Faction Recruiting(1)
+============================================================
+
+== topic 594 'Graysonreichelt Hacking' in Report Hacker ==
+[p3418|t594|2012-04-29T18:16:00] Yep, pretty obvious : https://youtu.be/GPtF9pY4H_k
+
+== topic 608 'Ban Linden11b' in Report Hacker ==
+[p3604|t608|2012-05-09T20:54:00] Exactly.
+
+== topic 629 'Two -step togglers...' in Report Hacker ==
+[p3605|t629|2012-05-09T21:00:00] Here's one\n\nAnd here's another\n\nBoth are obviously using step hacks - Hacks that let you go up steps without jumping. Please ban.\n-Rocket
+
+== topic 654 'Linden hacking' in Report Hacker ==
+[p3755|t654|2012-05-19T04:03:00] Sorry, I don't believe I gave you permission to use my video. Please take this down, as it shows NOTHING, and I want no negative publicity.
+
+== topic 659 'New Rule Favors Linden.' in General ==
+[p3862|t659|2012-05-19T22:15:00] Actually, this rule favors anyone who is bullied, so I don't see how this is a bad thing. If you don't want it to favor Linden, don't be such a dick to him.\n-Common Sense.
+
+== topic 654 'Linden hacking' in Report Hacker ==
+[p3864|t654|2012-05-19T22:18:00] o_O @ThyLeader, Spout has auto crouch and auto sprint toggles... left control and right control, build in. Spout is recommended to use, too... @NotGettingYourPoint
+
+== topic 659 'New Rule Favors Linden.' in General ==
+[p3900|t659|2012-05-20T19:17:00] 8_B_A_L_L wrote:		rocketeer55 wrote:	Actually, this rule favors anyone who is bullied, so I don't see how this is a bad thing. If you don't want it to favor Linden, don't be such a dick to him.\n-Common Sense.		I feel you have conjured up your own Çommon Sense'		That's probably because you have none.
+[p3911|t659|2012-05-20T21:14:00] So you're saying it makes sense to bully someone, and not expect something bad in return?
+
+== topic 786 'Map Reset Poll' in SwaggerCraft General ==
+[p4582|t786|2012-06-07T23:20:00] I'm not really seeing any unfairness in here... If we get the stuff legitly, then why would it matter if we can bring it to the new map? Everyone has the same amount of space; if your faction has less players, that's your fault, not lasers fault. And I can kinda see how using alts would be unfair, but they're so easy to get -_-
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p4654|t578|2012-06-11T03:26:00] Minecraft name: rocketeer55 (~Rocket)\n\nAge: 15\n\nCountry and timezone: USA, Ca (Pacific)\n\nHow long have you been playing Minecraft?: About a year\n\nHow long have you been playing on SwaggerCraft?: Since around a month before the last map wipe.\n\n]b]How often do you play on weekdays?:[/b] Since it's now summer, EVERY SINGLE FREAKING DAY\n\nHow often do you play on weekends?: Same^\n\nDo you have any experience reading NoCheat violations?: Yep, I have experience with nocheat plugins, as I run one on my own server.\n\nDo you have any mod/admin experience on another server?: Yep, I run my own server (of about 5 or so people, BUT IT COUNTS, K?).\n\nAre you a donor? If so, what rank?: Yes, I am the first [Epic]\n\nDoes your computer have the capability to record video of bans?: Yes, I record whenever I see anything even remotely suspicious, and I also livestream sometimes too\n\nCan you be reliably contacted through email, Twitter, and/or Skype?: All of the three, I check them many times a day (and even more if I'm a mod).\n\nWhy do you think you will be a good mod?: Well, I hate hackers. It just annoys me SO much that they think they have the right to have a completely unfair advantage. Even though this might make it seem that I'd get ban-happy, I won't ban without concrete evidence, especially if they're a donator. I run my own Minecraft server, with bukkit, and mcmmo and nocheat etc, so I know how to check violations, and which violations are something to ban for. I love this server to bits, and I honestly don't have much else to do over the summer, so this will give me something that I can put a little extra effort into, and hopefully benefit the server.\n- Rocket
+[p4699|t578|2012-06-12T23:59:00] I meant I wasn't the 2nd class Epic - $60+, but the first class Epic - $50
+
+== topic 806 'Grinders' in General ==
+[p4700|t806|2012-06-13T00:03:00] Yea I only get lag when there are 150+Blaze in there, and that's VERY rare because we always have someone checking in on it every few minutes. And I only lag when i get on that floor, and when there are only 150+ as already stated. I get more lag at westgate than near our base.
+[p4719|t806|2012-06-13T14:38:00] Yep. The magma spawner drowns all of them, so no lag is caused by that one. And it's so high up, if you're down at ground level, the magma entities do NOT load for any players, therefore not causing any lag. I'm pretty sure the same goes for the blaze, but I'm not quite sure.
+[p4748|t806|2012-06-14T19:37:00] Zootable wrote:	When karnage used toe ally to evolve linden11b showed me a massive grinder that was in the making, and did use finish that one?		It never quite worked, because it was above 128, so we blew it up.
+
+== topic 786 'Map Reset Poll' in SwaggerCraft General ==
+[p4777|t786|2012-06-16T00:25:00] I'd etiher want to keep everything (except the map, of course) or wipe everything. Even mcmmo. I know a lot of people got a lot of levels when that mcmmo glitch happened... But yet this past month Evolve has been working it's butts off mining obsidian and grinding levels. It sure would be fun though to go diamond mining again
+
+== topic 806 'Grinders' in General ==
+[p4782|t806|2012-06-16T03:41:00] *Not advertising* www.twitch.tv/evolveplays - Haven't been streaming lately, but I might sooner
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p4893|t770|2012-06-22T06:55:00] Also, I think axes is a bit op... But personally, I like it that way. When you have extremely high axes like EMG, your armor is killed in under 15 hits. But next map, when enchanting will be tons easier, I guess this won't really be a problem.\nNow about archery. I understand these people put very hard effort into getting their level that high, but the damage their arrows do is TOO DAMN HIGH. Honestly, you need projectile protection IV armor to even stand a chance against these guys, and with them dazing you every 3 seconds, there's not much you can do either. I think it should be capped at 500 and the levels moved into another combat skill that's under 500, and if none are under 500, move it to non-combat skills.
+[p4908|t770|2012-06-22T19:08:00] Glad I modeled my mob grinder on my server before hand. Oh god this thing is gonna level us like crazy. My unarmed will be high in no time
+
+== topic 849 'Possible duping by Childflayer' in Report Hacker ==
+[p4979|t849|2012-06-24T18:13:00] This is obviously the best way to use your cobblestone.
+
+== topic 848 'Harry and Blood hacking' in Report Hacker ==
+[p4980|t848|2012-06-24T18:15:00] NEAR combat as in you're about to be hit in 3 seconds but haven't been hit yet. Ex: Running into the warzone to grab someone's loot. Someone starts chasing after you, your armor gets auto-equipped, then you kill them.\n^Not allowed.
+[p4981|t848|2012-06-24T18:20:00] I DO see some step toggling by harry, but if you're really going to argue about this whole "noslowdown" thing, 1st. It sure as hell looks like Zeeby did the same thing at about :37. Yes, I know he's hit with a sword. I'm just saying that this is the reason why your argument is invalid.
+
+== topic 856 'Mr_Hornbaek! (Aimbotta)' in Report Hacker ==
+[p5001|t856|2012-06-25T16:37:00] Hard to tell from your low fps in the video, but it does look suspicious. It's hard to ban aimbotters, even with video proof. :/
+
+== topic 848 'Harry and Blood hacking' in Report Hacker ==
+[p5002|t848|2012-06-25T16:39:00] lucasmetcalfe wrote:	You guys are dumb as. Harry was using the sprint under water glitch.		LOL Sprinting in water doesn't give you that much of a speed boost. Try it.
+
+== topic 770 'mcMMO feedback.' in Official ==
+[p5030|t770|2012-06-27T06:57:00] pogdoo wrote:	You can't put conditions on the stats level that it's being moved to... With your example someone could have 499 and 1000 archery when it's the swapped they would have 500 levels that would put them at 999... It either goes to A combat stat with no conditions or it doesn't at all. And in my opinion anyone who has worked for a combat stat doesn't deserve it to be forced onto gathering...		What I meant was their extra archery levels will fill up their other combat skills up to 500, them move to non combat skills. The only downside is that  this will  be hard for laser, as it is a lot of work (either editing a bunch of files or  typing a lot over commands).\n(Sorry for typos, I'm in my phone)
+
+== topic 806 'Grinders' in General ==
+[p5099|t806|2012-07-01T21:08:00] Fire_unknown wrote:	Well it might no be your grinder but something makes me lag and i thinks its EMG's old grinder		EMG's old grinder doesn't spawn mobs anymore, and we rarely use our blaze spawner. so its obviously not Evolve's fault.
+
+== topic 880 '1.3 pushed back to August 1st. Do you want the map reset now? Or wait for 1.3?' in Official ==
+[p5160|t880|2012-07-03T21:43:00] Honestly, I'm fine with either. The things 1.3 introduces (world-gerneration wise) aren't the most important things ever. Like the jungle dungeons and desert buildings, those will all be griefed and destroyed within the first week. Emeralds are just about pointless, find an npc, trade like 18 raw chicken, and you have an emerald. People would just xray out all the emeralds in the map anyways. Jungle trees with the whole cocoa bean thing won't be there. However, just grow a jungle tree in 1.3 and the cocoa plant things will grow on there as well.\nI'm fine either way, although I don't have anything to do on swagger except go around punching people with my fist until the map wipes.
+
+== topic 881 'Faction members being capped?' in General ==
+[p5161|t881|2012-07-03T21:46:00] MY OPINION TIME\nI think the cap should be raised to 20\nAlso players' max power should be raised to about 15, to make up for total power lost from less members.
+
+== topic 748 'July 1' in General ==
+[p5162|t748|2012-07-03T21:47:00] Fire_unknown wrote:		kyle8800 wrote:		LaserLag wrote:	Before the reset I strongly suggest that you log out in spawn. If not, you risk spawning in a lava pool or mountain on the new map.\nor log out at your base wich is far from spawn and not waste time walking\n\nBut i might die like last time		If you're at spawn, which has the same Y coordinate, how would you die? Exactly, there's no way you could. #logic
+
+== topic 688 'Mods' in General ==
+[p5163|t688|2012-07-03T21:49:00] 9 in what timezone? 9 in Australia is a lot different than 9 on the West Coast.
+
+== topic 881 'Faction members being capped?' in General ==
+[p5217|t881|2012-07-05T04:19:00] ShaunDepro wrote:	Just logging in wouldn't show someone is active on the server, maybe make it so you don't get up power by 'afking', so not by time, but by doing other things such as pvping for example, there could still be a very small time (like 1+ power every 1 hour), but getting up power shouldn't be an afk chore.		I don't believe you can do this with factions... It sure would be nice, though.
+
+== topic 928 'Hmmmmmmmm' in General ==
+[p5445|t928|2012-07-14T20:44:00] Niner256 wrote:		lucasmetcalfe wrote:	Why is everyone's names so big		He forgot that pressing the disable nodus button doesn't stop name seeing through walls.		I don't know about you, but I can see names through walls.
+
+== topic 946 'MrAddictiveGamer FF and Aimbot' in Report Hacker ==
+[p5516|t946|2012-07-17T00:45:00] Already banned.
+
+== topic 944 'RE: Question on auto equipping' in Report Hacker ==
+[p5517|t944|2012-07-17T00:46:00] Auto Equipping armor* is not allowed. I'm not sure about weapons (a weapon breaks and a new one fills its space).
+
+== topic 945 'VirtualPixels' in SwaggerCraft General ==
+[p5518|t945|2012-07-17T00:47:00] He's very VERY good at posting evidence for anything he does. Seems fair, and sees more stuff than I do
+
+== topic 928 'Hmmmmmmmm' in General ==
+[p5519|t928|2012-07-17T00:49:00] When you run your settings in fast mode, don't names always show white? (Not sure, thought I read that somewhere.)
+[p5557|t928|2012-07-18T04:15:00] Don't know if you remember, but I've banned Linden for a day for violations you aren't even supposed to ban for (waterwalking). Favoritism is *obviously* in play, here.
+
+== topic 969 'My creations.' in Creations ==
+[p5587|t969|2012-07-18T22:24:00] It's... So... BEAUTIFULL.
+
+== topic 972 'Doucette54 Hacking.' in Report Hacker ==
+[p5625|t972|2012-07-19T18:56:00] Banned
+
+== topic 969 'My creations.' in Creations ==
+[p5635|t969|2012-07-20T01:03:00] Niner256 wrote:	Ohhh, don't worry you guys. His base is fully incased in obby and somewhat unglitchable. So i don't think this will be blown up anytime soon.		That's funny, I thought the same thing about our base.
+
+== topic 928 'Hmmmmmmmm' in General ==
+[p5636|t928|2012-07-20T01:25:00] Niner256 wrote:	On a final note, Evolve will never be raided.		Right... Unless someone hacks into a mod's account in the faction.
+
+== topic 977 "Evolve's base drama stuffs.." in General ==
+[p5663|t977|2012-07-20T14:14:00] laser is installing a plugin that only allows someone to log in from the ip they allow. This way no one else can get on your account unless they're on your computer. and you dont have to worry about remembering any passsords. im not sure if he'll just make this avaliable for staff, or if everyone has this option.
+[p5667|t977|2012-07-20T14:34:00] Mash_Tactics wrote:	I think a much easier, less complicated solution would be to not hand out your minecraft log-in information.\n\nTo anyone.\n\nNo matter how much you trust them.\n\nEver.		That doesn't help when someone is using one of those clients that can steal anyones password (yes, they exist).
+
+== topic 989 'members of the faction "Lava" hacking' in Report Hacker ==
+[p5706|t989|2012-07-21T16:02:00] ... That's not what unpushable is. He is up against a corner, and you are holding shift, which means you can't get up close to them. Try it with anyone. Unpushable doesn't make it so you can't get near them - It's not a forcefield. That's impossible to do. When someone is in a corner, you can't push them anyways. No hacks here.
+
+== topic 1001 'Sharpkill573 hacking with aimbot.' in Report Hacker ==
+[p5728|t1001|2012-07-21T21:48:00] I banned him before you posted this xD
+
+== topic 1003 'textus using speed hacks.' in Report Hacker ==
+[p5732|t1003|2012-07-21T23:01:00] Since you're lagging in the video, and it looks like your settings are turned down, I'm assuming he has a speed potion on, but the effect isn't showing.
+[p5740|t1003|2012-07-22T06:25:00] with a speed ii he would. ant it looks like he has an empty  bottle in  his hand.
+
+== topic 965 'UNBAN BEVERWOLF PLEASE' in General ==
+[p5760|t965|2012-07-22T16:15:00] xxjmodxx.... i was banned wrote:	MASh..................................u are the biggest retard ive ever seen...........he was usin derp...........WtF is yo problemo...........U know i was banned with beverwolf,,,i was usin derp too.......but i dont want to be unbanned cuz all the admins are fat queers....................TRUE STORY.....		You understand that Derp is HACK, right? And hacks mean you're using a hacked client... which is against the rules. Instead of insulting people and making yourself look like a dumbfuck, read the rules.
+
+== topic 1012 'SwaggerCraft Playlist' in General ==
+[p5762|t1012|2012-07-22T16:24:00] Favorite Electro House -\n\nThis song always reminds me of Nike... [Dubstep]\n\nIdk, I just like this song [Dubstep]\n\nThis song is calming, and awesome. [Chillstep?]\n\nThat's all I feel like posting for now... More to come
+
+== topic 1019 'Dragok Video' in SwaggerCraft General ==
+[p5775|t1019|2012-07-23T04:47:00] I know, it was a really stupid ban. I hope he gets unbanned soon.
+
+== topic 961 'Mobs' in General ==
+[p5795|t961|2012-07-23T19:02:00] The server isn't lagging anymore.
+[p5802|t961|2012-07-23T20:43:00] Because a majority of the caves aren't lit yet, causing more mobs.
+[p5816|t961|2012-07-24T19:05:00] This server doesn't have logblock? (At least I don't think so)
+
+== topic 1052 'Temp Banned?' in SwaggerCraft General ==
+[p5935|t1052|2012-07-27T16:57:00] Textus wrote:		TrevIzSick wrote:	He called me a Porch Monkey :'(\nBecause you were being a lazy mod.  		By what, not banning you earlier? xD
+
+== topic 1034 'Server is almost dead' in Feedback ==
+[p5936|t1034|2012-07-27T17:07:00] Mash_Tactics wrote:	People paid real money for a lot of their items. We can't just take that away.		Wait... wait... I thought people were donating to the server, not buying items? I thought the items were more of a... gift. I'm pretty sure that if you were actually buying these items, there would be some legal issues, like tax, etc.
+
+== topic 1059 'I_Fuck_coconuts hacking crazy speedhacks' in Report Hacker ==
+[p5938|t1059|2012-07-27T17:15:00] Banned
+
+== topic 1034 'Server is almost dead' in Feedback ==
+[p5943|t1034|2012-07-27T17:57:00] :/ Idk, I know Evolve wouldn't care too much, because we actually work hard, and could get everything back, and have fun doing it. I really want to start fresh again, I haven't experienced the beginning of minecraft for a long, long time. With all the duped items everywhere, and corruption in factions, I feel it would be a great time to start over. And sure, if you donated for items, you might feel a little sad that they're gone. But think about it, if the server were to lose just about all of it's population, and you're left their with your donated items, all alone, that's not much fun. You donate knowing that eventually, either you won't care about those items anymore, or you'll lose them somehow - getting raided, falling in lava, losing interest in the server, some horrible map-losing incident, etc. It says it right there on the donation page - "If you think you will regret donating, then please do not donate!"\nI'm all for a clean map. I'm pretty sure the rest of Evolve is with me on this. Maybe not this soon, I'd prefer it to be a bit later, so we can finish our base, and have a bit of fun with this map.
+
+== topic 1078 'Linden11b sprint hacking' in Report Hacker ==
+[p6026|t1078|2012-07-28T22:56:00] Step 1). Look at the date of this video\nStep 2). Realize when the "No sprint toggle" rule was put into affect.\nStep 3). Understand you're wrong.
+
+== topic 1077 'niknaxx not hacking' in Report Hacker ==
+[p6027|t1077|2012-07-28T22:57:00] ... I don't understand what this proves.
+
+== topic 1063 'Hacker Report for TheToySoldier415' in Report Hacker ==
+[p6029|t1063|2012-07-28T22:58:00] It can certainly be used against him later, but it's not bannable alone
+
+== topic 1079 'Reply to rocketeer' in Report Hacker ==
+[p6031|t1079|2012-07-28T23:00:00] Step 1). Realize the whole thing was sarcasm\nStep 2). Realize this, too, is sarcasm\nStep 3). Understand that I like sarcasm\nStep 4). Calmly take a nap\nStep 5). Don't make another reply
+
+== topic 1077 'niknaxx not hacking' in Report Hacker ==
+[p6033|t1077|2012-07-28T23:02:00] He does often have many fight.reach violations, though. So this video might not have necessarily been ALL lag.
+
+== topic 1101 'Unarmed nerf?' in SwaggerCraft General ==
+[p6131|t1101|2012-07-30T17:20:00] Nerf means to like cap it, and lower it. I don't mind the disarming, because you can prevent it. But it still think the amount of damage someone with a high unarmed level does is too high. Killing someone without armor in 2 hits is a bit absurd, don't you think? Especially because in normal minecraft it would take 20 hits (half a heart per hit). I guess once 1.3 comes out and enchanting is like 5x easier, it won't be too much of a problem.
+
+== topic 1100 'The end' in General ==
+[p6133|t1100|2012-07-30T17:23:00] I'm pretty sure most of the dupimg glitches (well, almost all of the glitches) relating to the nether/end portals are fixed... I'll do some research and talk to laser about it. I think the end would be awesome. (Considering I've never been there on his server).
+
+== topic 1101 'Unarmed nerf?' in SwaggerCraft General ==
+[p6134|t1101|2012-07-30T17:26:00] Say there's a new player to this server, and he's running through the warzone to go start up a base. Some on with high unarmed comes up and kills them in 2 hits with their fist. That person would probably rage quit the server. (Well, I probably would've)
+
+== topic 1103 'Mcmmo' in General ==
+[p6172|t1103|2012-07-31T15:10:00] I don't quite see how afk'ing at a grinder is hard work...
+
+== topic 1034 'Server is almost dead' in Feedback ==
+[p6173|t1034|2012-07-31T15:15:00] dragok_tom wrote:		Niner256 wrote:		dragok_tom wrote:	and also serin most of the time i dont have time to check over the the things i type and also this is about the server not about you i was replying to you and i do help out noobs that join the server i only talk to people in a bad way if i dont like them and your on about people being polite and things like that why dont you put that in to practise instead of haveing a go at people for bad grammer people like you are part of the reason that noobs dont join the server because you take the piss out of people rarther then help them i have experanced that from you first hand. 		Nono. Most of the time if they mix up Your and You're, then you become instant enemies with him.\nand niner how would you know that i dont even see you on the server that much i don't think your in any position to tell me what i do		Holy shit... learn English please.... I literally had to read this through 5 times to figure out what it meant, and I'm still not quite sure. This is a forum, not a text message.
+
+== topic 1103 'Mcmmo' in General ==
+[p6180|t1103|2012-07-31T16:50:00] You can always just put up a little bukkit server and connect to it with localhost as the IP
+
+== topic 1118 "It's all skelly's fault." in SwaggerCraft General ==
+[p6194|t1118|2012-07-31T21:31:00|edited:rocketeer55 x1] Blame skelly.
+[p6197|t1118|2012-07-31T21:36:00] IT'S SKELLY'S FAULT.
+
+== topic 1141 'Minecraft Account Hacking' in General ==
+[p6279|t1141|2012-08-03T01:46:00] Who knows, I could've given niner a key logger when I gave him my .minecraft folder.
+
+== topic 1143 'Religon' in SwaggerCraft General ==
+[p6280|t1143|2012-08-03T01:49:00] I do not simply make up my own rules. MANY people were telling me to do something about your constant satanic talk, so I did. I asked you to stop, as it was offending people. You refused to stop, and you got all pissed and confused as of why you were banned.
+
+== topic 1141 'Minecraft Account Hacking' in General ==
+[p6284|t1141|2012-08-03T01:56:00] Mash_Tactics wrote:		rocketeer55 wrote:	Who knows, I could've given niner a key logger when I gave him my .minecraft folder.\nThat'd actually be a pretty slick scam.		But of course, I didn't (as far as you know)... xD
+
+== topic 1145 'Guides' in SwaggerCraft General ==
+[p6286|t1145|2012-08-03T02:31:00] I know this has been talked about before, but I really think some sort of  "guide" for new players.\n\nToo often do I see new players asking people constantly to join peoples factions, or how to create a faction. I try to answer them, but I think they would be so much more motivated to start their own factions and be something big if they knew what to do.\n\nThere are 2 options we can have. 1). More [Guide] players, or 2). A walk-through noobie area.\n\nWith the [Guide] solution, new members would be directed to ask guides questions related to starting out, and they would give an informative answer. This would give new players a good feeling about the server, because there's someone they can talk to and get an answer from.\n\nThe other solution, having the guide center area, has its own bonuses. New players would always have an answer this way, and they don't have to wait for a response from a guide. Also, all questions new players might have would be answered the same way, which is always a good thing. This doesn't, however, give the player a personal experience, which might make them feel more distant from the bulk of the server.\n\nRegardless of which option is chosen, I feel like these options would help raise the amount of players on the server. Then there would be more people to raid
+[p6288|t1145|2012-08-03T02:35:00] I'm watching the Olympics D:\n\nAnd I'm writing this on my tablet.
+[p6294|t1145|2012-08-03T04:47:00] I don't believe anywhere on the website there is a guide telling new members how to make a successful faction.
+[p6319|t1145|2012-08-03T21:16:00] Linden wrote:	Yeah, If you need to learn how to brush your teeth we got the Fairly odd parents for you!\n\nThis was my favorite song for a long period of time...
+
+== topic 1147 'Defined system of punishments?' in Feedback ==
+[p6324|t1147|2012-08-04T01:44:00] The thing is, most players  don't think the same way mods do.\n\nAs an example, when a player is chanting satanic prayers in chat, and a mod is being messaged that this offends them and they need to do something about it, so the mod mutes them for 5 minutes, the player might say this is unfair, because its not technically a rule.\n\nThis is where I don't know what to do. I normally say just to read rule 5, but then they complain that the rule doesn't give me permission to make new rules, which I technically wasn't doing.\n\nSo, either there needs to be a rule saying "mods deal whatever punishment seems necessary in the situation", or we need a set of rules saying what punishments to deal when.\n\nIf a mod posts on the mod page after a 30m tempban, and an owner sees it an hour later, this doesn't mean the punishment that shouldn't have been dealt goes away. The player will be passed, along with their gang of friends, and chant "ROCKETQUEER FOR DEMOD" (which has happened way too many times).\n\nThere's a lot of stuff that happens on swagger that the owners don't always see, and a lot of the time they can't get on to help out mods (BTW, mash, add me on Skype). Sometimes I'd like that reassurance that I did something right, which I can get if I had a stricter set of rules.
+[p6326|t1147|2012-08-04T02:40:00] Yes but wouldn't it be "simpler" for mods/owners to have a punishment list? If this is a problem due to lazyness, I'd be happy to make a punishment list for you and laser to review.\n\nWith players trolling mods 24/7, I just feel like it would be very beneficial to have something for mods to base their punishments off of, maybe undisclosed to the public. As long as it doesn't introduce any new rules, players don't really need to know about it.
+[p6331|t1147|2012-08-04T05:14:00] Is not necessarily that I feel cheated as a mod, its just that mist of the stuff I do is hit-or-miss. Either I did something right, and the player understands that what they did is wrong, or I took it too far, and they bitch at me for the rest of the day.\n\nHaving more of a solid backbone would sure clean up the chat a lot, and maybe put some idiots in their place. What new player joining a server and seeing a mod argue with a player is going to want to stay on the server much longer?
+
+== topic 1145 'Guides' in SwaggerCraft General ==
+[p6332|t1145|2012-08-04T05:16:00] It really isn't for me to decide, and it really depends on the amount of help a single person can give in a day (trust me, it gets annoying). Maybe like the same amount as we have mods currently.
+
+== topic 1147 'Defined system of punishments?' in Feedback ==
+[p6354|t1147|2012-08-04T15:57:00] Mash_Tactics wrote:\nLet's say you have two players. Jerry and Tom. (Herr.)\n\nTom and Jerry both were banned under the pretense of hacks. They were banned by two different moderators.\n\nModerator A, who banned Jerry, presented a very clear video of Jerry using forcefield.\n\nModerator B, who banned Tom, presented a very sketchy, laggy, and unclear video of Tom POSSIBLY using flight hacks.\n\nTom is the only person here who would have a case for an appeal. The proof against him was sketchy at best, and he can use that to have the ban rescinded. Jerry on the other hand was obviously hacking. There will be no appeal process for him because the ban was handled as it should have been.\n\nThat's not to say that Tom will automatically be unbanned. However, it does mean that me and Laser will review the video, and decide if it's grounds for him serving out his entire sentence.\n\nI agree with this, except that jerry almost always gets unbanned as well
+
+== topic 1118 "It's all skelly's fault." in SwaggerCraft General ==
+[p6568|t1118|2012-08-11T23:34:00] Blaze are everywhere in our base? #BLAMEODRO
+
+== topic 1214 'Mah Leaving' in SwaggerCraft General ==
+[p6665|t1214|2012-08-13T19:46:00] Blood, if you hate the server so much, why do you still play on it on alt accounts? Same with boats... I don't get it.
+[p6686|t1214|2012-08-13T21:11:00] Linden wrote:	some random person who lives in caves and does nothing and  doesn't interact with anybody.\nSounds like me xD
+[p6687|t1214|2012-08-13T21:12:00] Bii you're so mean. That's why I hate you. I just hate you so much. #Hate
+[p6689|t1214|2012-08-13T21:15:00] boatsandhoesss wrote:	 She would have to live by some buffet guessing by how fucking fat she is.\nI wish I lived by a buffet\n\nAnd you never know, all that bread you find in chests inside caves could make oneself fairly fat.. :/
+[p6706|t1214|2012-08-13T22:59:00] Blood, just because you're a shallow, ignorant bigot inside, doesn't mean you have to show it. We know there's no changing your terrible ways inside, but can you try to tone it down a bit? It's not that anyone really cares what you say, it's just a tad annoying.\n\nWhy do you act like such an idiot? Is it simply because this is the internet, so you feel free to do whatever without consequences? Or is it something deeper inside causing these social issues you seem to possess? Could it be family problems that you don't know how to deal with, or maybe the loss of a loved one? Maybe you're just angry that you can't get a boyfriend because they all rejected you.\n\nWhatever the case, instead of taking your inner anger out on the internet, take it out on yourself. Maybe punch yourself a bit, and break your nose. Or throw your computer out the window: that would easily solve the problem. (Maybe this time don't buy a shitty alienware).\n\nOr maybe I'm thinking too hard and you just have a social disorder. If that's the case, I'm sorry for everything above this. You might want to go to some classes about learning basic social skills, they'll help more than you could ever believe.
+[p6777|t1214|2012-08-14T17:25:00] Linden wrote:	Whatttttt some girl knows blood fully and actually likes him? He Must've not told her something, Queen blood, Blood isn't who you think he is\nThat's obviously blood's mom.
+[p6787|t1214|2012-08-14T18:37:00] Lol I don't thinks there's a single player on this server who hasn't been called gay before...
+[p6824|t1214|2012-08-15T16:53:00] #BlameSkelly
+
+== topic 1260 'Toxicity33 and _mr_moose_ Hacking?' in Report Hacker ==
+[p6913|t1260|2012-08-16T20:48:00] Underwater bases are a risk... there are ways to glitch down from the top and glitch up from the bottom, not much you can do about that. I recommend making a sky base, so no one can get near it.
+
+== topic 1270 'ITS MY BIRTHDAY' in General ==
+[p6968|t1270|2012-08-17T23:49:00] #BLAMESKELLY.
+
+== topic 1287 'koolaiddrinker Fly hacking on arena' in Report Hacker ==
+[p7021|t1287|2012-08-18T16:20:00] Honestly, that proves just about nothing. And why do you take videos of screenshots? Why not just post those images on here?
+
+== topic 1288 'Reply to rocketeer555555' in Report Hacker ==
+[p7036|t1288|2012-08-18T18:53:00] It's not hard to figure out. Just click the image icon when you're posting something then put in the url of the picture. If you can't figure that out... then that's just disappointing.\n\nAnd are you telling me you've never seen that bug where a player is 2-3 blocks off horizontally? Sometimes the game glitches and shows that someone is there when they're actually a few blocks away. Nocheat blocks people from flying, that's why people don't.
+
+== topic 1295 'Allow Member Replies to Report Hacker Posts?' in General ==
+[p7072|t1295|2012-08-18T22:23:00] [quote="naruto85"]	Mash_Tactics wrote:		naruto85 wrote:\nIf you didn't fit the crucial details in your original post, then you can go back and EDIT THEM IN.\nAnd how often do moderators/admins go back to check every single ban report just to check if there was an edit?\nThat's a good point, I rarely ever check hacker reports that don't have a new reply/update.\nI don't really see why members shouldnlt be able to make replies...
+[p7087|t1295|2012-08-19T03:27:00] Mash, I've already read this before. I don't really see how this would block spam. Personally, I think that a bunch of people posting new topics saying "reply to blahblah" is more spam than just allowing them to reply to their own post. I understand what laser is trying to do with this, but I don't really see how it helps.\n\nAnd why do we always argue so freaking  much?
+
+== topic 1291 'Spawn in /f home' in SwaggerCraft General ==
+[p7108|t1291|2012-08-19T04:53:00] Actually, it's really not that hard to kill 2+ diamond people when you have nothing. Unarmed is so overpowered, if you have over 300 unarmed and you use berserk, eventually you'll kill them. Its not hard if you know how to PvP unarmed. Like jumping around them, running I'm circles, faking them out, etc. It takes skill, but it can be done. And also, I'd you have an open chest of stone axes at your f home, this just makes it even easier to kill them.\n\nI don't see why no one has mentioned it, but to prevent people from vclipping, just make your base so they can't vclip. If you aren't willing to put in any effort into your base, then you deserve to be raided. There are ways to make your base just about 100% safe from other people. Sure, it'll take time and effort, but its not impossible.
+[p7120|t1291|2012-08-19T13:49:00] .... mash, you've really never seen an unarmed person kill someone in full armor before? When shitstain hacked into our base before, we kept going back to kill them, with nothing but stone axes. It really isn't hard to do. Just run up to them from behind and click like crazy. We HAVE killed many people who were in full diamond in our base with nothing but a stone Axe or even just our fist. It is possible, stop saying it isn't just because you never have before.
+
+== topic 1303 '[Recruting]-Goldbutter-The Faction Of Golden History (Soon)' in Faction Recruiting ==
+[p7133|t1303|2012-08-19T16:19:00] I once found your guy's base, but I decided not to raid it because you had these cool rooms you could buy or whatever, and you didn't have anything good in your chests (they weren't covered).
+
+== topic 1215 'Censored - Rebuild' in Creations ==
+[p7134|t1215|2012-08-19T16:23:00] UNDEADbladeMC wrote:		naruto85 wrote:	Too bad we raided you.\nThis is not the place to post about if you raided me or not, that is just immature and completely off-topic. You are clearly trying to get one up on me by exploiting a glitch that was recently discovered.\nActually, it really isn't irrelivent. You were talking about your old mob tower, and he was talking about how he raided you before. So it's not off-topic.
+
+== topic 1291 'Spawn in /f home' in SwaggerCraft General ==
+[p7212|t1291|2012-08-20T04:26:00] Mash, I'm sorry, but you're kinda a dick to newish players. Of course they aren't going g to know everything about factions or the server. Does that mean you have to turn whatever argument your in into a name calling psychotic fit? No, it doesn't, but that's what seems to happen almost 100% of the time on the forums.\n\nWhen a new player tries to be helpful and nice on the forums, or put in their opinions, and their shot down and picked on by a CO-OWNER, I doubt they're very happy about the way the server is managed. Does this make them want to play on the server more? No, it probably makes them want to play less, or quit altogether. You can't treat these new players like they're worthless or not important. Its not smart, not nice, not intelligent, and just plain stupid.\n\nI know that in the argument above, one side's points weren't the most intelligent or thought out. Deal with it. Try to take out the good parts, and maybe be nice and correct them. Screaming about them because their grammar isn't very good won't help anyone (unless it's dragok_tom). Let's try to keep the new players we get, not shoo them away with stupid arguments and rude names.
+
+== topic 900 'TexturePacks' in General ==
+[p7259|t900|2012-08-20T19:15:00] Fire_unknown wrote:		Linden wrote:	R3DCraft.\nhttp://www.minecraftforum.net/topic/1182714-13112w32a-32x-64x-128x-256x-512x-%E2%97%96%E2%97%96-r3dcraft-%E2%97%97%E2%97%97-default-realism-90-done/\nI don't like how they make the blocks but like love the armor and weapons\nThe armor is default.... Like there were absolutely 0 changes made to armor from default. At all. So just use default if you don't like the blocks.
+
+== topic 1311 ':> for swaggercraft' in SwaggerCraft General ==
+[p7270|t1311|2012-08-20T19:27:00] o_O. Not sure if you're leaving, or you think Linden is perm banned...
+
+== topic 900 'TexturePacks' in General ==
+[p7281|t900|2012-08-20T19:38:00] If default is too blocky, then you should use R3D Craft, as it adds more texture to the blocks. derp.
+
+== topic 1313 'TNT Blowing Up Obsidian???' in Feedback ==
+[p7300|t1313|2012-08-20T20:35:00] Fire_unknown wrote:		Linden wrote:	This "human" is the reason our society fails.\nNO. Im in advanced social studies or Honors as my school calls it.\nHonors is shit. Take an AP class.
+[p7310|t1313|2012-08-20T21:50:00] Fire_unknown wrote:		MISTERbobPLOODY wrote:	I'm going to make a wild assumption here, but does blowing a block up usually make it drop?\nYea but now we are using 5-10 tnt.\nNot at the same time? o_O
+
+== topic 1312 'The New /TPA for all.' in Feedback ==
+[p7311|t1312|2012-08-20T21:59:00] Maybe [Epic] can get /ncp when it's released? It doesn't do much, but some might like it.\n\nI've been on this server since 2 maps ago. I am completely fine with what is going on right now. I know what I donated for, and I didn't just donate to be better than other people. I like that I got a bonus, and I like how more new players will join. More players = more people to raid. I don't see how someone can argue with that.
+
+== topic 1309 'Im not boats give me admin' in Feedback ==
+[p7312|t1309|2012-08-20T22:01:00] #BlameSkelly
+
+== topic 1312 'The New /TPA for all.' in Feedback ==
+[p7319|t1312|2012-08-20T22:54:00] Underground, hidden, or in the sky. There are ways. They need to try. Trying is necessary now. Go try it. Yes, try trying. You'll be amazed.
+
+== topic 1330 'Morgeowen and dat sprint!' in Report Hacker ==
+[p7383|t1330|2012-08-21T20:23:00] Apparently we're not banning for sprint toggle when it's not in combat.
+
+== topic 1328 'Xray' in Ask a Staff Member ==
+[p7384|t1328|2012-08-21T20:38:00] Mash, check the mod reports.
+
+== topic 900 'TexturePacks' in General ==
+[p7386|t900|2012-08-21T21:04:00] Fire_unknown wrote:		rocketeer55 wrote:	If default is too blocky, then you should use R3D Craft, as it adds more texture to the blocks. derp.\nBut it's too detailed\nNot the 32x32 version....
+[p7389|t900|2012-08-21T21:22:00] Fire_unknown wrote:		rocketeer55 wrote:		Fire_unknown wrote:		rocketeer55 wrote:	If default is too blocky, then you should use R3D Craft, as it adds more texture to the blocks. derp.\nBut it's too detailed\nNot the 32x32 version....\nBut does it change how the tools look because i love that in the 200 version.\nIt changes them to 32x32
+[p7391|t900|2012-08-21T21:31:00] What is "200" version? I don't know what that means.
+
+== topic 1326 'Obsidian being able to be blown up Yey or Ney' in SwaggerCraft General ==
+[p7393|t1326|2012-08-21T21:41:00] I want a clean wipe so much, I'd even donate to the server to get a clean wipe. I know that mcmmo wouldn't be wiped, but wow would I want that. And obviously there are going to be those dupers who don't want the map yo be reset, because they are tremendously rich from all of their duped items.
+
+== topic 900 'TexturePacks' in General ==
+[p7394|t900|2012-08-21T21:44:00] Oh durr. And unknown, obviously the tools won't look that detailed unless you use the 256x256 version. The r3d craft 32x would look twice as good as default, but not as good as 256
+
+== topic 1312 'The New /TPA for all.' in Feedback ==
+[p7401|t1312|2012-08-22T02:59:00] ShaunDepro wrote:	I'm pretty sure Laser has the right to whatever he likes with commands for other players.\nOf course he has the right to, it's just whether or not he wants to... Which I'm not sure he's really for.
+
+== topic 1346 '3b FF' in Report Hacker ==
+[p7501|t1346|2012-08-23T22:52:00] How the hell is this forcefield.
+
+== topic 1345 'Sharpdots & Ehoch14 Hacking' in Report Hacker ==
+[p7502|t1345|2012-08-23T22:53:00] Both banned.
+
+== topic 1340 'Ivan' in Report Hacker ==
+[p7504|t1340|2012-08-23T22:55:00] Banned.
+
+== topic 1363 "It's 7 in the morning..." in General ==
+[p7562|t1363|2012-08-25T13:52:00] #BLAMESKELLUUUUUUUUU
+
+== topic 1350 'Make a pic contest!' in SwaggerCraft General ==
+[p7563|t1350|2012-08-25T13:54:00] She slides open and closed like a mofo
+
+== topic 1375 'Maximus ForceField' in Report Hacker ==
+[p7586|t1375|2012-08-25T23:10:00] It looks really weird. REALLY weird. Not how he turn around so fast or any of that, but hitting someone that many times in that amount of time is suspicious. It's not really enough to ban someone for, but it's still suspicious. Good video.
+
+== topic 1363 "It's 7 in the morning..." in General ==
+[p7587|t1363|2012-08-25T23:11:00] 7 AM Gettin' up in the morning...
+
+== topic 1381 '6491ice hacking with FF!' in Report Hacker ==
+[p7618|t1381|2012-08-26T16:29:00] 1. Do you normally lag that much when you play? Because that's just terrible... I'd kill myself if I lagged that bad.\n\nAnd 2. No, we need it for commands, otherwise people would just spam /f who and crash the server.
+
+== topic 1391 'DDos causes power loss' in Ask a Staff Member ==
+[p7670|t1391|2012-08-27T19:52:00] If you're in the warzone and someone comes up and kills you without knowing, it does. See when you lose connction to the server from a ddos, you don't send the packets to the server saying that you logged out. So you're just logged on, wherever your power went out, helpless. You can't do anything, and you're bound to die. Also, if you were tagged in combat, you die from this.\n\n*Information from experience, lots and lots of experience.*
+
+== topic 1385 'Uaint hacking with FF PROOF! 4 videos' in Report Hacker ==
+[p7672|t1385|2012-08-27T19:57:00] 1st. Nothing\n2nd. Nothing\n3rd. Nothing\n4th. Lag.\n\nFix your sound, it's making my ears bleed.
+
+== topic 1414 'Rocketeer' in SwaggerCraft General ==
+[p7783|t1414|2012-08-30T02:25:00] The reason is - None of those players are calling me out directly, like you are. Yaayy for logiccc
+
+== topic 1423 "Linden saying he hacks. (Didn't know where to put this.)" in Report Hacker ==
+[p7784|t1423|2012-08-30T02:30:00] No, he said he hacked. Not that he currently does so, but that he used to. He's already taken the punishment, why lie about it?
+
+== topic 1431 "Lawrence's official themesong" in SwaggerCraft General ==
+[p7816|t1431|2012-08-30T19:48:00] Best. Song. Ever.
+
+== topic 1458 'HsDxD and tackman7 FF and Aimbot' in Report Hacker ==
+[p7924|t1458|2012-09-01T20:05:00] Can't see anything with the bad quality.
+
+== topic 1332 'Next Map Wipe' in General ==
+[p7925|t1332|2012-09-01T20:12:00] It's a donation, it's not like you were buying the items. "Give (money or goods) for a good cause, for example to a charity." Does it mention anywhere about you getting anything in return? No.\n\nYou should be happy with what you have. It's not like that stuff is impossible to get again, or to donate for again. Laser has all the right to get rid of any items you donated for, as he is giving them to you as a gift.\n\nAnd anyway, with all the duping that's going on, a map wipe is 100% necessary.
+
+== topic 1479 'The Desktop Topic!' in General ==
+[p7992|t1479|2012-09-04T19:47:00] Took this myself
+
+== topic 1488 'Banable ?[Linden]' in Report Hacker ==
+[p8027|t1488|2012-09-06T20:40:00] I'm Christian, Linden is atheist, and we're friends. I don't see your issue.
+
+== topic 1479 'The Desktop Topic!' in General ==
+[p8112|t1479|2012-09-09T02:29:00] Warren91208 wrote:	I don't have a desktop   STUPID LAPTOPS!!!\nI can't tell if you're trolling or you're just really stupid.
+
+== topic 1514 'Getting banned for typing.' in Ask a Staff Member ==
+[p8114|t1514|2012-09-09T02:30:00] He can't go to his home 3? That's depressing D:
+[p8119|t1514|2012-09-09T02:35:00] #FreedomOfSpeech
+

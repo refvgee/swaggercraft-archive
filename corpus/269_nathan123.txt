@@ -1,0 +1,9 @@
+USERNAME: nathan123
+aliases: ["nathan123"]
+join_date: 2012-10-07 | location: None | member_count_at_last_scrape: 2
+posts: 1 in 1 topics | started 1 topics | first: 2012-10-07T16:35:00 | last: 2012-10-07T16:35:00
+forums: General(1)
+============================================================
+
+== topic 1798 "nathan2o9's Ban Appeal" in General ==
+[p8758|t1798|2012-10-07T16:35:00] People were saying this server sucked and stuff. Then someone else said "what server is better" huh? i said savagerealms raid is , i wasn't advertising . I was clearly saying that there was a better one. i didn't give any IP or anything.

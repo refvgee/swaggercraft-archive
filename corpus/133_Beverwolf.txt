@@ -1,0 +1,15 @@
+USERNAME: Beverwolf
+aliases: ["Beverwolf"]
+join_date: 2012-07-17 | location: None | member_count_at_last_scrape: 6
+posts: 3 in 3 topics | started 2 topics | first: 2012-07-30T18:20:00 | last: 2012-08-25T17:26:00
+forums: Report Hacker(2), General(1)
+============================================================
+
+== topic 965 'UNBAN BEVERWOLF PLEASE' in General ==
+[p6142|t965|2012-07-30T18:20:00] Am i unbanned?
+
+== topic 1353 'Maximus wall hacking' in Report Hacker ==
+[p7517|t1353|2012-08-24T12:24:00] Ive finally got this guy! Him and many other donaters have been glitching into my base lately....
+
+== topic 1371 'Response to slayerkid' in Report Hacker ==
+[p7569|t1371|2012-08-25T17:26:00] Well they said they needed to clarify this rule, your allowed to sprint hack OUTSIDE of combat, so yea.....If they were in combat it would be a different story.

@@ -1,0 +1,9 @@
+USERNAME: link491
+aliases: ["link491"]
+join_date: 2012-07-21 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-07-21T14:22:00 | last: 2012-07-21T14:22:00
+forums: Report Hacker(1)
+============================================================
+
+== topic 989 'members of the faction "Lava" hacking' in Report Hacker ==
+[p5705|t989|2012-07-21T14:22:00|edited:link491 x1] alright, i have many videos of qpthebossqp hacking, i will upload them as i get time to edit and compress the videos taken with fraps, so till then, heres my first video, qpthebossqp using unpushable enjoy!\n\nheres a second video, featuring 3bdulr7man hitting me through a door.\n\ndescription taken from video: heres my second video of members of lava hacking, this one shows 3bdulr7man hitting me through a door. this may not sound like hacking but let me explain. when u hit a door in faction territory, it automatically closes and tells you that you cant open other factions doors. if you ram the left mouse button, you will open and close it repeatedly, and will be unable to hit somebody. i have tested this and proven it on another server. anyway, if you have a forcefield, or as some call it, a killaura, you will be able to hit them in that millisecond that the door is open. there is no other way to hit somebody through a door. so, heres another video of lava hacking. enjoy

@@ -1,0 +1,114 @@
+[04:46:43] index: 11 guest-visible forums: 1,2,3,4,5,6,8,9,10,11,15
+[04:46:45] probe f7-forum: exists but LOGIN-REQUIRED for guests
+[04:46:48] probe f12-forum: exists but LOGIN-REQUIRED for guests
+[04:46:50] probe f13-forum: exists but LOGIN-REQUIRED for guests
+[04:46:52] probe f14-forum: exists but LOGIN-REQUIRED for guests
+[04:47:57] forum f15 (Ask a Staff Member): 14 topics
+[04:47:57] topic enumeration done: 14 topics
+[04:48:05] topics 14/14 | pages 15 | posts 36 | 1.4 min
+[04:48:05] SUMMARY {"finished_at": "2026-12-06T04:48:05", "forums_crawled": 5, "login_required_forums": ["f7-forum", "f12-forum", "f13-forum", "f14-forum"], "topics": 14, "posts": 36, "users": 20, "pages_fetched": 65, "non200_pages": 49, "fts5": true, "minutes": 1.4, "db": "C:\\Users\\Bac\\Documents\\Default Project\\swaggercraft-archive\\swaggercraft.db"}
+[04:48:21] index: 11 guest-visible forums: 1,2,3,4,5,6,8,9,10,11,15
+[04:48:23] probe f7-forum: exists but LOGIN-REQUIRED for guests
+[04:48:25] probe f12-forum: exists but LOGIN-REQUIRED for guests
+[04:48:28] probe f13-forum: exists but LOGIN-REQUIRED for guests
+[04:48:30] probe f14-forum: exists but LOGIN-REQUIRED for guests
+[04:48:32] forum f2 (Seeking a Faction): 23 topics
+[04:48:32] forum f3 (Official): 14 topics
+[04:48:35] forum f6 (Creations): 27 topics
+[04:48:35] forum f4 (Market): 70 topics
+[04:48:37] forum f8 (Other Games): 20 topics
+[04:48:38] forum f1 (General): 168 topics
+[04:48:39] forum f5 (SwaggerCraft General): 131 topics
+[04:48:39] forum f15 (Ask a Staff Member): 0 topics
+[04:48:39] forum f10 (Feedback): 42 topics
+[04:48:40] forum f9 (Faction Recruiting): 59 topics
+[04:48:49] forum f11 (Report Hacker): 266 topics
+[04:48:49] topic enumeration done: 834 topics
+[04:49:29] topics 50/834 | pages 89 | posts 989 | 1.2 min
+[04:50:03] topics 100/834 | pages 148 | posts 1526 | 1.7 min
+[04:50:31] topics 150/834 | pages 197 | posts 1825 | 2.2 min
+[04:51:00] topics 200/834 | pages 248 | posts 2158 | 2.7 min
+[04:51:30] topics 250/834 | pages 299 | posts 2481 | 3.2 min
+[04:52:00] topics 300/834 | pages 352 | posts 2715 | 3.7 min
+[04:52:44] topics 350/834 | pages 427 | posts 3150 | 4.4 min
+[04:53:07] topics 400/834 | pages 465 | posts 3501 | 4.8 min
+[04:53:38] topics 450/834 | pages 519 | posts 3930 | 5.3 min
+[04:54:12] topics 500/834 | pages 577 | posts 4301 | 5.9 min
+[04:54:41] topics 550/834 | pages 628 | posts 4613 | 6.4 min
+[04:55:18] topics 600/834 | pages 693 | posts 5075 | 7.0 min
+[04:55:44] topics 650/834 | pages 737 | posts 5444 | 7.4 min
+[04:56:12] topics 700/834 | pages 786 | posts 5730 | 7.9 min
+[04:56:43] topics 750/834 | pages 838 | posts 6046 | 8.4 min
+[04:57:11] topics 800/834 | pages 887 | posts 6224 | 8.9 min
+[04:57:30] topics 834/834 | pages 920 | posts 6455 | 9.2 min
+[04:57:30] SUMMARY {"finished_at": "2026-12-06T04:57:30", "forums_crawled": 15, "login_required_forums": ["f7-forum", "f12-forum", "f13-forum", "f14-forum"], "topics": 834, "posts": 6491, "users": 292, "pages_fetched": 985, "non200_pages": 49, "fts5": true, "minutes": 9.2, "db": "C:\\Users\\Bac\\Documents\\Default Project\\swaggercraft-archive\\swaggercraft.db"}
+[05:00:31] index: 11 guest-visible forums: 1,2,3,4,5,6,8,9,10,11,15
+[05:00:34] probe f7-forum: exists but LOGIN-REQUIRED for guests
+[05:00:36] probe f12-forum: exists but LOGIN-REQUIRED for guests
+[05:00:38] probe f13-forum: exists but LOGIN-REQUIRED for guests
+[05:00:40] probe f14-forum: exists but LOGIN-REQUIRED for guests
+[05:00:40] forum f1 (General): 0 topics
+[05:00:40] forum f2 (Seeking a Faction): 0 topics
+[05:00:40] forum f3 (Official): 0 topics
+[05:00:40] forum f5 (SwaggerCraft General): 0 topics
+[05:00:40] forum f4 (Market): 0 topics
+[05:00:40] forum f9 (Faction Recruiting): 0 topics
+[05:00:40] forum f11 (Report Hacker): 0 topics
+[05:00:40] forum f15 (Ask a Staff Member): 0 topics
+[05:00:40] forum f6 (Creations): 0 topics
+[05:00:40] forum f10 (Feedback): 0 topics
+[05:00:40] forum f8 (Other Games): 0 topics
+[05:00:40] topic enumeration done: 834 topics
+[05:00:41] topics 50/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 100/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 150/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 200/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 250/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 300/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 350/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 400/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 450/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 500/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 550/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 600/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 650/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 700/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 750/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 800/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] topics 834/834 | pages 0 | posts 0 | 0.2 min
+[05:00:41] SUMMARY {"finished_at": "2026-12-06T05:00:41", "forums_crawled": 15, "login_required_forums": ["f7-forum", "f12-forum", "f13-forum", "f14-forum"], "topics": 834, "posts": 6491, "users": 292, "pages_fetched": 985, "non200_pages": 49, "fts5": true, "minutes": 0.2, "db": "C:\\Users\\Bac\\Documents\\Default Project\\swaggercraft-archive\\swaggercraft.db"}
+[05:01:43] index: 11 guest-visible forums: 1,2,3,4,5,6,8,9,10,11,15
+[05:01:45] probe f7-forum: exists but LOGIN-REQUIRED for guests
+[05:01:48] probe f12-forum: exists but LOGIN-REQUIRED for guests
+[05:01:50] probe f13-forum: exists but LOGIN-REQUIRED for guests
+[05:01:53] probe f14-forum: exists but LOGIN-REQUIRED for guests
+[05:01:53] forum f1 (General): 0 topics
+[05:01:53] forum f2 (Seeking a Faction): 0 topics
+[05:01:53] forum f3 (Official): 0 topics
+[05:01:53] forum f5 (SwaggerCraft General): 0 topics
+[05:01:53] forum f4 (Market): 0 topics
+[05:01:53] forum f8 (Other Games): 0 topics
+[05:01:53] forum f9 (Faction Recruiting): 0 topics
+[05:01:53] forum f15 (Ask a Staff Member): 0 topics
+[05:01:53] forum f10 (Feedback): 0 topics
+[05:01:53] forum f6 (Creations): 0 topics
+[05:01:53] forum f11 (Report Hacker): 0 topics
+[05:01:53] topic enumeration done: 834 topics
+[05:02:35] topics 50/834 | pages 67 | posts 989 | 0.9 min
+[05:03:10] topics 100/834 | pages 126 | posts 1526 | 1.5 min
+[05:03:38] topics 150/834 | pages 175 | posts 1825 | 1.9 min
+[05:04:07] topics 200/834 | pages 226 | posts 2158 | 2.4 min
+[05:04:37] topics 250/834 | pages 277 | posts 2481 | 2.9 min
+[05:05:07] topics 300/834 | pages 330 | posts 2715 | 3.4 min
+[05:05:52] topics 350/834 | pages 408 | posts 3165 | 4.2 min
+[05:06:12] topics 400/834 | pages 443 | posts 3501 | 4.5 min
+[05:06:44] topics 450/834 | pages 497 | posts 3930 | 5.0 min
+[05:07:17] topics 500/834 | pages 555 | posts 4301 | 5.6 min
+[05:07:47] topics 550/834 | pages 606 | posts 4613 | 6.1 min
+[05:08:25] topics 600/834 | pages 672 | posts 5076 | 6.7 min
+[05:08:51] topics 650/834 | pages 718 | posts 5449 | 7.2 min
+[05:09:22] topics 700/834 | pages 772 | posts 5748 | 7.7 min
+[05:09:52] topics 750/834 | pages 825 | posts 6069 | 8.2 min
+[05:10:22] topics 800/834 | pages 876 | posts 6251 | 8.7 min
+[05:10:42] topics 834/834 | pages 912 | posts 6491 | 9.0 min
+[05:10:42] SUMMARY {"finished_at": "2026-12-06T05:10:42", "forums_crawled": 15, "login_required_forums": ["f7-forum", "f12-forum", "f13-forum", "f14-forum"], "topics": 834, "posts": 6491, "users": 292, "pages_fetched": 985, "non200_pages": 49, "fts5": true, "minutes": 9.0, "db": "C:\\Users\\Bac\\Documents\\Default Project\\swaggercraft-archive\\swaggercraft.db"}

@@ -1,0 +1,14 @@
+USERNAME: softhands dandypirate
+aliases: ["softhands dandypirate"]
+join_date: 2012-03-12 | location: None | member_count_at_last_scrape: 4
+posts: 4 in 2 topics | started 2 topics | first: 2012-03-12T01:54:00 | last: 2012-03-15T07:32:00
+forums: SwaggerCraft General(4)
+============================================================
+
+== topic 273 'character inventories :?' in SwaggerCraft General ==
+[p2038|t273|2012-03-12T01:54:00] newbie to the server only been around for a few days\n\njust want to know if our character inventories will be reset as well with the map and do we have to put 'everything' in virtual chests :?
+[p2043|t273|2012-03-12T03:32:00] Thank you , i dont have much just wanted to keep my food and a few tools i got from some guy who build his base poorly
+
+== topic 285 'Diamond rewards from voting WHY U NO WORK' in SwaggerCraft General ==
+[p2127|t285|2012-03-15T03:12:00] Am i the only one or has it stopped working, it sure would be nice having it working....being new and all
+[p2133|t285|2012-03-15T07:32:00] Thank you good sir\n\nEDIT\n\nit seems to be working fine

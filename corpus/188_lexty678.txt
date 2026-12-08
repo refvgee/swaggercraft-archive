@@ -1,0 +1,12 @@
+USERNAME: lexty678
+aliases: ["lexty678"]
+join_date: 2012-02-11 | location: None | member_count_at_last_scrape: 3
+posts: 2 in 2 topics | started 2 topics | first: 2012-02-12T00:23:00 | last: 2012-02-12T01:46:00
+forums: Report Hacker(2)
+============================================================
+
+== topic 122 'hey hoppywolf123 is stealing stuff so bann him perm' in Report Hacker ==
+[p1121|t122|2012-02-12T00:23:00] he stealing
+
+== topic 126 'aperently this server thinks i did somthing to get banned' in Report Hacker ==
+[p1129|t126|2012-02-12T01:46:00] wtf

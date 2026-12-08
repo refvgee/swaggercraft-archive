@@ -1,0 +1,9 @@
+USERNAME: GamingJew
+aliases: ["GamingJew"]
+join_date: 2012-02-21 | location: None | member_count_at_last_scrape: 1
+posts: 1 in 1 topics | started 1 topics | first: 2012-02-21T16:03:00 | last: 2012-02-21T16:03:00
+forums: Seeking a Faction(1)
+============================================================
+
+== topic 183 'Raid Faction Application' in Seeking a Faction ==
+[p1536|t183|2012-02-21T16:03:00] Fill out questions to fullest possible\n\nIn-game name:\n\nTime spent on server:\n\nPrevious factions (if any) :\n\nNotable skills/preferences(Miner/PvPer/Raider/etc.):\n\nPrevious bans from the server (if any) :\n\nNotable MCMMO skills:\n\nLength of time playing Minecraft (Approximate) :\n\nDonation rank (if any) :

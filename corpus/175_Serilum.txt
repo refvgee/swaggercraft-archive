@@ -1,0 +1,12 @@
+USERNAME: Serilum
+aliases: ["Serilum"]
+join_date: 2012-06-10 | location: None | member_count_at_last_scrape: 3
+posts: 2 in 2 topics | started 0 topics | first: 2012-08-08T09:30:00 | last: 2012-08-18T16:30:00
+forums: Market(1), Official(1)
+============================================================
+
+== topic 1187 'Market of Linden' in Market ==
+[p6454|t1187|2012-08-08T09:30:00] Username : Serilum\nEnchantments wanted : Sharp V (or higher)\nTool : any\nPrice you're offering : 1 Diamond (or less)
+
+== topic 578 "Mod Applications [I'm not actively reading these...]" in Official ==
+[p7023|t578|2012-08-18T16:30:00] Minecraft name: Serilum\nAge: 16\nCountry and timezone: Netherlands, GMT+1\nHow long have you been playing Minecraft? Early Beta\nHow long have you been playing on SwaggerCraft?: Not that long, I believe it was from 1.0\nHow often do you play on weekdays? Depends on the amount of work I've got. The time probably varies between 1 and 2 hours.\nHow often do you play on weekends? Also depends on the amount of work. I'm near my computer, but not always actively playing Minecraft.\nDo you have any experience reading NoCheat violations? I've been an owner on my own server for a few months. Even re-coded the whole plugin. I'd say I recognize the violation paterns.\nDo you have any mod/admin experience on another server? I've been an admin on the McPVP servers. Unfortunately due to my holiday and exams I was inactive for 2 months which resulted in losing this status.\nAre you a donor? If so, what rank? Swag\nDoes your computer have the capability to record video of bans? Recording most of my time on swaggercraft for my series on the Teamables youtube channel.\nCan you be reliably contacted through email, Twitter, and/or Skype?: My Skype will be on if I'm near my computer. Twitter goes directly through my phone and if needed I'll link my personal Twitter account.\nWhy do you think you will be a good mod?: I could give a lot of information here about my past experiences, but I don't think it would make a difference. Being a moderator is basically looking out for the server. Abuse is rare since bans are being actively logged.

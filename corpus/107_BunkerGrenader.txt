@@ -1,0 +1,15 @@
+USERNAME: BunkerGrenader
+aliases: ["BunkerGrenader"]
+join_date: 2012-01-28 | location: The States | member_count_at_last_scrape: 5
+posts: 5 in 2 topics | started 0 topics | first: 2012-01-28T22:01:00 | last: 2012-02-02T01:47:00
+forums: Official(3), General(2)
+============================================================
+
+== topic 1 'LIKE FIRST' in General ==
+[p3|t1|2012-01-28T22:01:00] I feel like I should post the typical "Second", but I won't.  Glad to see that a forums section has been set up.
+[p6|t1|2012-01-28T22:11:00] I see. I think what would be good is to work on a banner that is... more exotic..  Then see if you could customize the link buttons so it's not just text. Then maybe a background to go on the sides. If you need help, just ask.
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p137|t13|2012-01-31T09:37:00] As much as it will suck for a bit losing our base, I think it's a good idea. It gives some people a chance to start over and be on equal ground, as well as clearing out those random abandoned houses that are just laying around.
+[p243|t13|2012-02-01T18:37:00] I wish I knew the name of the mod, but there is one to store XP in books, as well as letting the bookshelves hold those books. If I can find the name, I'll link it here in case that's an idea plug-in to be set up.
+[p278|t13|2012-02-02T01:47:00] I know that while using Spout, you can have a Plugin called "Book Worm" It allows people to write in books(Title and a story context) and store them in bookshelves. Not sure if they make one without Spout or not.

@@ -1,0 +1,36 @@
+[
+  {
+    "username": "pogdoo",
+    "role": "staff",
+    "summary": "English teenage player who says SwaggerCraft (joined around 1.7.3) was 'the first and only server i ever joined' (p1033) and that he played 10-15 hours a day (p1008). Classified as staff rather than plain player: mod applicant in February (p1008), still unable to see the secret staff forum on 13 March (p2097), testing /mute on 3 April (p2554), writing 'I banned him yesterday' of EpicEagle3 on 18 April (p3021), defending mods while counting himself among them on 3 May (p3489), and listed with 13 reported bans in a 5 June staff table (p4395). Between moderation work he was ArCaNe's loudest obsidian merchant (p959, p1752) and the forum's most persistent adjudicator of hacker reports (p898).",
+    "personality": "Brash and confrontational ('its just because im a fucking god!', p827; 'Shut up', p1254) but demonstratively sincere underneath: he apologises for his own long posts (p833), pleads 'why cant you trust us... i dont scam or lie to people' (p838), and says minecraft is about 'making friends' (p1024). Competitive to the point of menace - 'I'm planning on burning the entire thing to the ground and any one that's in it' of the new 1.2 jungle (p1746) - and thin-skinned when accused of hacking himself (p2072). Self-aware about his phone-typed spelling (p932, p1989) and generous with unprompted help, e.g. a plain-language virtual-chest command guide (p1950) and offers to cover other players' donations (p2047).",
+    "positions": [
+      "Hacker reports require 'hardcore evidence' (p898); he defended the accused - shandarian (p967), Wicked_Wazza (p2088), decimation (p2244, p2275), NikeCleats (p2653) - about as often as he accused, e.g. lootho (p2097) and booties (p2375).",
+      "Pay-to-unban acceptable only as a one-time, ever-more-expensive escape and never for alt-account owners (p964, p990, p2014); his own tiered scale is harsher on non-donators (2nd offence = 'ban forever') than donors, and glitch-caused flight should not count (p2001).",
+      "Donating for mcMMO levels funds the server ('Fat chance', p2217) but needs a 750-800 cap and a legit grind first (p1989, p1996, p2002); cap archery at 500 and never force combat levels into gathering (p4878, p5012).",
+      "Map regen: virtual chest yes (two double-chests' space so poorer players keep a head start), 'schematics' loophole no, and donors should get their donated items back (p833, p1758); spawn must be protected from planned fire-charge dispensers (p833).",
+      "Flatly anti-whitelist (p1747); anti-bank-plugin because raiding is the point (p1565); anti-glitch-tips - 'I don't want people making there bases glitch proof!' (p3982); against Nether land claiming (p2543, p2628).",
+      "Mod applications: 'Do NOT bullshit' - friends-with-a-mod, promised daily donations and 'I won't ban wrongly' are worthless (p3462); the real gap was a mod covering English time zones (p1264, p1385)."
+    ],
+    "faction": "ArCaNe - 'I'm already in arcane' (p959) and 'now im in arcane' (p2871), posting in the faction's own recruiting topic (topic 24). He had earlier raided Elites with getknifed (p928, p1748) and treated Damn-side players as conditional allies: 'It's an alliance until tex wants to shoot me whilst I'm fishing' (p1749). Earlier memberships are implied ('I hav been in sum of da factions', p2871) but never named.",
+    "real_life": [
+      "Age 16, country England at his February 2012 mod application; ~2 years of Minecraft experience (p1008); corpus metadata gives Nottingham, England.",
+      "Self-described 10 hours a day minimum, up to 15, roughly 7am to 1am: 'basically my life revolves around the server' (p1008).",
+      "SwaggerCraft was the first and only server he ever joined, from version 1.7.3 - though he wavers between 1.7.3 and 1.8.1 (p1033).",
+      "Claims he had already been a moderator on two other servers (p1008).",
+      "Writes many posts from a phone on 'crappy Internet' and blames it for his spelling (p932, p1989).",
+      "Schooled in England: argues that minus marks are impossible 'here' as proof Textus is not English (p989).",
+      "His account was hacked and 'I lost everything' (p1837).",
+      "Donated for himself and for other people and told the owner to ask him if the server ever needed money (p964, p2013); ground mining to 600 legitimately before any donation (p1996).",
+      "Plays Yu-Gi-Oh online with Textus, admitting 'were both a bit too old to be playing it' (p3554, p3567).",
+      "By 5 June had 'a shit load of video's' of hackers un-uploaded and 'i cant now' - an unexplained limitation (p4395)."
+    ],
+    "reputation": "Closest to Textus: their pigs-versus-sheep war ran for months (p926, p934, p1386, p2069), they formed a Yu-Gi-Oh team (p3554), and Textus appeared in pogdoo's planned raid videos (p2248, p2258). Friendly with getknifed (shared Elites raids p928; chasing the lost /home bed for him p894, p924) and with Trevor as a trading contact (p1752); mutual courtesy with mod ShepherdBook, whose resignation he worried over (p1020, p1024), and he spoke to owner Laser on familiar terms (p1383, p2013). Sustained friction with ShaunDepro (p1254, p1258, p2046, p2130), running trust arguments with huntfirerun08 (p838, p928, p2071), open contempt for lootho and hardened (p2071, p2087), and barbed put-downs of Joah (p3065) and an unnamed DDoS attacker (p2996, p2999). ttomss teased that 'pogdoo u play WAY too much ur mom should cut u off' and he fired back (p1013). Others treated him as a market authority and report referee (p1268, p1271, p2129).",
+    "notable_quote": {
+      "text": "Bullshit. There isn't going to be a fucking whitelist you prick.",
+      "post_id": "p1747"
+    },
+    "activity": "Metadata: 147 posts in 73 topics (4 started), 2012-02-05 to 2012-06-26, in General (39), SwaggerCraft General (21), Official (16), Seeking a Faction (16), Feedback (14), Report Hacker (14), Market (10), Faction Recruiting (10) - consistent with his 'every day' claims (p1008, p3489). The excerpt shows bursty single-day runs in February (p823 through p899 within one day), steady policy and hacker-report debate through March-April, then a fade to six posts in May (p3462-p3982) and four in June, the last two on mcMMO caps (p4878, p5012). Content suggests he started the virtual-chest guide (p1950), the pigs-or-sheep poll (p1744) and 'Raiding with pog' (p2248).",
+    "confidence": "high"
+  }
+]

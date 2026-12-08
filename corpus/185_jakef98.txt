@@ -1,0 +1,10 @@
+USERNAME: jakef98
+aliases: ["jakef98"]
+join_date: 2012-04-14 | location: None | member_count_at_last_scrape: 2
+posts: 2 in 1 topics | started 1 topics | first: 2012-04-14T10:52:00 | last: 2012-04-14T10:54:00
+forums: Report Hacker(2)
+============================================================
+
+== topic 441 'xXpixelxjamesXx is a hacker' in Report Hacker ==
+[p2896|t441|2012-04-14T10:52:00] he admited to using x_ray in the photo above.
+[p2897|t441|2012-04-14T10:54:00] also this was not me who took this photo

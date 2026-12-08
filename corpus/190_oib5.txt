@@ -1,0 +1,10 @@
+USERNAME: oib5
+aliases: ["oib5"]
+join_date: 2012-03-19 | location: None | member_count_at_last_scrape: 2
+posts: 2 in 1 topics | started 1 topics | first: 2012-03-19T19:19:00 | last: 2012-03-20T22:45:00
+forums: General(2)
+============================================================
+
+== topic 306 'Check This Shit Out' in General ==
+[p2231|t306|2012-03-19T19:19:00] Raiding DXArmy; Quality not the greatest:\nhttps://www.youtube.com/watch?v=KQpS2anNfLg&feature=plcp&context=C4ec7ea6VDvjVQa1PpcFNM_IJ42s_trQabhgE_z-GPSTKD2x0pfHk%3D\n\nLike & Sub
+[p2267|t306|2012-03-20T22:45:00] Thanks for the feedback, hopefully I'll be able to get more raids on video

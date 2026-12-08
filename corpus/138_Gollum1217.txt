@@ -1,0 +1,13 @@
+USERNAME: Gollum1217
+aliases: ["Gollum1217"]
+join_date: 2012-03-16 | location: None | member_count_at_last_scrape: 3
+posts: 3 in 2 topics | started 1 topics | first: 2012-03-16T20:03:00 | last: 2012-07-18T20:07:00
+forums: Report Hacker(2), General(1)
+============================================================
+
+== topic 294 'Mossa344 slowfall/flyhack?' in Report Hacker ==
+[p2162|t294|2012-03-16T20:03:00] Mossa344 is using some sort of hack to get into our base.\nthis is the best pic, he is coming from the cobblestone platform:\n\nHere he goes all the way from one wall to the other, which is impossible by just jumping:\n\nhe just keeps coming and attacking over an over, and its more of a nuisance than anything. can you please ban him?
+[p2180|t294|2012-03-17T12:17:00] Thanks Ethan.\n\nUmm, okay, 8ball. I don't really see how your post is necessary at all.
+
+== topic 928 'Hmmmmmmmm' in General ==
+[p5581|t928|2012-07-18T20:07:00] We have a winner.

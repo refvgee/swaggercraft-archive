@@ -1,0 +1,16 @@
+USERNAME: Wicked_Wazza
+aliases: ["Wicked_Wazza"]
+join_date: 2012-02-05 | location: None | member_count_at_last_scrape: 6
+posts: 6 in 2 topics | started 0 topics | first: 2012-02-05T02:53:00 | last: 2012-02-07T06:35:00
+forums: Official(6)
+============================================================
+
+== topic 84 'Why the server has been offline all day.' in Official ==
+[p807|t84|2012-02-05T02:53:00] TEACH ME HOW GUYS IM BORED COS SERVER IS DOWN
+[p810|t84|2012-02-05T02:59:00] TEACH ME IM A NOOB
+[p812|t84|2012-02-05T03:00:00] Lets see if this works
+[p813|t84|2012-02-05T03:03:00] SO WHATS HAPPENED TO THE SERVER?
+[p835|t84|2012-02-05T05:33:00] AHHHHH SO BORING NO SWAGGER
+
+== topic 13 'Thoughts About Future Map Regeneration' in Official ==
+[p955|t13|2012-02-07T06:35:00] Virtual chests are good enough
