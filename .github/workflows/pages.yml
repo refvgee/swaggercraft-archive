@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -25,6 +25,24 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Restore or archive surviving 2012 images
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release download media-mirror -p media-img.tar.gz 2>/dev/null; then
+            echo "Restored mirrored images from GitHub Release 'media-mirror'"
+            tar -xzf media-img.tar.gz
+            rm -f media-img.tar.gz
+          else
+            echo "First run: mirroring surviving images from media_status.json and archiving to Release..."
+            python mirror_media.py
+            tar -czf media-img.tar.gz media/img
+            gh release create media-mirror media-img.tar.gz \
+              --title "Mirrored 2012 Forum Images" \
+              --notes "Preserved surviving non-smiley images from swaggercraft.forumotion.com (2012) to prevent further link rot."
+            rm -f media-img.tar.gz
+          fi
 
       - name: Build static site
         run: python build_site.py --out dist
