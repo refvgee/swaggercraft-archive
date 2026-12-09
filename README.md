@@ -17,6 +17,9 @@ deep full-text search, generated user profiles and lightweight analytics.
   `python -u app.py --port 8765`, open **http://127.0.0.1:8765**
 - `build_site.py` + `web/` – builds the self-contained static website (`dist/`) deployed
   automatically to GitHub Pages via `.github/workflows/pages.yml`
+- `check_media.py` + `media_status.json` + `media/img/` – audits external image/video liveness
+  (filtering out 1×1 pixels and host error banners) and mirrors the 201 surviving 2012 images
+  locally so the Media gallery (`#/media`) and thread views don't suffer further link rot
 - `profiles_out/*.json` – the AI-written profile texts (input to the merge)
 - `merge_profiles.py` – rebuilds `swaggercraft_profiles.db` from the archive + those JSONs
 - `scrape_forum.py` – the crawler (Python stdlib only, no installs needed)

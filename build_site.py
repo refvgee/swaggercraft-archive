@@ -4,6 +4,8 @@
 Pure Python stdlib, opens databases read-only (never writes to them):
   swaggercraft.db          - raw forum archive
   swaggercraft_profiles.db - generated user profiles + analytics
+  media_status.json        - optional media liveness manifest (from check_media.py)
+  media/img/               - optional mirrored surviving images (from check_media.py --mirror)
 
 Usage:
   python build_site.py [--out dist]
@@ -19,6 +21,8 @@ import urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__))
 ARCHIVE_DB = os.path.join(HERE, "swaggercraft.db")
 PROFILES_DB = os.path.join(HERE, "swaggercraft_profiles.db")
+MEDIA_MANIFEST = os.path.join(HERE, "media_status.json")
+MEDIA_IMG_DIR = os.path.join(HERE, "media", "img")
 WEB_DIR = os.path.join(HERE, "web")
 
 
@@ -37,6 +41,39 @@ def clean_body_html(h):
     return h
 
 
+def is_smiley_or_ui(url):
+    low = (url or "").lower()
+    if not low.startswith(("http://", "https://")):
+        return True
+    if "/smiles/" in low or "2img.net/i/fa/" in low or "illiweb.com" in low:
+        return True
+    return False
+
+
+def extract_yt_id(url):
+    m = re.search(
+        r"(?:youtube(?:-nocookie)?\.com/(?:embed/|v/|shorts/|watch\?(?:[^#\"'\s<>]*&)?v=)|youtu\.be/)([A-Za-z0-9_-]{11})",
+        url or "",
+        re.I,
+    )
+    return m.group(1) if m else None
+
+
+def rewrite_mirrored_imgs(html_str, mirror_map):
+    """Replace surviving external <img src=...> with local mirrored paths so threads never link-rot."""
+    if not html_str or not mirror_map:
+        return html_str
+
+    def repl(m):
+        prefix, quote, url = m.group(1), m.group(2), m.group(3)
+        local = mirror_map.get(url.strip())
+        if local:
+            return f"{prefix}{quote}{local}{quote}"
+        return m.group(0)
+
+    return re.sub(r'(<img\b[^>]*\bsrc\s*=\s*)(["\'])([^"\']+)\2', repl, html_str, flags=re.I)
+
+
 def write_json(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     data = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -45,10 +82,18 @@ def write_json(path, obj):
     return len(data)
 
 
+def load_media_manifest():
+    if not os.path.exists(MEDIA_MANIFEST):
+        return {"checked_at": "", "images": {}, "youtube": {}, "vimeo": {}}
+    with open(MEDIA_MANIFEST, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
 def build(out_dir):
     arch = open_ro(ARCHIVE_DB)
     has_prof = os.path.exists(PROFILES_DB)
     prof = open_ro(PROFILES_DB) if has_prof else None
+    media_manifest = load_media_manifest()
 
     if os.path.exists(out_dir):
         shutil.rmtree(out_dir)
@@ -64,6 +109,18 @@ def build(out_dir):
     # Disable Jekyll on GitHub Pages
     with open(os.path.join(out_dir, ".nojekyll"), "wb") as f:
         f.write(b"")
+
+    # Copy mirrored surviving images if present
+    mirrored_count = 0
+    mirror_map = {}
+    if os.path.isdir(MEDIA_IMG_DIR):
+        dst_img_dir = os.path.join(out_dir, "media", "img")
+        shutil.copytree(MEDIA_IMG_DIR, dst_img_dir)
+        for u, info in media_manifest.get("images", {}).items():
+            loc = info.get("local")
+            if info.get("status") == "alive" and loc and os.path.exists(os.path.join(HERE, loc)):
+                mirror_map[u] = loc
+        mirrored_count = len(os.listdir(dst_img_dir))
 
     # Canonical username casing map
     canon = {}
@@ -112,6 +169,7 @@ def build(out_dir):
     # Topics (including actual last_post_at & archived post count)
     topics = []
     topic_forum = {}
+    topic_title = {}
     for r in arch.execute(
         "SELECT t.id, t.forum_id, t.title, t.starter, t.listed_replies, t.listed_views, t.last_post_at,"
         " (SELECT MAX(posted_at) FROM posts WHERE topic_id=t.id) last_actual,"
@@ -119,6 +177,7 @@ def build(out_dir):
         " FROM topics t ORDER BY t.id"
     ):
         topic_forum[r["id"]] = r["forum_id"]
+        topic_title[r["id"]] = r["title"] or ""
         topics.append([
             r["id"],
             r["forum_id"],
@@ -184,7 +243,6 @@ def build(out_dir):
             if len(lst_b) < 12:
                 lst_b.append([u(r["a"]), r["n"]])
 
-        # Post URL lookup for notable_quote_post
         post_urls = {}
         for r in arch.execute("SELECT id, topic_id, url FROM posts"):
             post_urls[r["id"]] = (r["topic_id"], r["url"])
@@ -306,14 +364,22 @@ def build(out_dir):
     }
     core_bytes = write_json(os.path.join(out_dir, "data", "core.json"), core)
 
-    # All posts (compact array format for search, timeline, user post lists)
-    # Schema: [id, topic_id, ordinal, author, posted_at, edited_by, edited_at, edit_times, url, body_text]
+    # All posts + thread HTML chunks + media feed index
+    img_meta = media_manifest.get("images", {})
+    yt_meta = media_manifest.get("youtube", {})
+
     posts_arr = []
     threads_by_forum = {}
+    media_posts = []
+
     for r in arch.execute(
         "SELECT id, topic_id, ordinal, author, posted_at, edited_by, edited_at, edit_times, url, body_text, body_html"
         " FROM posts ORDER BY posted_at DESC, id DESC"
     ):
+        raw_html = r["body_html"] or ""
+        cleaned_html = clean_body_html(raw_html)
+        rewritten_html = rewrite_mirrored_imgs(cleaned_html, mirror_map)
+
         posts_arr.append([
             r["id"],
             r["topic_id"],
@@ -331,10 +397,80 @@ def build(out_dir):
         f_bucket.setdefault(str(r["topic_id"]), []).append([
             r["id"],
             r["ordinal"] or 0,
-            clean_body_html(r["body_html"]),
+            rewritten_html,
         ])
 
+        # Extract media items for this post
+        items = []
+        seen_yt = {}
+        # 1. YouTube iframes
+        for m in re.finditer(r'<iframe\b[^>]*\bsrc\s*=\s*["\']([^"\']+)["\']', raw_html, re.I):
+            vid = extract_yt_id(m.group(1))
+            if vid and vid not in seen_yt:
+                seen_yt[vid] = "embed"
+        # 2. Plain YouTube links
+        for m in re.finditer(r'https?://[^\s"\'<>]+', raw_html, re.I):
+            vid = extract_yt_id(m.group(0).rstrip(".,);]"))
+            if vid and vid not in seen_yt:
+                seen_yt[vid] = "link"
+
+        for vid, kind in seen_yt.items():
+            info = yt_meta.get(vid, {})
+            ok = info.get("status") == "alive"
+            item = {"t": "yt", "id": vid, "k": kind, "ok": ok}
+            if ok:
+                item["ti"] = info.get("title") or ""
+                item["ch"] = info.get("author") or ""
+            else:
+                item["re"] = info.get("reason") or "unavailable"
+            items.append(item)
+
+        # 3. Non-smiley images (deduplicated per post)
+        seen_imgs = set()
+        for m in re.finditer(r'<img\b[^>]*\bsrc\s*=\s*["\']([^"\']+)["\']', raw_html, re.I):
+            img_u = m.group(1).strip()
+            if is_smiley_or_ui(img_u) or img_u in seen_imgs:
+                continue
+            seen_imgs.add(img_u)
+            info = img_meta.get(img_u, {})
+            status = info.get("status") or "unknown"
+            ok = status == "alive"
+            item = {"t": "img", "u": img_u, "ok": ok}
+            if ok:
+                item["s"] = mirror_map.get(img_u, info.get("fetched_url") or img_u)
+                item["m"] = img_u in mirror_map
+                if info.get("w") and info.get("h"):
+                    item["w"] = info["w"]
+                    item["h"] = info["h"]
+            else:
+                item["st"] = status
+                item["re"] = info.get("reason") or status
+            items.append(item)
+
+        if items:
+            snip_raw = re.sub(r"\s+", " ", (r["body_text"] or "")).strip()
+            # Drop boilerplate "[image] https://..." prefix when body_text is only the image URL
+            if snip_raw.startswith("[image] "):
+                snip_raw = ""
+            media_posts.append({
+                "pid": r["id"],
+                "tid": r["topic_id"],
+                "fid": fid if isinstance(fid, int) else 0,
+                "ti": topic_title.get(r["topic_id"], ""),
+                "au": r["author"] or "",
+                "at": r["posted_at"] or "",
+                "sn": snip_raw[:220],
+                "it": items,
+            })
+
     posts_bytes = write_json(os.path.join(out_dir, "data", "posts.json"), posts_arr)
+
+    media_obj = {
+        "checked_at": media_manifest.get("checked_at", ""),
+        "mirrored_files": mirrored_count,
+        "posts": media_posts,
+    }
+    media_bytes = write_json(os.path.join(out_dir, "data", "media.json"), media_obj)
 
     # Sort each thread's HTML posts by (ordinal, id) and write per-forum chunk
     thread_bytes = 0
@@ -353,9 +489,11 @@ def build(out_dir):
         prof.close()
 
     print(f"Built static site in {out_dir}/")
-    print(f"  data/core.json:    {core_bytes / 1024:.1f} KB")
-    print(f"  data/posts.json:   {posts_bytes / 1024:.1f} KB ({len(posts_arr)} posts)")
+    print(f"  data/core.json:      {core_bytes / 1024:.1f} KB")
+    print(f"  data/posts.json:     {posts_bytes / 1024:.1f} KB ({len(posts_arr)} posts)")
+    print(f"  data/media.json:     {media_bytes / 1024:.1f} KB ({len(media_posts)} posts with media)")
     print(f"  data/threads/*.json: {thread_bytes / 1024:.1f} KB ({len(threads_by_forum)} forum chunks)")
+    print(f"  media/img/:          {mirrored_count} mirrored image files")
 
 
 def main():

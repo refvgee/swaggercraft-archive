@@ -62,6 +62,28 @@ font-style:italic}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
 .note{background:#fdf6d8;border:1px solid #e4d894;border-radius:4px;padding:8px 12px;font-size:13px;margin:8px 0}
 .loading{padding:28px 16px;text-align:center;color:#666;font-size:14px}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:10px}
+.media-item{border:1px solid #e2dfd4;border-radius:5px;background:#faf9f4;overflow:hidden;display:flex;flex-direction:column}
+.media-item.dead{opacity:.75;border-style:dashed;background:#f4f3ee;padding:10px;gap:6px}
+.media-img-wrap{background:#1d2025;display:flex;align-items:center;justify-content:center;min-height:140px;max-height:280px;overflow:hidden;cursor:zoom-in}
+.media-img-wrap img{max-width:100%;max-height:280px;object-fit:contain;display:block}
+.media-cap{padding:7px 9px;font-size:12px;color:#444;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 8px;border-top:1px solid #e8e6de;background:#fff}
+.yt-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#111;cursor:pointer;overflow:hidden}
+.yt-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .15s ease,opacity .15s ease}
+.yt-wrap:hover img{opacity:.88;transform:scale(1.02)}
+.yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.yt-play span{width:54px;height:38px;border-radius:10px;background:rgba(20,20,20,.82);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.yt-wrap:hover .yt-play span{background:#cc181e}
+.yt-wrap iframe{width:100%;height:100%;border:0;display:block}
+.badge-ok{background:#dfeee5;color:#1f5136}
+.badge-dead{background:#f3dfd8;color:#7d2a1b}
+.badge-link{background:#e4eaf4;color:#234678}
+.lightbox{position:fixed;inset:0;background:rgba(15,18,22,.88);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;cursor:zoom-out}
+.lightbox.open{display:flex}
+.lightbox img{max-width:95vw;max-height:88vh;object-fit:contain;border-radius:4px;box-shadow:0 8px 32px rgba(0,0,0,.5);background:#111}
+.lightbox-bar{position:fixed;top:12px;right:16px;display:flex;gap:10px;align-items:center}
+.lightbox-bar a,.lightbox-bar button{background:rgba(38,43,51,.9);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:4px;padding:5px 11px;font-size:13px;text-decoration:none;cursor:pointer}
+.lightbox-bar a:hover,.lightbox-bar button:hover{background:#3c5a4c}
 footer{margin-top:30px;font-size:12px;color:#777;border-top:1px solid #ddd7c8;padding-top:10px}
 </style>
 </head>
@@ -73,6 +95,7 @@ footer{margin-top:30px;font-size:12px;color:#777;border-top:1px solid #ddd7c8;pa
     <a data-nav="/search" href="#/search">Search</a>
     <a data-nav="/forums" href="#/forums">Forums</a>
     <a data-nav="/users" href="#/users">Users</a>
+    <a data-nav="/media" href="#/media">Media</a>
     <a data-nav="/browse" href="#/browse">Timeline</a>
     <a data-nav="/stats" href="#/stats">Stats</a>
     <a data-nav="/random" href="#/random">Random</a>
@@ -82,6 +105,13 @@ footer{margin-top:30px;font-size:12px;color:#777;border-top:1px solid #ddd7c8;pa
 <div class="wrap">
   <main id="app"><div class="loading">Loading SwaggerCraft archive&hellip;</div></main>
   <footer id="foot">Static, read-only mirror of swaggercraft.forumotion.com (the SwaggerCraft Minecraft server forum; last post 2012-10-19).</footer>
+</div>
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-bar">
+    <a id="lb-orig" href="#" target="_blank" rel="noopener">Open full image &nearr;</a>
+    <button id="lb-close" type="button">&times; Close</button>
+  </div>
+  <img id="lb-img" src="" alt="">
 </div>
 <script src="app.js"></script>
 </body>
